@@ -1,0 +1,281 @@
+{
+    "document_type": "program",
+    "source_file": "program_JH_PMU_B_DU_03-12-2026_4c933438f8_27d751ea18.txt",
+    "parsed_at": "2026-12-02T15:44:33.627572Z",
+    "date": "2026-12-01",
+    "race": {
+        "race_name": "ATTELE",
+        "track": "PARIS-VINCENNES - PRIX DU SAP",
+        "race_number": 1,
+        "race_type": "ATTELE",
+        "runners_count": 18,
+        "distance": 2100,
+        "prize_euros": 68000
+    },
+    "horses": [
+        {
+            "number": 1,
+            "horse": "GREAT DANCER",
+            "description": "",
+            "performance": "2.2.2.2.2",
+            "gains": 298595,
+            "trainer": "N. BAZIRE",
+            "jockey": "N. BAZIRE",
+            "driver": "N. BAZIRE",
+            "owner": "D. RAFFINI",
+            "listed_chrono": "1.13.30"
+        },
+        {
+            "number": 2,
+            "horse": "GAVROCHE DE L'ITON",
+            "description": "",
+            "performance": "0.5.D.3.1",
+            "gains": 295390,
+            "trainer": "D. ALEXANDRE",
+            "jockey": "A. COLLETTE",
+            "driver": "A. COLLETTE",
+            "owner": "P. TAILPIED",
+            "listed_chrono": "1.10.70"
+        },
+        {
+            "number": 3,
+            "horse": "INFINIMENT CITRON",
+            "description": "",
+            "performance": "7.3.6.3.1",
+            "gains": 296135,
+            "trainer": "Nils PACHA",
+            "jockey": "THEO DUVALDESTIN",
+            "driver": "THEO DUVALDESTIN",
+            "owner": "D. RAFFINI",
+            "listed_chrono": "1.11.80"
+        },
+        {
+            "number": 4,
+            "horse": "ISTORIC MAUZUN",
+            "description": "",
+            "performance": "1.2.6.1.2",
+            "gains": 297290,
+            "trainer": "J.PH. DUCHER",
+            "jockey": "J.M. BAZIRE",
+            "driver": "J.M. BAZIRE",
+            "owner": "A. de SENNEVILLE",
+            "listed_chrono": "1.10.80"
+        },
+        {
+            "number": 5,
+            "horse": "GREG DE NIRO",
+            "description": "",
+            "performance": "5.4.5.2.2",
+            "gains": 297700,
+            "trainer": "F. TERRY",
+            "jockey": "CEDRIC TERRY",
+            "driver": "CEDRIC TERRY",
+            "owner": "EC. SM CRACK",
+            "listed_chrono": "1.12.60"
+        },
+        {
+            "number": 6,
+            "horse": "I STILL LOVING YOU",
+            "description": "",
+            "performance": "6.3.D.1.3",
+            "gains": 295710,
+            "trainer": "Sté. Ent. Benoît BARASSIN",
+            "jockey": "A. ABRIVARD",
+            "driver": "A. ABRIVARD",
+            "owner": "EC. Alexandre ABRIVARD",
+            "listed_chrono": "1.10.40"
+        },
+        {
+            "number": 7,
+            "horse": "HECTOR DE BASSIERE",
+            "description": "",
+            "performance": "0.0.3.7.3",
+            "gains": 296080,
+            "trainer": "E. LETOUZE",
+            "jockey": "GUILLAUME MARTIN",
+            "driver": "GUILLAUME MARTIN",
+            "owner": "EC. Eric LETOUZE",
+            "listed_chrono": "1.11.30"
+        },
+        {
+            "number": 8,
+            "horse": "INHERIT",
+            "description": "",
+            "performance": "5.2.8.6.3",
+            "gains": 297175,
+            "trainer": "G. BEAUFILS",
+            "jockey": "P.Y. VERVA",
+            "driver": "P.Y. VERVA",
+            "owner": "EC.J.C.-G. BEAUFILS",
+            "listed_chrono": "1.11.90"
+        },
+        {
+            "number": 9,
+            "horse": "COOL KRONOS",
+            "description": "",
+            "performance": "4.6.4.5.3",
+            "gains": 297922,
+            "trainer": "Sté. Ent. Christophe MARTENS",
+            "jockey": "CH. MARTENS",
+            "driver": "CH. MARTENS",
+            "owner": "PH. VAN WEEHAEGHE",
+            "listed_chrono": "1.09.70"
+        },
+        {
+            "number": 10,
+            "horse": "HAPPY FACE",
+            "description": "",
+            "performance": "1.4.4.5.D",
+            "gains": 289285,
+            "trainer": "CH.A. MARY",
+            "jockey": "M. ABRIVARD",
+            "driver": "M. ABRIVARD",
+            "owner": "EC. MVLT",
+            "listed_chrono": "1.11.40"
+        },
+        {
+            "number": 11,
+            "horse": "LAREDO BOKO",
+            "description": "",
+            "performance": "3.9.0.7.2",
+            "gains": 265558,
+            "trainer": "R. BERGH",
+            "jockey": "R. BERGH",
+            "driver": "R. BERGH",
+            "owner": "Roland WIKSTEN",
+            "listed_chrono": "1.12.00"
+        },
+        {
+            "number": 12,
+            "horse": "INTREPIDE DES BOIS",
+            "description": "",
+            "performance": "2.1.1.2.2",
+            "gains": 262405,
+            "trainer": "PH. DAUGEARD",
+            "jockey": "F. LAGADEUC",
+            "driver": "F. LAGADEUC",
+            "owner": "M. ROSE",
+            "listed_chrono": "1.11.20"
+        },
+        {
+            "number": 13,
+            "horse": "HORIZON D'EYMY",
+            "description": "",
+            "performance": "7.4.2.4.6",
+            "gains": 243495,
+            "trainer": "C. DE SOETE",
+            "jockey": "K. DEPUYDT",
+            "driver": "K. DEPUYDT",
+            "owner": "Kenny MANDERLIER",
+            "listed_chrono": "1.10.90"
+        },
+        {
+            "number": 14,
+            "horse": "HAPPY DANOVER",
+            "description": "",
+            "performance": "0.9.6.6.9",
+            "gains": 266855,
+            "trainer": "St. PROVOOST",
+            "jockey": "J. TRAVERS",
+            "driver": "J. TRAVERS",
+            "owner": "EC. DANOVER",
+            "listed_chrono": "1.11.40"
+        },
+        {
+            "number": 15,
+            "horse": "IDEAL BOY",
+            "description": "",
+            "performance": "9.0.0.8.2",
+            "gains": 222335,
+            "trainer": "Y. DREUX",
+            "jockey": "D. BONNE",
+            "driver": "D. BONNE",
+            "owner": "Y. DREUX",
+            "listed_chrono": "1.12.10"
+        },
+        {
+            "number": 16,
+            "horse": "IBIS PETTEVINIERE",
+            "description": "",
+            "performance": "8.3.1.2.9",
+            "gains": 278870,
+            "trainer": "F. TERRY",
+            "jockey": "D. THOMAIN",
+            "driver": "D. THOMAIN",
+            "owner": "M. MAIGE",
+            "listed_chrono": "1.11.80"
+        },
+        {
+            "number": 17,
+            "horse": "IF I TELL YOU",
+            "description": "",
+            "performance": "6.0.0.3.9",
+            "gains": 254810,
+            "trainer": "CH. MIRANDEL",
+            "jockey": "F. OUVRIE",
+            "driver": "F. OUVRIE",
+            "owner": "M.F. FORT",
+            "listed_chrono": "1.10.90"
+        },
+        {
+            "number": 18,
+            "horse": "HERCULE DE LEAU",
+            "description": "",
+            "performance": "0.0.0.8.3",
+            "gains": 256970,
+            "trainer": "A. DE JESUS",
+            "jockey": "E. DE JESUS",
+            "driver": "E. DE JESUS",
+            "owner": "FL. FRACAS",
+            "listed_chrono": "1.11.60"
+        }
+    ],
+    "program_table_mapping_status": "mapped",
+    "rankings": {
+        "favorites": [
+            4,
+            12,
+            8,
+            6,
+            1,
+            11,
+            10
+        ],
+        "form": [
+            4,
+            6,
+            12,
+            11,
+            8
+        ],
+        "class": [
+            8,
+            1,
+            11,
+            4,
+            13
+        ],
+        "progress": [
+            13,
+            17,
+            12,
+            6,
+            10
+        ],
+        "regularity": [
+            1,
+            10,
+            6,
+            13,
+            16
+        ]
+    },
+    "press_odds": {},
+    "press_odds_status": "unavailable",
+    "published_arrival": [
+        12,
+        10,
+        11,
+        6
+    ]
+}
