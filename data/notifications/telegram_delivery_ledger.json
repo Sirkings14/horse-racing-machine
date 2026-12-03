@@ -995,6 +995,26 @@
       "prediction_id": "2026-12-02|DEAUVILLE-LA TOUQUES|1|2026-11-30T17:16:18.764420+00:00",
       "model_version": "v4-evidence-no-press",
       "telegram_message_id": 283
+    },
+    "2026-12-04|PARIS-VINCENNES NOCTURNE|4": {
+      "signature": {
+        "decision": "NO_BET",
+        "candidates_in_order": [
+          14,
+          2,
+          3,
+          4,
+          5
+        ],
+        "gate_reasons": [
+          "economic_validation_unavailable",
+          "insufficient_verified_history"
+        ]
+      },
+      "sent_at": "2026-12-03T05:25:03.199028+00:00",
+      "prediction_id": "2026-12-04|PARIS-VINCENNES NOCTURNE|4|2026-12-03T05:25:02.752982+00:00",
+      "model_version": "v4-evidence-no-press",
+      "telegram_message_id": 284
     }
   }
 }
