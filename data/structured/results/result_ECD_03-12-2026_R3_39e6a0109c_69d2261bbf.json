@@ -1,0 +1,97 @@
+{
+    "document_type": "result",
+    "source_file": "result_ECD_03-12-2026_R3_39e6a0109c_69d2261bbf.txt",
+    "parsed_at": "2026-12-03T20:16:52.643734Z",
+    "date": "2026-12-03",
+    "meeting": 3,
+    "track": "CHANTILLY",
+    "races": [
+        {
+            "race_number": 1,
+            "arrival": [
+                4,
+                3
+            ],
+            "winner": 4,
+            "second": 3,
+            "third": null
+        },
+        {
+            "race_number": 2,
+            "arrival": [
+                9,
+                10,
+                5
+            ],
+            "winner": 9,
+            "second": 10,
+            "third": 5
+        },
+        {
+            "race_number": 3,
+            "arrival": [
+                11,
+                3,
+                10
+            ],
+            "winner": 11,
+            "second": 3,
+            "third": 10
+        },
+        {
+            "race_number": 4,
+            "arrival": [
+                11,
+                10,
+                8
+            ],
+            "winner": 11,
+            "second": 10,
+            "third": 8
+        },
+        {
+            "race_number": 5,
+            "arrival": [
+                5,
+                7,
+                12
+            ],
+            "winner": 5,
+            "second": 7,
+            "third": 12
+        },
+        {
+            "race_number": 6,
+            "arrival": [
+                9,
+                3,
+                7
+            ],
+            "winner": 9,
+            "second": 3,
+            "third": 7
+        },
+        {
+            "race_number": 7,
+            "arrival": [
+                3,
+                11,
+                1
+            ],
+            "winner": 3,
+            "second": 11,
+            "third": 1
+        },
+        {
+            "race_number": 8,
+            "arrival": [
+                1,
+                7,
+                6
+            ],
+            "winner": 1,
+            "second": 7,
+            "third": 6
+        }
+    ]
+}
