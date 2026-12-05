@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T14:36:47.634415+00:00",
+  "updated_at": "2026-12-05T16:29:32.800496+00:00",
   "races": [
     {
       "race_key": "2026-09-13|PARISLONGCHAMP|3",
@@ -1587,10 +1587,10 @@
       "structured_file": "structured/2026-12-05_PARIS-VINCENNES_4.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-05T14:36:47.634126+00:00",
+      "discovered_at": "2026-12-05T16:29:32.800080+00:00",
       "result_status": "pending",
       "created_at": "2026-12-03T18:21:05.387925+00:00",
-      "updated_at": "2026-12-05T14:36:47.634402+00:00"
+      "updated_at": "2026-12-05T16:29:32.800477+00:00"
     },
     {
       "race_key": "2026-12-06|PARIS-VINCENNES|4",
@@ -1607,10 +1607,30 @@
       "structured_file": "structured/2026-12-06_PARIS-VINCENNES_4.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-05T14:36:47.418367+00:00",
+      "discovered_at": "2026-12-05T16:29:32.573974+00:00",
       "result_status": "pending",
       "created_at": "2026-12-04T17:54:59.124483+00:00",
-      "updated_at": "2026-12-05T14:36:47.418647+00:00"
+      "updated_at": "2026-12-05T16:29:32.574350+00:00"
+    },
+    {
+      "race_key": "2026-12-07|PARIS-VINCENNES|1",
+      "date": "2026-12-07",
+      "track": "PARIS-VINCENNES",
+      "race_number": 1,
+      "race_name": "PRIX LES MATHES-LA PALMYRE",
+      "race_type": "ATTELE",
+      "distance": 2700,
+      "runners_count": 16,
+      "horse_count": 16,
+      "source_url": "https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_07-12-2026.pdf",
+      "source_file": "live_program_JH_PMUB_DU_07-12-2026_4edb9750e7.pdf",
+      "structured_file": "structured/2026-12-07_PARIS-VINCENNES_1.json",
+      "status": "validated",
+      "prediction_status": "pending",
+      "discovered_at": "2026-12-05T16:29:32.377392+00:00",
+      "result_status": "pending",
+      "created_at": "2026-12-05T16:29:13.996872+00:00",
+      "updated_at": "2026-12-05T16:29:32.377770+00:00"
     }
   ]
 }
