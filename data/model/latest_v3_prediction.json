@@ -1,9 +1,414 @@
 {
-  "prediction_id": null,
-  "generated_at": "2026-12-06T16:30:15.724230+00:00",
-  "model_version": null,
-  "mode": "v3_unavailable",
-  "reason": "no_unfinished_current_or_future_race",
+  "prediction_id": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1|2026-12-06T17:50:52.636320+00:00",
+  "generated_at": "2026-12-06T17:50:52.636331+00:00",
+  "model_version": "v4-evidence-no-press",
+  "model_fingerprint": "85e56c02ff8b9f009959f1c8ec4b1d0c0b71b5424c7d01e08a1d787fab68af90",
+  "source_program_fingerprint": "acfea83c30a4b070d25377d7ecdafe89a71b4334e73697101b197d2cb6d9df10",
+  "mode": "v5_market_opportunity_layer",
+  "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+  "race": {
+    "date": "2026-12-08",
+    "track": "PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE",
+    "race_number": 1,
+    "race_name": "ATTELE",
+    "race_type": "ATTELE",
+    "distance": 2100,
+    "runners_count": 15
+  },
+  "truth_gate": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "press_independent": true,
+    "post_race_data_excluded": true
+  },
+  "press_dependency": false,
+  "post_race_feature_policy": "hard_exclusion",
+  "feature_health": {
+    "runners": 15,
+    "history_coverage": 1.0,
+    "course_coverage": 0.0,
+    "distance_coverage": 0.0,
+    "complete_rows": 1.0,
+    "identity_sources": {
+      "normalized_name": 15
+    },
+    "history_starts_sorted": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      6,
+      6,
+      8,
+      10,
+      11,
+      14,
+      16
+    ],
+    "distance_starts_sorted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "confidence": "low",
+  "model_agreement": "low",
   "recommended_numbers": [],
-  "ranked_horses": []
+  "final_five": [
+    15,
+    2,
+    4,
+    14,
+    1
+  ],
+  "ranked_horses": [
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 15,
+      "horse_name": "HELALI DE MONTCEAU",
+      "probability_winner": 0.126573,
+      "raw_probability_winner": 0.129194,
+      "probability_top3": 0.30105,
+      "probability_top5": 0.484141,
+      "ensemble_score": 0.282119,
+      "model_disagreement": 0.144931,
+      "data_completeness": 1.0,
+      "predicted_rank": 1
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 2,
+      "horse_name": "HORACE D'ARTHENAY",
+      "probability_winner": 0.125394,
+      "raw_probability_winner": 0.127991,
+      "probability_top3": 0.298039,
+      "probability_top5": 0.480373,
+      "ensemble_score": 0.279527,
+      "model_disagreement": 0.143888,
+      "data_completeness": 1.0,
+      "predicted_rank": 2
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 4,
+      "horse_name": "GENERAL DE CONNEE",
+      "probability_winner": 0.123451,
+      "raw_probability_winner": 0.126007,
+      "probability_top3": 0.29499,
+      "probability_top5": 0.475844,
+      "ensemble_score": 0.276531,
+      "model_disagreement": 0.142848,
+      "data_completeness": 1.0,
+      "predicted_rank": 3
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 14,
+      "horse_name": "HEAVEN D'ECAJEUL",
+      "probability_winner": 0.122026,
+      "raw_probability_winner": 0.124553,
+      "probability_top3": 0.291186,
+      "probability_top5": 0.470166,
+      "ensemble_score": 0.273104,
+      "model_disagreement": 0.141126,
+      "data_completeness": 1.0,
+      "predicted_rank": 4
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 1,
+      "horse_name": "GISARO",
+      "probability_winner": 0.120499,
+      "raw_probability_winner": 0.122994,
+      "probability_top3": 0.289444,
+      "probability_top5": 0.468465,
+      "ensemble_score": 0.271427,
+      "model_disagreement": 0.141069,
+      "data_completeness": 1.0,
+      "predicted_rank": 5
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 11,
+      "horse_name": "GALOPIN DE CONDE",
+      "probability_winner": 0.039363,
+      "raw_probability_winner": 0.040178,
+      "probability_top3": 0.181189,
+      "probability_top5": 0.331643,
+      "ensemble_score": 0.165698,
+      "model_disagreement": 0.119011,
+      "data_completeness": 1.0,
+      "predicted_rank": 6
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 10,
+      "horse_name": "GRANTCHESTER",
+      "probability_winner": 0.038718,
+      "raw_probability_winner": 0.03952,
+      "probability_top3": 0.178584,
+      "probability_top5": 0.327115,
+      "ensemble_score": 0.163336,
+      "model_disagreement": 0.117431,
+      "data_completeness": 1.0,
+      "predicted_rank": 7
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 13,
+      "horse_name": "HAPPY ATOUT",
+      "probability_winner": 0.038353,
+      "raw_probability_winner": 0.039148,
+      "probability_top3": 0.17709,
+      "probability_top5": 0.324483,
+      "ensemble_score": 0.161976,
+      "model_disagreement": 0.116509,
+      "data_completeness": 1.0,
+      "predicted_rank": 8
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 5,
+      "horse_name": "HIRIUS DE GUEZ",
+      "probability_winner": 0.038096,
+      "raw_probability_winner": 0.038885,
+      "probability_top3": 0.176408,
+      "probability_top5": 0.323837,
+      "ensemble_score": 0.161432,
+      "model_disagreement": 0.116355,
+      "data_completeness": 1.0,
+      "predicted_rank": 9
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 8,
+      "horse_name": "HERDUNO",
+      "probability_winner": 0.038096,
+      "raw_probability_winner": 0.038885,
+      "probability_top3": 0.176408,
+      "probability_top5": 0.323837,
+      "ensemble_score": 0.161432,
+      "model_disagreement": 0.116355,
+      "data_completeness": 1.0,
+      "predicted_rank": 10
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 9,
+      "horse_name": "GUILI GUILI",
+      "probability_winner": 0.038096,
+      "raw_probability_winner": 0.038885,
+      "probability_top3": 0.176408,
+      "probability_top5": 0.323837,
+      "ensemble_score": 0.161432,
+      "model_disagreement": 0.116355,
+      "data_completeness": 1.0,
+      "predicted_rank": 11
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 3,
+      "horse_name": "HELLO DE LIGNY",
+      "probability_winner": 0.038069,
+      "raw_probability_winner": 0.038857,
+      "probability_top3": 0.176362,
+      "probability_top5": 0.323856,
+      "ensemble_score": 0.161403,
+      "model_disagreement": 0.116374,
+      "data_completeness": 1.0,
+      "predicted_rank": 12
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 12,
+      "horse_name": "HAPPY DE TOUCHYVON",
+      "probability_winner": 0.038069,
+      "raw_probability_winner": 0.038857,
+      "probability_top3": 0.176362,
+      "probability_top5": 0.323856,
+      "ensemble_score": 0.161403,
+      "model_disagreement": 0.116374,
+      "data_completeness": 1.0,
+      "predicted_rank": 13
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 6,
+      "horse_name": "HURLEVENT",
+      "probability_winner": 0.037916,
+      "raw_probability_winner": 0.038701,
+      "probability_top3": 0.175667,
+      "probability_top5": 0.322527,
+      "ensemble_score": 0.160756,
+      "model_disagreement": 0.115895,
+      "data_completeness": 1.0,
+      "predicted_rank": 14
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "horse_number": 7,
+      "horse_name": "GITANO JACK",
+      "probability_winner": 0.037279,
+      "raw_probability_winner": 0.038051,
+      "probability_top3": 0.172665,
+      "probability_top5": 0.316655,
+      "ensemble_score": 0.157945,
+      "model_disagreement": 0.113761,
+      "data_completeness": 1.0,
+      "predicted_rank": 15
+    }
+  ],
+  "race_opportunity": {
+    "tier": "C",
+    "model_quality_score": 44.56,
+    "market_edge_available": false,
+    "market_evidence_source": null,
+    "market_evidence_captured_at": null,
+    "value_candidates": [],
+    "top_candidate_margin": 0.002592,
+    "top5_mean_top3_probability": 0.294942,
+    "top5_mean_top5_probability": 0.475798,
+    "top5_mean_model_agreement": 0.857228,
+    "top5_mean_data_completeness": 1.0,
+    "reasons": [
+      "tight_top_candidates",
+      "elevated_model_disagreement",
+      "complete_pre_race_data"
+    ],
+    "policy": {
+      "race_quality_is_not_profitability": true,
+      "market_prices_must_be_observed": true,
+      "probabilities_are_not_prices": true,
+      "winner_probabilities_are_race_normalized": true,
+      "normalization_does_not_prove_calibration": true,
+      "market_edge_does_not_authorize_betting": true
+    }
+  },
+  "selection_filter": {
+    "decision": "NO_BET",
+    "gate_reasons": [
+      "top_win_prob_low:0.127<0.18"
+    ],
+    "recommended_numbers": [],
+    "research_numbers": [
+      15,
+      2,
+      4
+    ],
+    "top_win_probability": 0.126573,
+    "edge_vs_uniform": 0.059906,
+    "score_separation": 0.120143,
+    "coverage": {
+      "history_coverage": 1.0,
+      "jockey_coverage": 1.0,
+      "trainer_coverage": 0.9333,
+      "mean_history_starts": 6.3333
+    },
+    "baseline_win_prob": 0.066667,
+    "history_requirement_relaxed": true,
+    "effective_min_mean_history_starts": 0.8
+  },
+  "selection_policy": "independent_evidence_ensemble_with_disagreement_penalty_plus_race_opportunity_and_strict_selection_filters",
+  "autopilot_guard": {
+    "health": "stable_observation",
+    "decision": "PASS",
+    "gate_reasons": [
+      "insufficient_verified_history",
+      "low_model_confidence",
+      "economic_validation_unavailable"
+    ],
+    "recent_verified_predictions": 12,
+    "recent_winner_hit_rate": 0.1667,
+    "recent_winner_in_top3_rate": 0.4167,
+    "recent_order_engine_winner_hit_rate": 0.1667,
+    "recent_exact_top3_order_rate": 0.0,
+    "recent_exact_top5_order_rate": 0.0,
+    "recent_recommended_hit_average": 1.917,
+    "engine_attribution": {
+      "strength": {
+        "winner_hit_rate": 0.1667,
+        "winner_in_top3_rate": 0.4167,
+        "winner_in_top5_rate": 0.5,
+        "avg_actual_top3_covered_by_top3": 1.25,
+        "avg_actual_top3_covered_by_top5": 1.833,
+        "avg_actual_top5_covered_by_top5": 2.083,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.5
+      },
+      "order": {
+        "winner_hit_rate": 0.1667,
+        "winner_in_top3_rate": 0.25,
+        "winner_in_top5_rate": 0.3333,
+        "avg_actual_top3_covered_by_top3": 1.0,
+        "avg_actual_top3_covered_by_top5": 1.167,
+        "avg_actual_top5_covered_by_top5": 1.25,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.25
+      },
+      "fused": {
+        "winner_hit_rate": 0.1667,
+        "winner_in_top3_rate": 0.4167,
+        "winner_in_top5_rate": 0.5,
+        "avg_actual_top3_covered_by_top3": 1.25,
+        "avg_actual_top3_covered_by_top5": 1.667,
+        "avg_actual_top5_covered_by_top5": 1.917,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.5
+      }
+    },
+    "order_walk_forward_pairwise_accuracy": 0.6013,
+    "feature_drift_severity": "unrated",
+    "economic_validation_status": "awaiting_market_odds",
+    "economic_validation_roi": null,
+    "prediction_confidence": "low",
+    "confidence_reasons": [
+      "top candidates are tightly separated"
+    ],
+    "difficulty": {},
+    "gate_policy": {
+      "PASS_means_insufficient_or_unstable_evidence": true,
+      "PLAY_CANDIDATE_is_not_a_guarantee_of_outcome_or_profit": true,
+      "insufficient_verified_history_blocks": true,
+      "severe_feature_drift_blocks": true,
+      "low_confidence_blocks": true,
+      "engine_disagreement_blocks": false,
+      "high_difficulty_blocks": true,
+      "degraded_recent_winner_accuracy_blocks": true,
+      "order_engine_below_random_baseline_blocks": true,
+      "missing_or_negative_economic_validation_blocks": true
+    }
+  },
+  "research_numbers": [
+    15,
+    2,
+    4
+  ],
+  "live_decision": "NO_BET",
+  "mode_detail": "research_only",
+  "no_bet_reason": [
+    "insufficient_verified_history",
+    "low_model_confidence",
+    "economic_validation_unavailable",
+    "top_win_prob_low:0.127<0.18"
+  ]
 }

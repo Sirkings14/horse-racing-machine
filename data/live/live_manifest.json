@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T16:30:11.759365+00:00",
+  "updated_at": "2026-12-06T17:50:45.602922+00:00",
   "races": [
     {
       "race_key": "2026-09-13|PARISLONGCHAMP|3",
@@ -1607,10 +1607,10 @@
       "structured_file": "structured/2026-12-06_PARIS-VINCENNES_4.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-06T16:30:11.758878+00:00",
+      "discovered_at": "2026-12-06T17:50:45.602448+00:00",
       "result_status": "pending",
       "created_at": "2026-12-04T17:54:59.124483+00:00",
-      "updated_at": "2026-12-06T16:30:11.759315+00:00"
+      "updated_at": "2026-12-06T17:50:45.602901+00:00"
     },
     {
       "race_key": "2026-12-07|PARIS-VINCENNES|1",
@@ -1627,10 +1627,30 @@
       "structured_file": "structured/2026-12-07_PARIS-VINCENNES_1.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-06T16:30:11.604091+00:00",
+      "discovered_at": "2026-12-06T17:50:45.451375+00:00",
       "result_status": "pending",
       "created_at": "2026-12-05T16:29:13.996872+00:00",
-      "updated_at": "2026-12-06T16:30:11.604543+00:00"
+      "updated_at": "2026-12-06T17:50:45.451850+00:00"
+    },
+    {
+      "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
+      "date": "2026-12-08",
+      "track": "PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE",
+      "race_number": 1,
+      "race_name": "ATTELE",
+      "race_type": "ATTELE",
+      "distance": 2100,
+      "runners_count": 15,
+      "horse_count": 15,
+      "source_url": "https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_08-12-2026.pdf",
+      "source_file": "live_program_JH_PMUB_DU_08-12-2026_6c665aabc6.pdf",
+      "structured_file": "structured/2026-12-08_PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE_1.json",
+      "status": "validated",
+      "prediction_status": "pending",
+      "discovered_at": "2026-12-06T17:50:45.208008+00:00",
+      "result_status": "pending",
+      "created_at": "2026-12-06T17:50:33.544592+00:00",
+      "updated_at": "2026-12-06T17:50:45.208411+00:00"
     }
   ]
 }
