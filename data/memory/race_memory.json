@@ -1,7 +1,7 @@
 {
   "memory_version": 1,
-  "race_count": 476,
-  "horse_row_count": 7502,
+  "race_count": 477,
+  "horse_row_count": 7518,
   "races": [
     {
       "race_key": "2023-05-09|CHANTILLY|8",
@@ -9045,6 +9045,25 @@
         3,
         15,
         1
+      ]
+    },
+    {
+      "race_key": "2026-12-05|PARIS-VINCENNES|4",
+      "winner": 11,
+      "top3": [
+        11,
+        15,
+        13
+      ],
+      "top4": [
+        11,
+        15,
+        13
+      ],
+      "top5": [
+        11,
+        15,
+        13
       ]
     }
   ]
