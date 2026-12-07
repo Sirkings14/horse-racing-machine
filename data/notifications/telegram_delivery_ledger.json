@@ -1097,6 +1097,26 @@
       "prediction_id": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1|2026-12-06T17:50:52.636320+00:00",
       "model_version": "v4-evidence-no-press",
       "telegram_message_id": 288
+    },
+    "2026-12-09|PARIS-VINCENNES - PRIX DE PORTBAIL|1": {
+      "signature": {
+        "decision": "NO_BET",
+        "candidates_in_order": [
+          14,
+          4,
+          6,
+          7,
+          11
+        ],
+        "gate_reasons": [
+          "economic_validation_unavailable",
+          "insufficient_verified_history"
+        ]
+      },
+      "sent_at": "2026-12-07T17:23:58.282589+00:00",
+      "prediction_id": "2026-12-09|PARIS-VINCENNES - PRIX DE PORTBAIL|1|2026-12-07T17:23:57.723677+00:00",
+      "model_version": "v4-evidence-no-press",
+      "telegram_message_id": 289
     }
   }
 }
