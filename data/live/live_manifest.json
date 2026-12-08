@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T05:17:37.545024+00:00",
+  "updated_at": "2026-12-08T17:00:23.442022+00:00",
   "races": [
     {
       "race_key": "2026-09-13|PARISLONGCHAMP|3",
@@ -1647,10 +1647,10 @@
       "structured_file": "structured/2026-12-08_PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE_1.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-08T05:17:37.544598+00:00",
+      "discovered_at": "2026-12-08T17:00:23.441546+00:00",
       "result_status": "pending",
       "created_at": "2026-12-06T17:50:33.544592+00:00",
-      "updated_at": "2026-12-08T05:17:37.545002+00:00"
+      "updated_at": "2026-12-08T17:00:23.442004+00:00"
     },
     {
       "race_key": "2026-12-09|PARIS-VINCENNES - PRIX DE PORTBAIL|1",
@@ -1667,10 +1667,30 @@
       "structured_file": "structured/2026-12-09_PARIS-VINCENNES - PRIX DE PORTBAIL_1.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-08T05:17:37.366384+00:00",
+      "discovered_at": "2026-12-08T17:00:23.277290+00:00",
       "result_status": "pending",
       "created_at": "2026-12-07T17:23:44.258505+00:00",
-      "updated_at": "2026-12-08T05:17:37.366774+00:00"
+      "updated_at": "2026-12-08T17:00:23.277802+00:00"
+    },
+    {
+      "race_key": "2026-12-10|PARIS-VINCENNES - PRIX JEAN BOILLEREAU|1",
+      "date": "2026-12-10",
+      "track": "PARIS-VINCENNES - PRIX JEAN BOILLEREAU",
+      "race_number": 1,
+      "race_name": "ATTELE",
+      "race_type": "ATTELE",
+      "distance": 2100,
+      "runners_count": 16,
+      "horse_count": 16,
+      "source_url": "https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_10-12-2026.pdf",
+      "source_file": "live_program_JH_PMUB_DU_10-12-2026_9b3d850dfa.pdf",
+      "structured_file": "structured/2026-12-10_PARIS-VINCENNES - PRIX JEAN BOILLEREAU_1.json",
+      "status": "validated",
+      "prediction_status": "pending",
+      "discovered_at": "2026-12-08T17:00:23.120288+00:00",
+      "result_status": "pending",
+      "created_at": "2026-12-08T17:00:19.203013+00:00",
+      "updated_at": "2026-12-08T17:00:23.120776+00:00"
     }
   ]
 }

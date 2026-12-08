@@ -1117,6 +1117,27 @@
       "prediction_id": "2026-12-09|PARIS-VINCENNES - PRIX DE PORTBAIL|1|2026-12-07T17:23:57.723677+00:00",
       "model_version": "v4-evidence-no-press",
       "telegram_message_id": 289
+    },
+    "2026-12-10|PARIS-VINCENNES - PRIX JEAN BOILLEREAU|1": {
+      "signature": {
+        "decision": "NO_BET",
+        "candidates_in_order": [
+          13,
+          7,
+          10,
+          11,
+          14
+        ],
+        "gate_reasons": [
+          "economic_validation_unavailable",
+          "insufficient_verified_history",
+          "low_model_confidence"
+        ]
+      },
+      "sent_at": "2026-12-08T17:00:28.814638+00:00",
+      "prediction_id": "2026-12-10|PARIS-VINCENNES - PRIX JEAN BOILLEREAU|1|2026-12-08T17:00:28.112043+00:00",
+      "model_version": "v4-evidence-no-press",
+      "telegram_message_id": 290
     }
   }
 }
