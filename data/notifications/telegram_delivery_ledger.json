@@ -1138,6 +1138,27 @@
       "prediction_id": "2026-12-10|PARIS-VINCENNES - PRIX JEAN BOILLEREAU|1|2026-12-08T17:00:28.112043+00:00",
       "model_version": "v4-evidence-no-press",
       "telegram_message_id": 290
+    },
+    "2026-12-11|DEAUVILLE-LA TOUQUES NOCTURNE|8": {
+      "signature": {
+        "decision": "NO_BET",
+        "candidates_in_order": [
+          2,
+          3,
+          13,
+          4,
+          7
+        ],
+        "gate_reasons": [
+          "economic_validation_unavailable",
+          "insufficient_verified_history",
+          "low_model_confidence"
+        ]
+      },
+      "sent_at": "2026-12-09T19:14:57.205706+00:00",
+      "prediction_id": "2026-12-11|DEAUVILLE-LA TOUQUES NOCTURNE|8|2026-12-09T19:14:56.662677+00:00",
+      "model_version": "v4-evidence-no-press",
+      "telegram_message_id": 291
     }
   }
 }
