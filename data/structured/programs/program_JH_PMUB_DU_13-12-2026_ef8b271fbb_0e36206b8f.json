@@ -1,0 +1,225 @@
+{
+    "document_type": "program",
+    "source_file": "program_JH_PMUB_DU_13-12-2026_ef8b271fbb_0e36206b8f.txt",
+    "parsed_at": "2026-12-12T10:15:53.448192Z",
+    "date": "2026-12-13",
+    "race": {
+        "race_name": "PRIX DU BOURBONNAIS-AMERIQUE RACES Q2",
+        "track": "PARIS-VINCENNES",
+        "race_number": 4,
+        "race_type": "ATTELE",
+        "runners_count": 18,
+        "distance": 2850,
+        "prize_euros": 120000
+    },
+    "horses": [
+        {
+            "number": 1,
+            "horse": "READY STAR",
+            "description": ""
+        },
+        {
+            "number": 2,
+            "horse": "JET EXPRESS",
+            "description": ""
+        },
+        {
+            "number": 3,
+            "horse": "JEANNETTE PRIORY",
+            "description": ""
+        },
+        {
+            "number": 4,
+            "horse": "KING OPERA",
+            "description": ""
+        },
+        {
+            "number": 5,
+            "horse": "KANTO AVIS",
+            "description": ""
+        },
+        {
+            "number": 6,
+            "horse": "HARMONY DU RABUTIN",
+            "description": ""
+        },
+        {
+            "number": 7,
+            "horse": "HARLEY GEMA",
+            "description": ""
+        },
+        {
+            "number": 8,
+            "horse": "KEEP GOING",
+            "description": ""
+        },
+        {
+            "number": 9,
+            "horse": "IDEAL LIGNERIES",
+            "description": ""
+        },
+        {
+            "number": 10,
+            "horse": "LOMBOK JIEL",
+            "description": ""
+        },
+        {
+            "number": 11,
+            "horse": "KRACK TIME ATOUT",
+            "description": ""
+        },
+        {
+            "number": 12,
+            "horse": "IGUSKI SAUTONNE",
+            "description": ""
+        },
+        {
+            "number": 13,
+            "horse": "JOSH POWER",
+            "description": ""
+        },
+        {
+            "number": 14,
+            "horse": "JUSHUA TREE",
+            "description": ""
+        },
+        {
+            "number": 15,
+            "horse": "KOCTEL DU DAIN",
+            "description": ""
+        },
+        {
+            "number": 16,
+            "horse": "HOKKAIDO JIEL",
+            "description": ""
+        },
+        {
+            "number": 17,
+            "horse": "HOOKER BERRY",
+            "description": ""
+        },
+        {
+            "number": 18,
+            "horse": "IDAO DE TILLARD",
+            "description": ""
+        }
+    ],
+    "program_table_mapping_status": "unmapped",
+    "rankings": {
+        "favorites": [
+            10,
+            18,
+            9,
+            15,
+            14,
+            12,
+            8
+        ],
+        "form": [
+            18,
+            14,
+            12,
+            8,
+            1
+        ],
+        "class": [
+            15,
+            10,
+            9,
+            5,
+            13
+        ],
+        "progress": [
+            7,
+            9,
+            10,
+            13,
+            17
+        ],
+        "regularity": [
+            1,
+            18,
+            14,
+            5,
+            6
+        ]
+    },
+    "press_odds": {
+        "tierce_magazine": {
+            "1": {
+                "fractional": "24/1",
+                "decimal": 25.0
+            },
+            "2": {
+                "fractional": "62/1",
+                "decimal": 63.0
+            },
+            "3": {
+                "fractional": "36/1",
+                "decimal": 37.0
+            },
+            "4": {
+                "fractional": "45/1",
+                "decimal": 46.0
+            },
+            "5": {
+                "fractional": "21/1",
+                "decimal": 22.0
+            },
+            "6": {
+                "fractional": "10/1",
+                "decimal": 11.0
+            },
+            "7": {
+                "fractional": "9/1",
+                "decimal": 10.0
+            },
+            "8": {
+                "fractional": "40/1",
+                "decimal": 41.0
+            },
+            "9": {
+                "fractional": "14/1",
+                "decimal": 15.0
+            },
+            "10": {
+                "fractional": "25/1",
+                "decimal": 26.0
+            },
+            "11": {
+                "fractional": "5/1",
+                "decimal": 6.0
+            },
+            "12": {
+                "fractional": "12/1",
+                "decimal": 13.0
+            },
+            "13": {
+                "fractional": "34/1",
+                "decimal": 35.0
+            },
+            "14": {
+                "fractional": "32/1",
+                "decimal": 33.0
+            },
+            "15": {
+                "fractional": "36/1",
+                "decimal": 37.0
+            },
+            "16": {
+                "fractional": "16/1",
+                "decimal": 17.0
+            },
+            "17": {
+                "fractional": "27/1",
+                "decimal": 28.0
+            },
+            "18": {
+                "fractional": "6/1",
+                "decimal": 7.0
+            }
+        }
+    },
+    "press_odds_status": "observed_in_program",
+    "published_arrival": []
+}
