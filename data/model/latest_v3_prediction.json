@@ -1,9 +1,431 @@
 {
-  "prediction_id": null,
-  "generated_at": "2026-12-12T08:20:29.259825+00:00",
-  "model_version": null,
-  "mode": "v3_unavailable",
-  "reason": "no_unfinished_current_or_future_race",
+  "prediction_id": "2026-12-14|CHANTILLY|5|2026-12-12T20:57:28.544372+00:00",
+  "generated_at": "2026-12-12T20:57:28.544384+00:00",
+  "model_version": "v4-evidence-no-press",
+  "model_fingerprint": "85e56c02ff8b9f009959f1c8ec4b1d0c0b71b5424c7d01e08a1d787fab68af90",
+  "source_program_fingerprint": "ef7c1ed293c8da6540e69f09670de16b13cdc8157c056ac985c1510af909b564",
+  "mode": "v5_market_opportunity_layer",
+  "race_key": "2026-12-14|CHANTILLY|5",
+  "race": {
+    "date": "2026-12-14",
+    "track": "CHANTILLY",
+    "race_number": 5,
+    "race_name": "PRIX DE LA PISTE DES LIONS",
+    "race_type": "PLAT",
+    "distance": 1600,
+    "runners_count": 16
+  },
+  "truth_gate": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "press_independent": true,
+    "post_race_data_excluded": true
+  },
+  "press_dependency": false,
+  "post_race_feature_policy": "hard_exclusion",
+  "feature_health": {
+    "runners": 16,
+    "history_coverage": 0.875,
+    "course_coverage": 0.562,
+    "distance_coverage": 0.812,
+    "complete_rows": 1.0,
+    "identity_sources": {
+      "normalized_name": 16
+    },
+    "history_starts_sorted": [
+      0,
+      0,
+      2,
+      2,
+      3,
+      6,
+      8,
+      9,
+      9,
+      10,
+      11,
+      15,
+      18,
+      22,
+      27,
+      34
+    ],
+    "distance_starts_sorted": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      4,
+      4,
+      5,
+      6,
+      7,
+      8,
+      8,
+      17,
+      20,
+      21,
+      25
+    ]
+  },
+  "confidence": "low",
+  "model_agreement": "low",
   "recommended_numbers": [],
-  "ranked_horses": []
+  "final_five": [
+    5,
+    1,
+    3,
+    16,
+    4
+  ],
+  "ranked_horses": [
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 5,
+      "horse_name": "DUBALAA",
+      "probability_winner": 0.12216,
+      "raw_probability_winner": 0.185799,
+      "probability_top3": 0.339717,
+      "probability_top5": 0.512237,
+      "ensemble_score": 0.324366,
+      "model_disagreement": 0.13334,
+      "data_completeness": 1.0,
+      "predicted_rank": 1
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 1,
+      "horse_name": "FERRARI FEVER",
+      "probability_winner": 0.106562,
+      "raw_probability_winner": 0.162075,
+      "probability_top3": 0.332698,
+      "probability_top5": 0.515113,
+      "ensemble_score": 0.314023,
+      "model_disagreement": 0.144154,
+      "data_completeness": 1.0,
+      "predicted_rank": 2
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 3,
+      "horse_name": "OLYMPIC MESSAGE",
+      "probability_winner": 0.112209,
+      "raw_probability_winner": 0.170664,
+      "probability_top3": 0.329218,
+      "probability_top5": 0.5032,
+      "ensemble_score": 0.312704,
+      "model_disagreement": 0.135806,
+      "data_completeness": 1.0,
+      "predicted_rank": 3
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 16,
+      "horse_name": "AVENTINO",
+      "probability_winner": 0.101819,
+      "raw_probability_winner": 0.154861,
+      "probability_top3": 0.321027,
+      "probability_top5": 0.500106,
+      "ensemble_score": 0.303109,
+      "model_disagreement": 0.140978,
+      "data_completeness": 1.0,
+      "predicted_rank": 4
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 4,
+      "horse_name": "TEN HORNS",
+      "probability_winner": 0.087375,
+      "raw_probability_winner": 0.132893,
+      "probability_top3": 0.300698,
+      "probability_top5": 0.477774,
+      "ensemble_score": 0.281894,
+      "model_disagreement": 0.140814,
+      "data_completeness": 1.0,
+      "predicted_rank": 5
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 15,
+      "horse_name": "APOGEO",
+      "probability_winner": 0.086779,
+      "raw_probability_winner": 0.131986,
+      "probability_top3": 0.298998,
+      "probability_top5": 0.476588,
+      "ensemble_score": 0.280537,
+      "model_disagreement": 0.140705,
+      "data_completeness": 1.0,
+      "predicted_rank": 6
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 7,
+      "horse_name": "KRASKHOV",
+      "probability_winner": 0.083879,
+      "raw_probability_winner": 0.127576,
+      "probability_top3": 0.290614,
+      "probability_top5": 0.464909,
+      "ensemble_score": 0.272767,
+      "model_disagreement": 0.137741,
+      "data_completeness": 1.0,
+      "predicted_rank": 7
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 6,
+      "horse_name": "LIBECCIO WIND",
+      "probability_winner": 0.072202,
+      "raw_probability_winner": 0.109816,
+      "probability_top3": 0.278823,
+      "probability_top5": 0.456703,
+      "ensemble_score": 0.259797,
+      "model_disagreement": 0.141631,
+      "data_completeness": 1.0,
+      "predicted_rank": 8
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 11,
+      "horse_name": "REVE DE VALLARSA",
+      "probability_winner": 0.075743,
+      "raw_probability_winner": 0.115201,
+      "probability_top3": 0.276245,
+      "probability_top5": 0.448537,
+      "ensemble_score": 0.258641,
+      "model_disagreement": 0.13611,
+      "data_completeness": 1.0,
+      "predicted_rank": 9
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 9,
+      "horse_name": "AZIMUTS",
+      "probability_winner": 0.022186,
+      "raw_probability_winner": 0.033744,
+      "probability_top3": 0.165353,
+      "probability_top5": 0.306685,
+      "ensemble_score": 0.151066,
+      "model_disagreement": 0.111451,
+      "data_completeness": 1.0,
+      "predicted_rank": 10
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 14,
+      "horse_name": "ROSAPENNA",
+      "probability_winner": 0.022186,
+      "raw_probability_winner": 0.033744,
+      "probability_top3": 0.165353,
+      "probability_top5": 0.306685,
+      "ensemble_score": 0.151066,
+      "model_disagreement": 0.111451,
+      "data_completeness": 1.0,
+      "predicted_rank": 11
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 10,
+      "horse_name": "TASHANKA",
+      "probability_winner": 0.021828,
+      "raw_probability_winner": 0.0332,
+      "probability_top3": 0.163206,
+      "probability_top5": 0.302901,
+      "ensemble_score": 0.149109,
+      "model_disagreement": 0.110129,
+      "data_completeness": 1.0,
+      "predicted_rank": 12
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 8,
+      "horse_name": "WOOD MING",
+      "probability_winner": 0.021693,
+      "raw_probability_winner": 0.032994,
+      "probability_top3": 0.162334,
+      "probability_top5": 0.300963,
+      "ensemble_score": 0.148243,
+      "model_disagreement": 0.10942,
+      "data_completeness": 1.0,
+      "predicted_rank": 13
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 2,
+      "horse_name": "TESTIFY",
+      "probability_winner": 0.021651,
+      "raw_probability_winner": 0.032931,
+      "probability_top3": 0.162141,
+      "probability_top5": 0.30102,
+      "ensemble_score": 0.148137,
+      "model_disagreement": 0.109471,
+      "data_completeness": 1.0,
+      "predicted_rank": 14
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 13,
+      "horse_name": "VICTORY FOLIE",
+      "probability_winner": 0.021013,
+      "raw_probability_winner": 0.03196,
+      "probability_top3": 0.158225,
+      "probability_top5": 0.294182,
+      "ensemble_score": 0.144586,
+      "model_disagreement": 0.107076,
+      "data_completeness": 1.0,
+      "predicted_rank": 15
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "horse_number": 12,
+      "horse_name": "ABIAT",
+      "probability_winner": 0.020714,
+      "raw_probability_winner": 0.031505,
+      "probability_top3": 0.156291,
+      "probability_top5": 0.291068,
+      "ensemble_score": 0.14289,
+      "model_disagreement": 0.105992,
+      "data_completeness": 1.0,
+      "predicted_rank": 16
+    }
+  ],
+  "race_opportunity": {
+    "tier": "C",
+    "model_quality_score": 47.49,
+    "market_edge_available": false,
+    "market_evidence_source": null,
+    "market_evidence_captured_at": null,
+    "value_candidates": [],
+    "top_candidate_margin": 0.010343,
+    "top5_mean_top3_probability": 0.324672,
+    "top5_mean_top5_probability": 0.501686,
+    "top5_mean_model_agreement": 0.860982,
+    "top5_mean_data_completeness": 1.0,
+    "reasons": [
+      "tight_top_candidates",
+      "elevated_model_disagreement",
+      "complete_pre_race_data"
+    ],
+    "policy": {
+      "race_quality_is_not_profitability": true,
+      "market_prices_must_be_observed": true,
+      "probabilities_are_not_prices": true,
+      "winner_probabilities_are_race_normalized": true,
+      "normalization_does_not_prove_calibration": true,
+      "market_edge_does_not_authorize_betting": true
+    }
+  },
+  "selection_filter": {
+    "decision": "NO_BET",
+    "gate_reasons": [
+      "top_win_prob_low:0.122<0.18",
+      "jockey_coverage_low:0.00<0.2"
+    ],
+    "recommended_numbers": [],
+    "research_numbers": [
+      5,
+      1,
+      3
+    ],
+    "top_win_probability": 0.12216,
+    "edge_vs_uniform": 0.05966,
+    "score_separation": 0.065725,
+    "coverage": {
+      "history_coverage": 0.875,
+      "jockey_coverage": 0.0,
+      "trainer_coverage": 0.0,
+      "mean_history_starts": 11.0
+    },
+    "baseline_win_prob": 0.0625,
+    "history_requirement_relaxed": false,
+    "effective_min_mean_history_starts": 1.5
+  },
+  "selection_policy": "independent_evidence_ensemble_with_disagreement_penalty_plus_race_opportunity_and_strict_selection_filters",
+  "autopilot_guard": {
+    "health": "stable_observation",
+    "decision": "PASS",
+    "gate_reasons": [
+      "insufficient_verified_history",
+      "low_model_confidence",
+      "economic_validation_unavailable"
+    ],
+    "recent_verified_predictions": 12,
+    "recent_winner_hit_rate": 0.1667,
+    "recent_winner_in_top3_rate": 0.4167,
+    "recent_order_engine_winner_hit_rate": 0.1667,
+    "recent_exact_top3_order_rate": 0.0,
+    "recent_exact_top5_order_rate": 0.0,
+    "recent_recommended_hit_average": 1.917,
+    "engine_attribution": {
+      "strength": {
+        "winner_hit_rate": 0.1667,
+        "winner_in_top3_rate": 0.4167,
+        "winner_in_top5_rate": 0.5,
+        "avg_actual_top3_covered_by_top3": 1.25,
+        "avg_actual_top3_covered_by_top5": 1.833,
+        "avg_actual_top5_covered_by_top5": 2.083,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.5
+      },
+      "order": {
+        "winner_hit_rate": 0.1667,
+        "winner_in_top3_rate": 0.25,
+        "winner_in_top5_rate": 0.3333,
+        "avg_actual_top3_covered_by_top3": 1.0,
+        "avg_actual_top3_covered_by_top5": 1.167,
+        "avg_actual_top5_covered_by_top5": 1.25,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.25
+      },
+      "fused": {
+        "winner_hit_rate": 0.1667,
+        "winner_in_top3_rate": 0.4167,
+        "winner_in_top5_rate": 0.5,
+        "avg_actual_top3_covered_by_top3": 1.25,
+        "avg_actual_top3_covered_by_top5": 1.667,
+        "avg_actual_top5_covered_by_top5": 1.917,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.5
+      }
+    },
+    "order_walk_forward_pairwise_accuracy": 0.6013,
+    "feature_drift_severity": "unrated",
+    "economic_validation_status": "awaiting_market_odds",
+    "economic_validation_roi": null,
+    "prediction_confidence": "low",
+    "confidence_reasons": [
+      "top candidates are tightly separated"
+    ],
+    "difficulty": {},
+    "gate_policy": {
+      "PASS_means_insufficient_or_unstable_evidence": true,
+      "PLAY_CANDIDATE_is_not_a_guarantee_of_outcome_or_profit": true,
+      "insufficient_verified_history_blocks": true,
+      "severe_feature_drift_blocks": true,
+      "low_confidence_blocks": true,
+      "engine_disagreement_blocks": false,
+      "high_difficulty_blocks": true,
+      "degraded_recent_winner_accuracy_blocks": true,
+      "order_engine_below_random_baseline_blocks": true,
+      "missing_or_negative_economic_validation_blocks": true
+    }
+  },
+  "research_numbers": [
+    5,
+    1,
+    3
+  ],
+  "live_decision": "NO_BET",
+  "mode_detail": "research_only",
+  "no_bet_reason": [
+    "insufficient_verified_history",
+    "low_model_confidence",
+    "economic_validation_unavailable",
+    "top_win_prob_low:0.122<0.18",
+    "jockey_coverage_low:0.00<0.2"
+  ]
 }

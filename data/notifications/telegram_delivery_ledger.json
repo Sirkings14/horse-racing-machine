@@ -1200,6 +1200,27 @@
       "prediction_id": "2026-12-13|PARIS-VINCENNES|4|2026-12-11T22:14:18.644958+00:00",
       "model_version": "v4-evidence-no-press",
       "telegram_message_id": 293
+    },
+    "2026-12-14|CHANTILLY|5": {
+      "signature": {
+        "decision": "NO_BET",
+        "candidates_in_order": [
+          5,
+          1,
+          3,
+          16,
+          4
+        ],
+        "gate_reasons": [
+          "economic_validation_unavailable",
+          "insufficient_verified_history",
+          "low_model_confidence"
+        ]
+      },
+      "sent_at": "2026-12-12T20:57:28.986546+00:00",
+      "prediction_id": "2026-12-14|CHANTILLY|5|2026-12-12T20:57:28.544372+00:00",
+      "model_version": "v4-evidence-no-press",
+      "telegram_message_id": 294
     }
   }
 }
