@@ -1,0 +1,207 @@
+{
+    "document_type": "program",
+    "source_file": "program_JH_PMUB_DU_14-12-2026_77f87d85b0_1da7ef7ce5.txt",
+    "parsed_at": "2026-12-13T08:07:02.824049Z",
+    "date": "2026-12-14",
+    "race": {
+        "race_name": "PRIX DE LA PISTE DES LIONS",
+        "track": "CHANTILLY",
+        "race_number": 5,
+        "race_type": "PLAT",
+        "runners_count": 16,
+        "distance": 1600,
+        "prize_euros": 50900
+    },
+    "horses": [
+        {
+            "number": 1,
+            "horse": "FERRARI FEVER",
+            "description": ""
+        },
+        {
+            "number": 2,
+            "horse": "TESTIFY",
+            "description": ""
+        },
+        {
+            "number": 3,
+            "horse": "OLYMPIC MESSAGE",
+            "description": ""
+        },
+        {
+            "number": 4,
+            "horse": "TEN HORNS",
+            "description": ""
+        },
+        {
+            "number": 5,
+            "horse": "DUBALAA",
+            "description": ""
+        },
+        {
+            "number": 6,
+            "horse": "LIBECCIO WIND",
+            "description": ""
+        },
+        {
+            "number": 7,
+            "horse": "KRASKHOV",
+            "description": ""
+        },
+        {
+            "number": 8,
+            "horse": "WOOD MING",
+            "description": ""
+        },
+        {
+            "number": 9,
+            "horse": "AZIMUTS",
+            "description": ""
+        },
+        {
+            "number": 10,
+            "horse": "TASHANKA",
+            "description": ""
+        },
+        {
+            "number": 11,
+            "horse": "REVE DE VALLARSA",
+            "description": ""
+        },
+        {
+            "number": 12,
+            "horse": "ABIAT",
+            "description": ""
+        },
+        {
+            "number": 13,
+            "horse": "VICTORY FOLIE",
+            "description": ""
+        },
+        {
+            "number": 14,
+            "horse": "ROSAPENNA",
+            "description": ""
+        },
+        {
+            "number": 15,
+            "horse": "APOGEO",
+            "description": ""
+        },
+        {
+            "number": 16,
+            "horse": "AVENTINO",
+            "description": ""
+        }
+    ],
+    "program_table_mapping_status": "unmapped",
+    "rankings": {
+        "favorites": [
+            4,
+            1,
+            3,
+            5,
+            6,
+            16,
+            14
+        ],
+        "form": [
+            3,
+            1,
+            5,
+            6,
+            4
+        ],
+        "class": [
+            16,
+            14,
+            7,
+            4,
+            5
+        ],
+        "progress": [
+            13,
+            8,
+            1,
+            7,
+            11
+        ],
+        "regularity": [
+            6,
+            4,
+            5,
+            3,
+            16
+        ]
+    },
+    "press_odds": {
+        "tierce_magazine": {
+            "1": {
+                "fractional": "3/1",
+                "decimal": 4.0
+            },
+            "2": {
+                "fractional": "9/1",
+                "decimal": 10.0
+            },
+            "3": {
+                "fractional": "7/1",
+                "decimal": 8.0
+            },
+            "4": {
+                "fractional": "5/1",
+                "decimal": 6.0
+            },
+            "5": {
+                "fractional": "33/1",
+                "decimal": 34.0
+            },
+            "6": {
+                "fractional": "41/1",
+                "decimal": 42.0
+            },
+            "7": {
+                "fractional": "27/1",
+                "decimal": 28.0
+            },
+            "8": {
+                "fractional": "53/1",
+                "decimal": 54.0
+            },
+            "9": {
+                "fractional": "23/1",
+                "decimal": 24.0
+            },
+            "10": {
+                "fractional": "15/1",
+                "decimal": 16.0
+            },
+            "11": {
+                "fractional": "58/1",
+                "decimal": 59.0
+            },
+            "12": {
+                "fractional": "24/1",
+                "decimal": 25.0
+            },
+            "13": {
+                "fractional": "36/1",
+                "decimal": 37.0
+            },
+            "14": {
+                "fractional": "6/1",
+                "decimal": 7.0
+            },
+            "15": {
+                "fractional": "7/1",
+                "decimal": 8.0
+            },
+            "16": {
+                "fractional": "4/1",
+                "decimal": 5.0
+            }
+        }
+    },
+    "press_odds_status": "observed_in_program",
+    "published_arrival": []
+}
