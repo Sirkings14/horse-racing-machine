@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T06:37:35.122021+00:00",
+  "updated_at": "2026-12-14T23:05:40.058415+00:00",
   "races": [
     {
       "race_key": "2026-09-13|PARISLONGCHAMP|3",
@@ -1767,10 +1767,10 @@
       "structured_file": "structured/2026-12-14_CHANTILLY_5.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-14T06:37:35.121536+00:00",
+      "discovered_at": "2026-12-14T23:05:40.057913+00:00",
       "result_status": "pending",
       "created_at": "2026-12-12T20:56:46.160999+00:00",
-      "updated_at": "2026-12-14T06:37:35.122000+00:00"
+      "updated_at": "2026-12-14T23:05:40.058398+00:00"
     },
     {
       "race_key": "2026-12-15|PAU|3",
@@ -1787,10 +1787,30 @@
       "structured_file": "structured/2026-12-15_PAU_3.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-14T06:37:34.969466+00:00",
+      "discovered_at": "2026-12-14T23:05:39.768599+00:00",
       "result_status": "pending",
       "created_at": "2026-12-13T20:11:02.897700+00:00",
-      "updated_at": "2026-12-14T06:37:34.970080+00:00"
+      "updated_at": "2026-12-14T23:05:39.768968+00:00"
+    },
+    {
+      "race_key": "2026-12-16|PARIS-VINCENNES|1",
+      "date": "2026-12-16",
+      "track": "PARIS-VINCENNES",
+      "race_number": 1,
+      "race_name": "PRIX POITOU-CHARENTES",
+      "race_type": "ATTELE",
+      "distance": 2850,
+      "runners_count": 14,
+      "horse_count": 14,
+      "source_url": "https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_16-12-2026.pdf",
+      "source_file": "live_program_JH_PMUB_DU_16-12-2026_72f81052c9.pdf",
+      "structured_file": "structured/2026-12-16_PARIS-VINCENNES_1.json",
+      "status": "validated",
+      "prediction_status": "pending",
+      "discovered_at": "2026-12-14T23:05:39.527004+00:00",
+      "result_status": "pending",
+      "created_at": "2026-12-14T23:05:21.331982+00:00",
+      "updated_at": "2026-12-14T23:05:39.527387+00:00"
     }
   ]
 }
