@@ -1284,6 +1284,27 @@
       "prediction_id": "2026-12-17|PARIS-VINCENNES - PRIX DE ROANNE|1|2026-12-16T01:27:35.604395+00:00",
       "model_version": "v4-evidence-no-press",
       "telegram_message_id": 297
+    },
+    "2026-12-18|NOCTURNE|8": {
+      "signature": {
+        "decision": "NO_BET",
+        "candidates_in_order": [
+          3,
+          11,
+          9,
+          2,
+          1
+        ],
+        "gate_reasons": [
+          "economic_validation_unavailable",
+          "insufficient_verified_history",
+          "low_model_confidence"
+        ]
+      },
+      "sent_at": "2026-12-16T18:11:16.697861+00:00",
+      "prediction_id": "2026-12-18|NOCTURNE|8|2026-12-16T18:11:16.185301+00:00",
+      "model_version": "v4-evidence-no-press",
+      "telegram_message_id": 298
     }
   }
 }
