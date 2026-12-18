@@ -88,8 +88,10 @@ def _group_races(rows: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
     return dict(groups)
 
 
-def _fit_race_relative_model(rows: list[dict[str, Any]], target_field: str) -> V3LogisticModel:
-    """Fit using per-race relative features, matching the live one-race inference path."""
+def _race_relative_training_data(
+    rows: list[dict[str, Any]], target_field: str
+) -> tuple[np.ndarray, np.ndarray]:
+    """Build supervised matrices race-by-race, matching live inference feature context."""
     feature_blocks = []
     label_blocks = []
     groups = _group_races(rows)
@@ -102,8 +104,12 @@ def _fit_race_relative_model(rows: list[dict[str, Any]], target_field: str) -> V
             label_blocks.extend(labels)
     if not feature_blocks:
         raise ValueError(f"No known labels available for target {target_field}.")
-    x = np.vstack(feature_blocks)
-    y = np.asarray(label_blocks, dtype=float)
+    return np.vstack(feature_blocks), np.asarray(label_blocks, dtype=float)
+
+
+def _fit_race_relative_model(rows: list[dict[str, Any]], target_field: str) -> V3LogisticModel:
+    """Fit using per-race relative features, matching the live one-race inference path."""
+    x, y = _race_relative_training_data(rows, target_field)
     positive = float(y.sum())
     negative = float(len(y) - positive)
     if positive <= 0 or negative <= 0:
