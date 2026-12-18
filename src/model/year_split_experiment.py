@@ -248,12 +248,16 @@ def run_experiment() -> dict[str, Any]:
         raise ValueError("Verified historical dataset is empty.")
 
     dated = [r for r in source_rows if _date(r) is not None]
+    if not dated:
+        raise ValueError("The verified dataset contains no valid race dates.")
     latest_date = max(_date(r) for r in dated).isoformat()
-    program_history = load_program_history(exclude_on_or_after=(date.fromisoformat(latest_date).replace(day=date.fromisoformat(latest_date).day) ).isoformat())
-    # Program-only rows carry no outcomes. The profiler processes all dates in order
-    # and prevents same-date races from teaching one another.
+    program_history = load_program_history(exclude_on_or_after=latest_date)
+    # Program-only rows enrich prior-start/course/distance experience, but are
+    # never supervised examples and must not inflate train/evaluation race counts.
+    # The profiler processes all dates in order and isolates same-date races.
     profiled = build_walk_forward_profiles(program_history + dated)
-    train_rows, evaluation_rows, split_counts = split_rows_by_year(profiled)
+    supervised_profiled = [r for r in profiled if not r.get("_program_only_history")]
+    train_rows, evaluation_rows, split_counts = split_rows_by_year(supervised_profiled)
     train_year_counts = {str(y): sum(1 for r in train_rows if _date(r).year == y) for y in TRAIN_YEARS}
     eval_years = sorted({_date(r).year for r in evaluation_rows})
     if any(train_year_counts[str(y)] == 0 for y in TRAIN_YEARS):
