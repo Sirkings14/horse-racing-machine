@@ -9,6 +9,8 @@ It produces a research candidate and report for human review only.
 import json
 from collections import defaultdict
 from datetime import date
+
+import numpy as np
 from pathlib import Path
 from typing import Any
 
@@ -19,9 +21,10 @@ from src.model.calibration import (
     fit_sigmoid_calibrator,
 )
 from src.model.historical_profile import build_walk_forward_profiles
+from src.model.v3_features import FEATURE_NAMES, build_v3_matrix
 from src.model.v3_model import (
+    V3LogisticModel,
     evaluation_labels_complete,
-    fit_v3_model,
     known_binary_targets,
     normalize_race_probabilities,
 )
@@ -85,6 +88,43 @@ def _group_races(rows: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
     return dict(groups)
 
 
+def _fit_race_relative_model(rows: list[dict[str, Any]], target_field: str) -> V3LogisticModel:
+    """Fit using per-race relative features, matching the live one-race inference path."""
+    feature_blocks = []
+    label_blocks = []
+    groups = _group_races(rows)
+    for key in sorted(groups):
+        race_rows = groups[key]
+        matrix = build_v3_matrix(race_rows)
+        indices, labels = known_binary_targets(race_rows, target_field)
+        if indices:
+            feature_blocks.append(matrix[indices])
+            label_blocks.extend(labels)
+    if not feature_blocks:
+        raise ValueError(f"No known labels available for target {target_field}.")
+    x = np.vstack(feature_blocks)
+    y = np.asarray(label_blocks, dtype=float)
+    positive = float(y.sum())
+    negative = float(len(y) - positive)
+    if positive <= 0 or negative <= 0:
+        raise ValueError(f"Training data for {target_field} needs positive and negative labels.")
+    mean = x.mean(axis=0)
+    std = np.where(x.std(axis=0) < 1e-9, 1.0, x.std(axis=0))
+    z = (x - mean) / std
+    weights = np.where(y > 0.5, negative / positive, 1.0)
+    intercept = float(np.log(positive / negative))
+    coefficients = np.zeros(z.shape[1], dtype=float)
+    for _ in range(MODEL_EPOCHS):
+        probability = 1.0 / (1.0 + np.exp(-np.clip(intercept + z @ coefficients, -30.0, 30.0)))
+        error = (probability - y) * weights
+        intercept -= 0.03 * float(error.mean())
+        coefficients -= 0.03 * ((z.T @ error) / len(y) + 1.5 * coefficients / len(y))
+    return V3LogisticModel(
+        list(FEATURE_NAMES), mean.tolist(), std.tolist(), intercept,
+        coefficients.tolist(), negative / positive,
+    )
+
+
 def _fit_calibrators_from_2025_oof(
     profiled_rows: list[dict[str, Any]],
     train_rows: list[dict[str, Any]],
@@ -120,7 +160,7 @@ def _fit_calibrators_from_2025_oof(
         prior_rows = [r for key in prior_keys for r in train_groups[key]]
         month_report = {"month": month, "status": "evaluated", "prior_races": prior_races, "races": len(month_keys)}
         for target_name, target_field in (("winner", "won"), ("top3", "top3")):
-            model = fit_v3_model(prior_rows, target_field=target_field, epochs=MODEL_EPOCHS)
+            model = _fit_race_relative_model(prior_rows, target_field=target_field)
             for key in month_keys:
                 race_rows = all_groups[key]
                 raw = model.predict_proba(race_rows)
@@ -271,8 +311,8 @@ def run_experiment() -> dict[str, Any]:
         raise ValueError("Too few 2024-2025 training races.")
     calibrators, calibration_report = _fit_calibrators_from_2025_oof(profiled, train_rows)
 
-    winner_model = fit_v3_model(train_rows, target_field="won", epochs=MODEL_EPOCHS)
-    top3_model = fit_v3_model(train_rows, target_field="top3", epochs=MODEL_EPOCHS)
+    winner_model = _fit_race_relative_model(train_rows, target_field="won")
+    top3_model = _fit_race_relative_model(train_rows, target_field="top3")
     winner_model.calibration = calibrators["winner"]
     top3_model.calibration = calibrators["top3"]
 
@@ -301,7 +341,7 @@ def run_experiment() -> dict[str, Any]:
         "production_note": "Research-only candidate. No production model, registry, live prediction, or betting gate was changed.",
         "leakage_controls": {
             "fixed_year_boundary": "train only 2024-2025; evaluate only dates after 2025-12-31",
-            "features": "walk-forward prior-only profiles; same-date races cannot teach one another",
+            "features": "walk-forward prior-only profiles; same-date races cannot teach one another; relative features are computed within each race in both fitting and inference",
             "calibration": "2025 out-of-fold predictions from models trained only on earlier dates",
             "post_race_features": "excluded by existing V3 feature builder and historical program-only rows",
             "incomplete_result_labels": "excluded from evaluation rather than guessed",
