@@ -27,3 +27,21 @@ def test_fixed_year_split_does_not_train_on_2026_or_later():
     train, evaluation, _ = split_rows_by_year(rows)
     assert all(r["date"][:4] in {"2024", "2025"} for r in train)
     assert all(int(r["date"][:4]) > 2025 for r in evaluation)
+
+
+def test_training_relative_features_are_scoped_to_each_race():
+    import numpy as np
+    from src.model.year_split_experiment import _race_relative_training_data
+
+    race_a = [
+        {"race_key": "race-a", "horse_name": "A", "history_starts": 10, "history_win_rate": 0.8, "history_top3_rate": 0.9, "history_top5_rate": 0.9, "history_recent_top3_rate": 0.8, "history_recent_top5_rate": 0.9, "history_recent_avg_finish": 2, "course_top3_rate": 0.8, "distance_top3_rate": 0.8, "distance": 2400, "runners_count": 2, "won": 1, "top3": 1},
+        {"race_key": "race-a", "horse_name": "B", "history_starts": 2, "history_win_rate": 0.1, "history_top3_rate": 0.2, "history_top5_rate": 0.3, "history_recent_top3_rate": 0.2, "history_recent_top5_rate": 0.3, "history_recent_avg_finish": 8, "course_top3_rate": 0.2, "distance_top3_rate": 0.2, "distance": 2400, "runners_count": 2, "won": 0, "top3": 0},
+    ]
+    race_b = [
+        {"race_key": "race-b", "horse_name": "C", "history_starts": 30, "history_win_rate": 0.5, "history_top3_rate": 0.5, "history_top5_rate": 0.7, "history_recent_top3_rate": 0.5, "history_recent_top5_rate": 0.7, "history_recent_avg_finish": 4, "course_top3_rate": 0.5, "distance_top3_rate": 0.5, "distance": 1800, "runners_count": 12, "won": 1, "top3": 1},
+        {"race_key": "race-b", "horse_name": "D", "history_starts": 1, "history_win_rate": 0.0, "history_top3_rate": 0.0, "history_top5_rate": 0.0, "history_recent_top3_rate": 0.0, "history_recent_top5_rate": 0.0, "history_recent_avg_finish": 12, "course_top3_rate": 0.0, "distance_top3_rate": 0.0, "distance": 1800, "runners_count": 12, "won": 0, "top3": 0},
+    ]
+    x_alone, y_alone = _race_relative_training_data(race_a, "top3")
+    x_together, y_together = _race_relative_training_data(race_a + race_b, "top3")
+    assert np.allclose(x_alone, x_together[:2])
+    assert y_alone.tolist() == y_together[:2].tolist()
