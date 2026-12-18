@@ -32,14 +32,21 @@ jobs:
         run: python -m pytest -q tests/test_year_split_experiment.py tests/test_v3_features.py
 
   full-experiment:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'pull_request'
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v6
         with:
           sparse-checkout: |
             .github
+            data/matched
+            data/processed/programs
             data/structured/programs
+            data/structured/results
+            data/predictions
+            data/evaluation
+            data/live
+            data/rosters
             data/model
             requirements.txt
             scripts
