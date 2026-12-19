@@ -1,0 +1,431 @@
+{
+  "prediction_id": "2026-12-21|DEAUVILLE-LA TOUQUES|1|2026-12-19T17:14:32.105839+00:00",
+  "generated_at": "2026-12-19T17:14:32.105853+00:00",
+  "model_version": "v4-evidence-no-press",
+  "model_fingerprint": "85e56c02ff8b9f009959f1c8ec4b1d0c0b71b5424c7d01e08a1d787fab68af90",
+  "source_program_fingerprint": "a7d77b3f30d0e85b725127ca45ffa79ad3365b45686681fb62d7f6b095a9559f",
+  "mode": "v5_market_opportunity_layer",
+  "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+  "race": {
+    "date": "2026-12-21",
+    "track": "DEAUVILLE-LA TOUQUES",
+    "race_number": 1,
+    "race_name": "PRIX DU MONT SAINT-MICHEL",
+    "race_type": "PLAT",
+    "distance": 2500,
+    "runners_count": 16
+  },
+  "truth_gate": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "press_independent": true,
+    "post_race_data_excluded": true
+  },
+  "press_dependency": false,
+  "post_race_feature_policy": "hard_exclusion",
+  "feature_health": {
+    "runners": 16,
+    "history_coverage": 0.812,
+    "course_coverage": 0.375,
+    "distance_coverage": 0.75,
+    "complete_rows": 1.0,
+    "identity_sources": {
+      "normalized_name": 16
+    },
+    "history_starts_sorted": [
+      0,
+      0,
+      0,
+      3,
+      3,
+      5,
+      5,
+      5,
+      6,
+      7,
+      7,
+      10,
+      16,
+      18,
+      19,
+      22
+    ],
+    "distance_starts_sorted": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      9,
+      11
+    ]
+  },
+  "confidence": "low",
+  "model_agreement": "low",
+  "recommended_numbers": [],
+  "final_five": [
+    10,
+    1,
+    8,
+    9,
+    2
+  ],
+  "ranked_horses": [
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 10,
+      "horse_name": "SPANISH BREEZE CEN",
+      "probability_winner": 0.124133,
+      "raw_probability_winner": 0.164586,
+      "probability_top3": 0.336773,
+      "probability_top5": 0.51997,
+      "ensemble_score": 0.317759,
+      "model_disagreement": 0.145108,
+      "data_completeness": 1.0,
+      "predicted_rank": 1
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 1,
+      "horse_name": "KLIFF BERE",
+      "probability_winner": 0.125756,
+      "raw_probability_winner": 0.166737,
+      "probability_top3": 0.325789,
+      "probability_top5": 0.498499,
+      "ensemble_score": 0.308882,
+      "model_disagreement": 0.13548,
+      "data_completeness": 1.0,
+      "predicted_rank": 2
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 8,
+      "horse_name": "MISTER GATZ",
+      "probability_winner": 0.118967,
+      "raw_probability_winner": 0.157737,
+      "probability_top3": 0.312344,
+      "probability_top5": 0.480863,
+      "ensemble_score": 0.296028,
+      "model_disagreement": 0.131956,
+      "data_completeness": 1.0,
+      "predicted_rank": 3
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 9,
+      "horse_name": "ZAHYANA",
+      "probability_winner": 0.103974,
+      "raw_probability_winner": 0.137858,
+      "probability_top3": 0.30117,
+      "probability_top5": 0.475185,
+      "ensemble_score": 0.283185,
+      "model_disagreement": 0.137736,
+      "data_completeness": 1.0,
+      "predicted_rank": 4
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 2,
+      "horse_name": "CASSIUS",
+      "probability_winner": 0.099551,
+      "raw_probability_winner": 0.131993,
+      "probability_top3": 0.291782,
+      "probability_top5": 0.463696,
+      "ensemble_score": 0.274496,
+      "model_disagreement": 0.135447,
+      "data_completeness": 1.0,
+      "predicted_rank": 5
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 14,
+      "horse_name": "TAMYZ",
+      "probability_winner": 0.09027,
+      "raw_probability_winner": 0.119687,
+      "probability_top3": 0.290804,
+      "probability_top5": 0.471984,
+      "ensemble_score": 0.271743,
+      "model_disagreement": 0.143844,
+      "data_completeness": 1.0,
+      "predicted_rank": 6
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 3,
+      "horse_name": "QUIET KING",
+      "probability_winner": 0.088883,
+      "raw_probability_winner": 0.117849,
+      "probability_top3": 0.287213,
+      "probability_top5": 0.467504,
+      "ensemble_score": 0.268529,
+      "model_disagreement": 0.142769,
+      "data_completeness": 1.0,
+      "predicted_rank": 7
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 13,
+      "horse_name": "AGADOR",
+      "probability_winner": 0.028062,
+      "raw_probability_winner": 0.037206,
+      "probability_top3": 0.174193,
+      "probability_top5": 0.320499,
+      "ensemble_score": 0.159172,
+      "model_disagreement": 0.115675,
+      "data_completeness": 1.0,
+      "predicted_rank": 8
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 6,
+      "horse_name": "BONNIE MOON",
+      "probability_winner": 0.027854,
+      "raw_probability_winner": 0.036931,
+      "probability_top3": 0.173046,
+      "probability_top5": 0.318886,
+      "ensemble_score": 0.158208,
+      "model_disagreement": 0.11513,
+      "data_completeness": 1.0,
+      "predicted_rank": 9
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 11,
+      "horse_name": "CARDINAL POINT",
+      "probability_winner": 0.027854,
+      "raw_probability_winner": 0.036931,
+      "probability_top3": 0.173046,
+      "probability_top5": 0.318886,
+      "ensemble_score": 0.158208,
+      "model_disagreement": 0.11513,
+      "data_completeness": 1.0,
+      "predicted_rank": 10
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 15,
+      "horse_name": "ONKEL VOLLI",
+      "probability_winner": 0.027854,
+      "raw_probability_winner": 0.036931,
+      "probability_top3": 0.173046,
+      "probability_top5": 0.318886,
+      "ensemble_score": 0.158208,
+      "model_disagreement": 0.11513,
+      "data_completeness": 1.0,
+      "predicted_rank": 11
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 12,
+      "horse_name": "ROULETTE",
+      "probability_winner": 0.027763,
+      "raw_probability_winner": 0.036811,
+      "probability_top3": 0.172694,
+      "probability_top5": 0.318302,
+      "ensemble_score": 0.157884,
+      "model_disagreement": 0.114941,
+      "data_completeness": 1.0,
+      "predicted_rank": 12
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 16,
+      "horse_name": "STARAC",
+      "probability_winner": 0.027808,
+      "raw_probability_winner": 0.03687,
+      "probability_top3": 0.172683,
+      "probability_top5": 0.318178,
+      "ensemble_score": 0.157873,
+      "model_disagreement": 0.114866,
+      "data_completeness": 1.0,
+      "predicted_rank": 13
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 4,
+      "horse_name": "GOLDEN WEAVER",
+      "probability_winner": 0.027219,
+      "raw_probability_winner": 0.03609,
+      "probability_top3": 0.169887,
+      "probability_top5": 0.313377,
+      "ensemble_score": 0.155326,
+      "model_disagreement": 0.113225,
+      "data_completeness": 1.0,
+      "predicted_rank": 14
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 5,
+      "horse_name": "LE LAVANDOU",
+      "probability_winner": 0.027018,
+      "raw_probability_winner": 0.035823,
+      "probability_top3": 0.168766,
+      "probability_top5": 0.311371,
+      "ensemble_score": 0.154304,
+      "model_disagreement": 0.112515,
+      "data_completeness": 1.0,
+      "predicted_rank": 15
+    },
+    {
+      "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 7,
+      "horse_name": "CENTRICAL",
+      "probability_winner": 0.027033,
+      "raw_probability_winner": 0.035842,
+      "probability_top3": 0.168283,
+      "probability_top5": 0.309798,
+      "ensemble_score": 0.153772,
+      "model_disagreement": 0.111862,
+      "data_completeness": 1.0,
+      "predicted_rank": 16
+    }
+  ],
+  "race_opportunity": {
+    "tier": "C",
+    "model_quality_score": 46.57,
+    "market_edge_available": false,
+    "market_evidence_source": null,
+    "market_evidence_captured_at": null,
+    "value_candidates": [],
+    "top_candidate_margin": 0.008877,
+    "top5_mean_top3_probability": 0.313572,
+    "top5_mean_top5_probability": 0.487643,
+    "top5_mean_model_agreement": 0.862855,
+    "top5_mean_data_completeness": 1.0,
+    "reasons": [
+      "tight_top_candidates",
+      "elevated_model_disagreement",
+      "complete_pre_race_data"
+    ],
+    "policy": {
+      "race_quality_is_not_profitability": true,
+      "market_prices_must_be_observed": true,
+      "probabilities_are_not_prices": true,
+      "winner_probabilities_are_race_normalized": true,
+      "normalization_does_not_prove_calibration": true,
+      "market_edge_does_not_authorize_betting": true
+    }
+  },
+  "selection_filter": {
+    "decision": "NO_BET",
+    "gate_reasons": [
+      "top_win_prob_low:0.124<0.18",
+      "jockey_coverage_low:0.00<0.2"
+    ],
+    "recommended_numbers": [],
+    "research_numbers": [
+      10,
+      1,
+      8
+    ],
+    "top_win_probability": 0.124133,
+    "edge_vs_uniform": 0.061633,
+    "score_separation": 0.159551,
+    "coverage": {
+      "history_coverage": 0.8125,
+      "jockey_coverage": 0.0,
+      "trainer_coverage": 0.0,
+      "mean_history_starts": 7.875
+    },
+    "baseline_win_prob": 0.0625,
+    "history_requirement_relaxed": false,
+    "effective_min_mean_history_starts": 1.5
+  },
+  "selection_policy": "independent_evidence_ensemble_with_disagreement_penalty_plus_race_opportunity_and_strict_selection_filters",
+  "autopilot_guard": {
+    "health": "stable_observation",
+    "decision": "PASS",
+    "gate_reasons": [
+      "insufficient_verified_history",
+      "low_model_confidence",
+      "economic_validation_unavailable"
+    ],
+    "recent_verified_predictions": 12,
+    "recent_winner_hit_rate": 0.1667,
+    "recent_winner_in_top3_rate": 0.4167,
+    "recent_order_engine_winner_hit_rate": 0.1667,
+    "recent_exact_top3_order_rate": 0.0,
+    "recent_exact_top5_order_rate": 0.0,
+    "recent_recommended_hit_average": 1.917,
+    "engine_attribution": {
+      "strength": {
+        "winner_hit_rate": 0.1667,
+        "winner_in_top3_rate": 0.4167,
+        "winner_in_top5_rate": 0.5,
+        "avg_actual_top3_covered_by_top3": 1.25,
+        "avg_actual_top3_covered_by_top5": 1.833,
+        "avg_actual_top5_covered_by_top5": 2.083,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.5
+      },
+      "order": {
+        "winner_hit_rate": 0.1667,
+        "winner_in_top3_rate": 0.25,
+        "winner_in_top5_rate": 0.3333,
+        "avg_actual_top3_covered_by_top3": 1.0,
+        "avg_actual_top3_covered_by_top5": 1.167,
+        "avg_actual_top5_covered_by_top5": 1.25,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.25
+      },
+      "fused": {
+        "winner_hit_rate": 0.1667,
+        "winner_in_top3_rate": 0.4167,
+        "winner_in_top5_rate": 0.5,
+        "avg_actual_top3_covered_by_top3": 1.25,
+        "avg_actual_top3_covered_by_top5": 1.667,
+        "avg_actual_top5_covered_by_top5": 1.917,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.5
+      }
+    },
+    "order_walk_forward_pairwise_accuracy": 0.6013,
+    "feature_drift_severity": "unrated",
+    "economic_validation_status": "awaiting_market_odds",
+    "economic_validation_roi": null,
+    "prediction_confidence": "low",
+    "confidence_reasons": [
+      "top candidates are tightly separated"
+    ],
+    "difficulty": {},
+    "gate_policy": {
+      "PASS_means_insufficient_or_unstable_evidence": true,
+      "PLAY_CANDIDATE_is_not_a_guarantee_of_outcome_or_profit": true,
+      "insufficient_verified_history_blocks": true,
+      "severe_feature_drift_blocks": true,
+      "low_confidence_blocks": true,
+      "engine_disagreement_blocks": false,
+      "high_difficulty_blocks": true,
+      "degraded_recent_winner_accuracy_blocks": true,
+      "order_engine_below_random_baseline_blocks": true,
+      "missing_or_negative_economic_validation_blocks": true
+    }
+  },
+  "research_numbers": [
+    10,
+    1,
+    8
+  ],
+  "live_decision": "NO_BET",
+  "mode_detail": "research_only",
+  "no_bet_reason": [
+    "insufficient_verified_history",
+    "low_model_confidence",
+    "economic_validation_unavailable",
+    "top_win_prob_low:0.124<0.18",
+    "jockey_coverage_low:0.00<0.2"
+  ]
+}
