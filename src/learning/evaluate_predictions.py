@@ -218,10 +218,9 @@ def evaluate(prediction: dict[str, Any], result: dict[str, Any]) -> dict[str, An
     actual_top5 = result["arrival"][:5]
     ranked_top5 = _ranked_numbers(prediction)
 
-    # V4 deliberately clears final_five/recommended_numbers when NO_BET is
-    # enforced. Preserve the model's ranked candidates separately so the
-    # observation phase can still measure predictive quality without turning
-    # them into betting recommendations.
+    # V4/V5 observation modes can clear recommended_numbers when NO_BET is
+    # enforced. Preserve ranked candidates separately so evaluation measures
+    # the model output without turning those candidates into betting advice.
     ranked_candidate_mode = prediction.get("mode") in RANKED_CANDIDATE_MODES
     model_candidates = (
         ranked_top5 if ranked_candidate_mode else
