@@ -8,6 +8,7 @@ from src.matching.race_matcher import normalize_track
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 PROGRAMS_DIR = BASE_DIR / "data" / "structured" / "programs"
+LIVE_PROGRAMS_DIR = BASE_DIR / "data" / "live" / "structured"
 HISTORICAL_ROSTERS_FILE = BASE_DIR / "data" / "rosters" / "historical_rosters.json"
 
 
@@ -32,39 +33,50 @@ def build_program_runner_index() -> dict[str, dict[str, Any]]:
     unusable for result verification.
     """
     candidates: dict[str, list[dict[str, Any]]] = {}
-    for path in sorted(PROGRAMS_DIR.glob("*.json")):
-        try:
-            payload = json.loads(path.read_text(encoding="utf-8"))
-        except Exception:
-            continue
-        if not isinstance(payload, dict) or payload.get("document_type") != "program":
-            continue
-
-        race = payload.get("race") or {}
-        key = canonical_key(
-            payload.get("date") or race.get("date"),
-            race.get("track") or payload.get("track"),
-            race.get("race_number") if race.get("race_number") is not None else payload.get("race_number"),
-        )
-        if not key:
-            continue
-
-        horse_numbers = set()
-        for horse in payload.get("horses") or []:
+    # Both the historical structured-program archive and the live structured
+    # program archive contain official race rosters. The latter is where current
+    # race cards are stored; omitting it silently made recent official results
+    # unverifiable even when the validated live card was present.
+    program_sources = (
+        (PROGRAMS_DIR, "structured_program", False),
+        (LIVE_PROGRAMS_DIR, "live_structured_program", True),
+    )
+    for directory, source_type, require_validated in program_sources:
+        for path in sorted(directory.glob("*.json")):
             try:
-                number = int(horse.get("number"))
-            except (TypeError, ValueError):
+                payload = json.loads(path.read_text(encoding="utf-8"))
+            except Exception:
                 continue
-            if number > 0:
-                horse_numbers.add(number)
+            if not isinstance(payload, dict) or payload.get("document_type") != "program":
+                continue
+            if require_validated and payload.get("validation_status") != "validated":
+                continue
 
-        if horse_numbers:
-            candidates.setdefault(key, []).append({
-                "horse_numbers": horse_numbers,
-                "runners_count": len(horse_numbers),
-                "source_file": path.name,
-                "source_type": "structured_program",
-            })
+            race = payload.get("race") or {}
+            key = canonical_key(
+                payload.get("date") or race.get("date"),
+                race.get("track") or payload.get("track"),
+                race.get("race_number") if race.get("race_number") is not None else payload.get("race_number"),
+            )
+            if not key:
+                continue
+
+            horse_numbers = set()
+            for horse in payload.get("horses") or []:
+                try:
+                    number = int(horse.get("number"))
+                except (TypeError, ValueError):
+                    continue
+                if number > 0:
+                    horse_numbers.add(number)
+
+            if horse_numbers:
+                candidates.setdefault(key, []).append({
+                    "horse_numbers": horse_numbers,
+                    "runners_count": len(horse_numbers),
+                    "source_file": path.name,
+                    "source_type": source_type,
+                })
 
     historical_conflicts: dict[str, list[str]] = {}
     try:
@@ -118,7 +130,7 @@ def build_program_runner_index() -> dict[str, dict[str, Any]]:
         roster_signatures = {tuple(sorted(item["horse_numbers"])) for item in copies}
         if len(roster_signatures) == 1:
             # Stable source attribution is useful for audits and reproducibility.
-            selected = min(copies, key=lambda item: (0 if item.get("source_type") == "structured_program" else 1, item["source_file"]))
+            selected = min(copies, key=lambda item: (0 if item.get("source_type") == "structured_program" else 1 if item.get("source_type") == "live_structured_program" else 2, item["source_file"]))
             index[key] = {
                 **selected,
                 "source_count": len(copies),
