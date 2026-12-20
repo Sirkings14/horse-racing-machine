@@ -1,6 +1,10 @@
+import json
+import tempfile
 import unittest
+from pathlib import Path
+from unittest.mock import patch
 
-from src.learning.result_truth import validate_arrival
+from src.learning.result_truth import build_program_runner_index, validate_arrival
 
 
 class ResultTruthTests(unittest.TestCase):
@@ -39,6 +43,54 @@ class ResultTruthTests(unittest.TestCase):
         self.assertFalse(result["accepted_for_learning"])
         self.assertIn("duplicate_arrival_numbers", result["reason"])
 
+
+    def test_builds_roster_from_validated_live_program(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            historical_programs = root / 'historical'
+            live_programs = root / 'live'
+            historical_programs.mkdir()
+            live_programs.mkdir()
+            (live_programs / 'race.json').write_text(json.dumps({
+                'document_type': 'program',
+                'validation_status': 'validated',
+                'date': '2026-10-12',
+                'race': {'track': 'MARSEILLE-BORELY', 'race_number': 4},
+                'horses': [{'number': number} for number in range(1, 17)],
+            }), encoding='utf-8')
+            with patch('src.learning.result_truth.PROGRAMS_DIR', historical_programs), \
+                 patch('src.learning.result_truth.LIVE_PROGRAMS_DIR', live_programs), \
+                 patch('src.learning.result_truth.HISTORICAL_ROSTERS_FILE', root / 'missing.json'):
+                index = build_program_runner_index()
+
+        meta = index['2026-10-12|MARSEILLE-BORELY|4']
+        self.assertFalse(meta['conflict'])
+        self.assertEqual(meta['source_type'], 'live_structured_program')
+        self.assertEqual(meta['horse_numbers'], set(range(1, 17)))
+        self.assertTrue(validate_arrival(
+            '2026-10-12|MARSEILLE-BORELY|4', [2, 7, 12], index
+        )['accepted_for_learning'])
+
+    def test_ignores_unvalidated_live_program(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            historical_programs = root / 'historical'
+            live_programs = root / 'live'
+            historical_programs.mkdir()
+            live_programs.mkdir()
+            (live_programs / 'race.json').write_text(json.dumps({
+                'document_type': 'program',
+                'validation_status': 'needs_review',
+                'date': '2026-10-12',
+                'race': {'track': 'MARSEILLE-BORELY', 'race_number': 4},
+                'horses': [{'number': number} for number in range(1, 17)],
+            }), encoding='utf-8')
+            with patch('src.learning.result_truth.PROGRAMS_DIR', historical_programs), \
+                 patch('src.learning.result_truth.LIVE_PROGRAMS_DIR', live_programs), \
+                 patch('src.learning.result_truth.HISTORICAL_ROSTERS_FILE', root / 'missing.json'):
+                index = build_program_runner_index()
+
+        self.assertNotIn('2026-10-12|MARSEILLE-BORELY|4', index)
 
 if __name__ == "__main__":
     unittest.main()
