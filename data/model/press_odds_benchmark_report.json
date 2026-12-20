@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-10-26T15:46:05.780908+00:00",
+  "generated_at": "2026-12-20T11:13:11.232573+00:00",
   "status": "benchmark_available",
   "method": "out_of_sample_v4_scoring_on_stored_lonab_programs_vs_published_press_prices",
   "training_history_end_date": "2026-05-05",
   "programs_found_before_cutoff": 155,
-  "benchmark_races": 29,
+  "benchmark_races": 42,
   "market_evidence_gate_unlocked": false,
   "press_prices_are_market_evidence": false,
   "policy": {
@@ -17,46 +17,67 @@
   "sources": {
     "paris_turf": {
       "label": "Paris Turf",
-      "priced_races": 0,
-      "priced_race_coverage": 0.0,
+      "priced_races": 1,
+      "priced_race_coverage": 0.0238,
       "all_top5_accounting": {
-        "bets": 0,
-        "wins": 0,
-        "win_rate": null,
-        "total_stake": 0.0,
-        "total_return": 0.0,
-        "profit": 0.0,
-        "roi": null,
-        "average_probability_edge": null,
+        "bets": 5,
+        "wins": 1,
+        "win_rate": 0.2,
+        "total_stake": 5.0,
+        "total_return": 16.0,
+        "profit": 11.0,
+        "roi": 2.2,
+        "average_probability_edge": 0.0863,
         "maximum_drawdown_units": 0.0,
-        "chronological": []
+        "chronological": [
+          {
+            "race_key": "2026-11-15|AUTEUIL|6",
+            "selected": [
+              9,
+              7,
+              15,
+              8,
+              13
+            ],
+            "profit": 11.0
+          }
+        ]
       },
       "value_filtered_accounting": {
-        "bets": 0,
-        "wins": 0,
-        "win_rate": null,
-        "total_stake": 0.0,
-        "total_return": 0.0,
-        "profit": 0.0,
-        "roi": null,
-        "average_probability_edge": null,
+        "bets": 2,
+        "wins": 1,
+        "win_rate": 0.5,
+        "total_stake": 2.0,
+        "total_return": 16.0,
+        "profit": 14.0,
+        "roi": 7.0,
+        "average_probability_edge": 0.1122,
         "maximum_drawdown_units": 0.0,
-        "chronological": []
+        "chronological": [
+          {
+            "race_key": "2026-11-15|AUTEUIL|6",
+            "selected": [
+              9,
+              7
+            ],
+            "profit": 14.0
+          }
+        ]
       }
     },
     "tierce_magazine": {
       "label": "Tierce Magazine",
-      "priced_races": 29,
+      "priced_races": 42,
       "priced_race_coverage": 1.0,
       "all_top5_accounting": {
-        "bets": 145,
-        "wins": 17,
-        "win_rate": 0.1172,
-        "total_stake": 145.0,
-        "total_return": 481.0,
-        "profit": 336.0,
-        "roi": 2.3172,
-        "average_probability_edge": 0.0533,
+        "bets": 210,
+        "wins": 24,
+        "win_rate": 0.1143,
+        "total_stake": 210.0,
+        "total_return": 551.0,
+        "profit": 341.0,
+        "roi": 1.6238,
+        "average_probability_edge": 0.0555,
         "maximum_drawdown_units": 20.0,
         "chronological": [
           {
@@ -377,19 +398,162 @@
               13
             ],
             "profit": 12.0
+          },
+          {
+            "race_key": "2026-10-29|PARIS-VINCENNES|1",
+            "selected": [
+              1,
+              13,
+              10,
+              4,
+              9
+            ],
+            "profit": -5.0
+          },
+          {
+            "race_key": "2026-10-30|PARIS-VINCENNES NOCTURNE|5",
+            "selected": [
+              10,
+              6,
+              7,
+              13,
+              17
+            ],
+            "profit": 2.0
+          },
+          {
+            "race_key": "2026-10-31|DEAUVILLE-LA TOUQUES|3",
+            "selected": [
+              4,
+              3,
+              5,
+              12,
+              8
+            ],
+            "profit": -5.0
+          },
+          {
+            "race_key": "2026-11-02|FONTAINEBLEAU|3",
+            "selected": [
+              15,
+              1,
+              13,
+              4,
+              9
+            ],
+            "profit": 4.0
+          },
+          {
+            "race_key": "2026-11-03|PARIS-VINCENNES|1",
+            "selected": [
+              11,
+              5,
+              14,
+              4,
+              15
+            ],
+            "profit": 2.0
+          },
+          {
+            "race_key": "2026-11-15|AUTEUIL|6",
+            "selected": [
+              9,
+              7,
+              15,
+              8,
+              13
+            ],
+            "profit": 8.0
+          },
+          {
+            "race_key": "2026-11-19|SAINT-CLOUD|6",
+            "selected": [
+              12,
+              11,
+              14,
+              6,
+              16
+            ],
+            "profit": -5.0
+          },
+          {
+            "race_key": "2026-11-20|PARIS-VINCENNES NOCTURNE|4",
+            "selected": [
+              9,
+              14,
+              6,
+              8,
+              5
+            ],
+            "profit": 2.0
+          },
+          {
+            "race_key": "2026-11-22|PARIS-VINCENNES|4",
+            "selected": [
+              10,
+              9,
+              12,
+              7,
+              6
+            ],
+            "profit": -5.0
+          },
+          {
+            "race_key": "2026-11-23|PARIS-VINCENNES|1",
+            "selected": [
+              14,
+              3,
+              13,
+              1,
+              17
+            ],
+            "profit": -5.0
+          },
+          {
+            "race_key": "2026-12-12|PARIS-VINCENNES|4",
+            "selected": [
+              5,
+              15,
+              4,
+              14,
+              12
+            ],
+            "profit": 15.0
+          },
+          {
+            "race_key": "2026-12-13|PARIS-VINCENNES|4",
+            "selected": [
+              14,
+              18,
+              12,
+              2,
+              10
+            ],
+            "profit": 2.0
+          },
+          {
+            "race_key": "2026-12-14|CHANTILLY|5",
+            "selected": [
+              6,
+              5,
+              9,
+              2,
+              4
+            ],
+            "profit": -5.0
           }
         ]
       },
       "value_filtered_accounting": {
-        "bets": 48,
-        "wins": 4,
-        "win_rate": 0.0833,
-        "total_stake": 48.0,
-        "total_return": 213.0,
-        "profit": 165.0,
-        "roi": 3.4375,
-        "average_probability_edge": 0.1055,
-        "maximum_drawdown_units": 13.0,
+        "bets": 75,
+        "wins": 6,
+        "win_rate": 0.08,
+        "total_stake": 75.0,
+        "total_return": 246.0,
+        "profit": 171.0,
+        "roi": 2.28,
+        "average_probability_edge": 0.1065,
+        "maximum_drawdown_units": 22.0,
         "chronological": [
           {
             "race_key": "2026-05-13|PARIS-VINCENNES|1",
@@ -607,6 +771,110 @@
             "selected": [
               3,
               6
+            ],
+            "profit": -2.0
+          },
+          {
+            "race_key": "2026-10-29|PARIS-VINCENNES|1",
+            "selected": [
+              1,
+              13,
+              10
+            ],
+            "profit": -3.0
+          },
+          {
+            "race_key": "2026-10-30|PARIS-VINCENNES NOCTURNE|5",
+            "selected": [
+              10,
+              6
+            ],
+            "profit": -2.0
+          },
+          {
+            "race_key": "2026-10-31|DEAUVILLE-LA TOUQUES|3",
+            "selected": [
+              4,
+              3,
+              5,
+              12
+            ],
+            "profit": -4.0
+          },
+          {
+            "race_key": "2026-11-02|FONTAINEBLEAU|3",
+            "selected": [],
+            "profit": 0.0
+          },
+          {
+            "race_key": "2026-11-03|PARIS-VINCENNES|1",
+            "selected": [
+              14
+            ],
+            "profit": -1.0
+          },
+          {
+            "race_key": "2026-11-15|AUTEUIL|6",
+            "selected": [
+              9,
+              7
+            ],
+            "profit": 11.0
+          },
+          {
+            "race_key": "2026-11-19|SAINT-CLOUD|6",
+            "selected": [
+              12
+            ],
+            "profit": -1.0
+          },
+          {
+            "race_key": "2026-11-20|PARIS-VINCENNES NOCTURNE|4",
+            "selected": [
+              9
+            ],
+            "profit": -1.0
+          },
+          {
+            "race_key": "2026-11-22|PARIS-VINCENNES|4",
+            "selected": [
+              10,
+              9,
+              6
+            ],
+            "profit": -3.0
+          },
+          {
+            "race_key": "2026-11-23|PARIS-VINCENNES|1",
+            "selected": [
+              14,
+              1
+            ],
+            "profit": -2.0
+          },
+          {
+            "race_key": "2026-12-12|PARIS-VINCENNES|4",
+            "selected": [
+              5,
+              15,
+              4,
+              14
+            ],
+            "profit": 16.0
+          },
+          {
+            "race_key": "2026-12-13|PARIS-VINCENNES|4",
+            "selected": [
+              14,
+              2
+            ],
+            "profit": -2.0
+          },
+          {
+            "race_key": "2026-12-14|CHANTILLY|5",
+            "selected": [
+              6,
+              5
             ],
             "profit": -2.0
           }
@@ -4007,6 +4275,1627 @@
           "probability_top3": 0.240155,
           "probability_top5": 0.408339,
           "ensemble_score": 0.21753
+        }
+      ]
+    },
+    {
+      "race_key": "2026-10-29|PARIS-VINCENNES|1",
+      "date": "2026-10-29",
+      "winner": 14,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "23/1",
+            "decimal": 24.0
+          },
+          "2": {
+            "fractional": "153/1",
+            "decimal": 154.0
+          },
+          "3": {
+            "fractional": "8/1",
+            "decimal": 9.0
+          },
+          "4": {
+            "fractional": "24/1",
+            "decimal": 25.0
+          },
+          "5": {
+            "fractional": "14/1",
+            "decimal": 15.0
+          },
+          "6": {
+            "fractional": "158/1",
+            "decimal": 159.0
+          },
+          "7": {
+            "fractional": "16/1",
+            "decimal": 17.0
+          },
+          "8": {
+            "fractional": "9/1",
+            "decimal": 10.0
+          },
+          "9": {
+            "fractional": "6/1",
+            "decimal": 7.0
+          },
+          "10": {
+            "fractional": "60/1",
+            "decimal": 61.0
+          },
+          "11": {
+            "fractional": "5/1",
+            "decimal": 6.0
+          },
+          "12": {
+            "fractional": "78/1",
+            "decimal": 79.0
+          },
+          "13": {
+            "fractional": "36/1",
+            "decimal": 37.0
+          },
+          "14": {
+            "fractional": "7/1",
+            "decimal": 8.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 1,
+          "horse_name": "KARAMBAR",
+          "probability_winner": 0.150359,
+          "probability_top3": 0.311261,
+          "probability_top5": 0.48579,
+          "ensemble_score": 0.28951
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "IGUSKI SAUTONNE",
+          "probability_winner": 0.141145,
+          "probability_top3": 0.304861,
+          "probability_top5": 0.48328,
+          "ensemble_score": 0.282876
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "HARLEY GEMA",
+          "probability_winner": 0.110484,
+          "probability_top3": 0.274714,
+          "probability_top5": 0.449436,
+          "ensemble_score": 0.251916
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "HARMONY DU RABUTIN",
+          "probability_winner": 0.100241,
+          "probability_top3": 0.263462,
+          "probability_top5": 0.437167,
+          "ensemble_score": 0.240813
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "KAPAULA DE L'EPINE",
+          "probability_winner": 0.094879,
+          "probability_top3": 0.259471,
+          "probability_top5": 0.436023,
+          "ensemble_score": 0.236875
+        }
+      ]
+    },
+    {
+      "race_key": "2026-10-30|PARIS-VINCENNES NOCTURNE|5",
+      "date": "2026-10-30",
+      "winner": 7,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "32/1",
+            "decimal": 33.0
+          },
+          "2": {
+            "fractional": "37/1",
+            "decimal": 38.0
+          },
+          "3": {
+            "fractional": "28/1",
+            "decimal": 29.0
+          },
+          "4": {
+            "fractional": "19/1",
+            "decimal": 20.0
+          },
+          "5": {
+            "fractional": "48/1",
+            "decimal": 49.0
+          },
+          "6": {
+            "fractional": "26/1",
+            "decimal": 27.0
+          },
+          "7": {
+            "fractional": "6/1",
+            "decimal": 7.0
+          },
+          "8": {
+            "fractional": "68/1",
+            "decimal": 69.0
+          },
+          "9": {
+            "fractional": "15/1",
+            "decimal": 16.0
+          },
+          "10": {
+            "fractional": "9/1",
+            "decimal": 10.0
+          },
+          "11": {
+            "fractional": "21/1",
+            "decimal": 22.0
+          },
+          "12": {
+            "fractional": "14/1",
+            "decimal": 15.0
+          },
+          "13": {
+            "fractional": "13/1",
+            "decimal": 14.0
+          },
+          "14": {
+            "fractional": "57/1",
+            "decimal": 58.0
+          },
+          "15": {
+            "fractional": "25/1",
+            "decimal": 26.0
+          },
+          "16": {
+            "fractional": "18/1",
+            "decimal": 19.0
+          },
+          "17": {
+            "fractional": "10/1",
+            "decimal": 11.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 10,
+          "horse_name": "MELODICA BELLA",
+          "probability_winner": 0.220371,
+          "probability_top3": 0.36712,
+          "probability_top5": 0.537971,
+          "ensemble_score": 0.349325
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "MAHIZ DE GUEZ",
+          "probability_winner": 0.124171,
+          "probability_top3": 0.286025,
+          "probability_top5": 0.45532,
+          "ensemble_score": 0.263049
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "MI FA SOL",
+          "probability_winner": 0.113524,
+          "probability_top3": 0.274628,
+          "probability_top5": 0.44109,
+          "ensemble_score": 0.2514
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "MOUSKIE DE GUEZ",
+          "probability_winner": 0.108199,
+          "probability_top3": 0.26612,
+          "probability_top5": 0.432713,
+          "ensemble_score": 0.24395
+        },
+        {
+          "horse_number": 17,
+          "horse_name": "MOUNTAIN",
+          "probability_winner": 0.104994,
+          "probability_top3": 0.264011,
+          "probability_top5": 0.427198,
+          "ensemble_score": 0.240888
+        }
+      ]
+    },
+    {
+      "race_key": "2026-10-31|DEAUVILLE-LA TOUQUES|3",
+      "date": "2026-10-31",
+      "winner": 9,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "14/1",
+            "decimal": 15.0
+          },
+          "2": {
+            "fractional": "25/1",
+            "decimal": 26.0
+          },
+          "3": {
+            "fractional": "15/1",
+            "decimal": 16.0
+          },
+          "4": {
+            "fractional": "16/1",
+            "decimal": 17.0
+          },
+          "5": {
+            "fractional": "17/1",
+            "decimal": 18.0
+          },
+          "6": {
+            "fractional": "11/1",
+            "decimal": 12.0
+          },
+          "7": {
+            "fractional": "18/1",
+            "decimal": 19.0
+          },
+          "8": {
+            "fractional": "6/1",
+            "decimal": 7.0
+          },
+          "9": {
+            "fractional": "42/1",
+            "decimal": 43.0
+          },
+          "10": {
+            "fractional": "59/1",
+            "decimal": 60.0
+          },
+          "11": {
+            "fractional": "58/1",
+            "decimal": 59.0
+          },
+          "12": {
+            "fractional": "31/1",
+            "decimal": 32.0
+          },
+          "13": {
+            "fractional": "10/1",
+            "decimal": 11.0
+          },
+          "14": {
+            "fractional": "23/1",
+            "decimal": 24.0
+          },
+          "15": {
+            "fractional": "11/1",
+            "decimal": 12.0
+          },
+          "16": {
+            "fractional": "22/1",
+            "decimal": 23.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 4,
+          "horse_name": "BON VIVEUR",
+          "probability_winner": 0.182553,
+          "probability_top3": 0.344089,
+          "probability_top5": 0.52201,
+          "ensemble_score": 0.322726
+        },
+        {
+          "horse_number": 3,
+          "horse_name": "LOUIZA",
+          "probability_winner": 0.162927,
+          "probability_top3": 0.33455,
+          "probability_top5": 0.518374,
+          "ensemble_score": 0.310942
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "CRACKON",
+          "probability_winner": 0.143989,
+          "probability_top3": 0.311703,
+          "probability_top5": 0.486541,
+          "ensemble_score": 0.287793
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "INGEBORG",
+          "probability_winner": 0.12001,
+          "probability_top3": 0.291215,
+          "probability_top5": 0.469015,
+          "ensemble_score": 0.266688
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "NATORSPEED ESSEF",
+          "probability_winner": 0.117331,
+          "probability_top3": 0.29061,
+          "probability_top5": 0.472516,
+          "ensemble_score": 0.266128
+        }
+      ]
+    },
+    {
+      "race_key": "2026-11-02|FONTAINEBLEAU|3",
+      "date": "2026-11-02",
+      "winner": 1,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "8/1",
+            "decimal": 9.0
+          },
+          "2": {
+            "fractional": "12/1",
+            "decimal": 13.0
+          },
+          "3": {
+            "fractional": "10/1",
+            "decimal": 11.0
+          },
+          "4": {
+            "fractional": "15/1",
+            "decimal": 16.0
+          },
+          "5": {
+            "fractional": "4/1",
+            "decimal": 5.0
+          },
+          "6": {
+            "fractional": "22/1",
+            "decimal": 23.0
+          },
+          "7": {
+            "fractional": "17/1",
+            "decimal": 18.0
+          },
+          "8": {
+            "fractional": "6/1",
+            "decimal": 7.0
+          },
+          "9": {
+            "fractional": "33/1",
+            "decimal": 34.0
+          },
+          "10": {
+            "fractional": "19/1",
+            "decimal": 20.0
+          },
+          "11": {
+            "fractional": "20/1",
+            "decimal": 21.0
+          },
+          "12": {
+            "fractional": "28/1",
+            "decimal": 29.0
+          },
+          "13": {
+            "fractional": "26/1",
+            "decimal": 27.0
+          },
+          "14": {
+            "fractional": "38/1",
+            "decimal": 39.0
+          },
+          "15": {
+            "fractional": "5/1",
+            "decimal": 6.0
+          },
+          "16": {
+            "fractional": "13/1",
+            "decimal": 14.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 15,
+          "horse_name": "KIANDA",
+          "probability_winner": 0.227705,
+          "probability_top3": 0.37792,
+          "probability_top5": 0.553677,
+          "ensemble_score": 0.359857
+        },
+        {
+          "horse_number": 1,
+          "horse_name": "PURPLE LION",
+          "probability_winner": 0.149341,
+          "probability_top3": 0.310813,
+          "probability_top5": 0.483876,
+          "ensemble_score": 0.288621
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "ARTISTIC MAN",
+          "probability_winner": 0.111259,
+          "probability_top3": 0.278076,
+          "probability_top5": 0.451556,
+          "ensemble_score": 0.25422
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "FELIX AUX ORMES",
+          "probability_winner": 0.096216,
+          "probability_top3": 0.257772,
+          "probability_top5": 0.425226,
+          "ensemble_score": 0.234571
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "GOOD BYE MANU",
+          "probability_winner": 0.082358,
+          "probability_top3": 0.245783,
+          "probability_top5": 0.416896,
+          "ensemble_score": 0.222615
+        }
+      ]
+    },
+    {
+      "race_key": "2026-11-03|PARIS-VINCENNES|1",
+      "date": "2026-11-03",
+      "winner": 11,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "57/1",
+            "decimal": 58.0
+          },
+          "2": {
+            "fractional": "20/1",
+            "decimal": 21.0
+          },
+          "3": {
+            "fractional": "96/1",
+            "decimal": 97.0
+          },
+          "4": {
+            "fractional": "25/1",
+            "decimal": 26.0
+          },
+          "5": {
+            "fractional": "11/1",
+            "decimal": 12.0
+          },
+          "6": {
+            "fractional": "42/1",
+            "decimal": 43.0
+          },
+          "7": {
+            "fractional": "17/1",
+            "decimal": 18.0
+          },
+          "8": {
+            "fractional": "11/1",
+            "decimal": 12.0
+          },
+          "9": {
+            "fractional": "19/1",
+            "decimal": 20.0
+          },
+          "10": {
+            "fractional": "12/1",
+            "decimal": 13.0
+          },
+          "11": {
+            "fractional": "6/1",
+            "decimal": 7.0
+          },
+          "12": {
+            "fractional": "13/1",
+            "decimal": 14.0
+          },
+          "13": {
+            "fractional": "7/1",
+            "decimal": 8.0
+          },
+          "14": {
+            "fractional": "38/1",
+            "decimal": 39.0
+          },
+          "15": {
+            "fractional": "18/1",
+            "decimal": 19.0
+          },
+          "16": {
+            "fractional": "10/1",
+            "decimal": 11.0
+          },
+          "17": {
+            "fractional": "23/1",
+            "decimal": 24.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 11,
+          "horse_name": "KEJAIME DE HOUELLE",
+          "probability_winner": 0.131769,
+          "probability_top3": 0.289058,
+          "probability_top5": 0.455603,
+          "ensemble_score": 0.267085
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "KANNABIS JELOCA",
+          "probability_winner": 0.120533,
+          "probability_top3": 0.284643,
+          "probability_top5": 0.455381,
+          "ensemble_score": 0.261187
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "KOMEO DU DOME",
+          "probability_winner": 0.11779,
+          "probability_top3": 0.280296,
+          "probability_top5": 0.454392,
+          "ensemble_score": 0.257948
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "KANSAS QUESNOT",
+          "probability_winner": 0.112708,
+          "probability_top3": 0.272448,
+          "probability_top5": 0.439892,
+          "ensemble_score": 0.249835
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "KANCALAIS",
+          "probability_winner": 0.09823,
+          "probability_top3": 0.255367,
+          "probability_top5": 0.419757,
+          "ensemble_score": 0.233066
+        }
+      ]
+    },
+    {
+      "race_key": "2026-11-15|AUTEUIL|6",
+      "date": "2026-11-15",
+      "winner": 9,
+      "press_odds": {
+        "paris_turf": {
+          "1": {
+            "fractional": "11/1",
+            "decimal": 12.0
+          },
+          "2": {
+            "fractional": "19/1",
+            "decimal": 20.0
+          },
+          "3": {
+            "fractional": "16/1",
+            "decimal": 17.0
+          },
+          "4": {
+            "fractional": "10/1",
+            "decimal": 11.0
+          },
+          "5": {
+            "fractional": "24/1",
+            "decimal": 25.0
+          },
+          "6": {
+            "fractional": "7/1",
+            "decimal": 8.0
+          },
+          "7": {
+            "fractional": "25/1",
+            "decimal": 26.0
+          },
+          "8": {
+            "fractional": "16/1",
+            "decimal": 17.0
+          },
+          "9": {
+            "fractional": "15/1",
+            "decimal": 16.0
+          },
+          "10": {
+            "fractional": "8/1",
+            "decimal": 9.0
+          },
+          "11": {
+            "fractional": "57/1",
+            "decimal": 58.0
+          },
+          "12": {
+            "fractional": "23/1",
+            "decimal": 24.0
+          },
+          "13": {
+            "fractional": "30/1",
+            "decimal": 31.0
+          },
+          "14": {
+            "fractional": "17/1",
+            "decimal": 18.0
+          },
+          "15": {
+            "fractional": "18/1",
+            "decimal": 19.0
+          }
+        },
+        "tierce_magazine": {
+          "1": {
+            "fractional": "10/1",
+            "decimal": 11.0
+          },
+          "2": {
+            "fractional": "21/1",
+            "decimal": 22.0
+          },
+          "3": {
+            "fractional": "18/1",
+            "decimal": 19.0
+          },
+          "4": {
+            "fractional": "7/1",
+            "decimal": 8.0
+          },
+          "5": {
+            "fractional": "27/1",
+            "decimal": 28.0
+          },
+          "6": {
+            "fractional": "5/1",
+            "decimal": 6.0
+          },
+          "7": {
+            "fractional": "27/1",
+            "decimal": 28.0
+          },
+          "8": {
+            "fractional": "14/1",
+            "decimal": 15.0
+          },
+          "9": {
+            "fractional": "12/1",
+            "decimal": 13.0
+          },
+          "10": {
+            "fractional": "6/1",
+            "decimal": 7.0
+          },
+          "11": {
+            "fractional": "60/1",
+            "decimal": 61.0
+          },
+          "12": {
+            "fractional": "14/1",
+            "decimal": 15.0
+          },
+          "13": {
+            "fractional": "16/1",
+            "decimal": 17.0
+          },
+          "14": {
+            "fractional": "11/1",
+            "decimal": 12.0
+          },
+          "15": {
+            "fractional": "19/1",
+            "decimal": 20.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": true,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 9,
+          "horse_name": "KOLOKICO",
+          "probability_winner": 0.165348,
+          "probability_top3": 0.327826,
+          "probability_top5": 0.511397,
+          "ensemble_score": 0.307145
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "KILOMETRE ILLIMITE",
+          "probability_winner": 0.159999,
+          "probability_top3": 0.325447,
+          "probability_top5": 0.509257,
+          "ensemble_score": 0.303843
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "LACOKOKELDY",
+          "probability_winner": 0.125284,
+          "probability_top3": 0.293496,
+          "probability_top5": 0.476713,
+          "ensemble_score": 0.27089
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "JUNTOS GANAMOS",
+          "probability_winner": 0.11687,
+          "probability_top3": 0.276439,
+          "probability_top5": 0.448956,
+          "ensemble_score": 0.25477
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "KIVALA DU BERLAIS",
+          "probability_winner": 0.10891,
+          "probability_top3": 0.273661,
+          "probability_top5": 0.452619,
+          "ensemble_score": 0.251435
+        }
+      ]
+    },
+    {
+      "race_key": "2026-11-19|SAINT-CLOUD|6",
+      "date": "2026-11-19",
+      "winner": 13,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "8/1",
+            "decimal": 9.0
+          },
+          "2": {
+            "fractional": "10/1",
+            "decimal": 11.0
+          },
+          "3": {
+            "fractional": "25/1",
+            "decimal": 26.0
+          },
+          "4": {
+            "fractional": "35/1",
+            "decimal": 36.0
+          },
+          "5": {
+            "fractional": "13/1",
+            "decimal": 14.0
+          },
+          "6": {
+            "fractional": "21/1",
+            "decimal": 22.0
+          },
+          "7": {
+            "fractional": "31/1",
+            "decimal": 32.0
+          },
+          "8": {
+            "fractional": "36/1",
+            "decimal": 37.0
+          },
+          "9": {
+            "fractional": "29/1",
+            "decimal": 30.0
+          },
+          "10": {
+            "fractional": "20/1",
+            "decimal": 21.0
+          },
+          "11": {
+            "fractional": "14/1",
+            "decimal": 15.0
+          },
+          "12": {
+            "fractional": "16/1",
+            "decimal": 17.0
+          },
+          "13": {
+            "fractional": "37/1",
+            "decimal": 38.0
+          },
+          "14": {
+            "fractional": "22/1",
+            "decimal": 23.0
+          },
+          "15": {
+            "fractional": "6/1",
+            "decimal": 7.0
+          },
+          "16": {
+            "fractional": "7/1",
+            "decimal": 8.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 12,
+          "horse_name": "BON VIVEUR",
+          "probability_winner": 0.204121,
+          "probability_top3": 0.366829,
+          "probability_top5": 0.548006,
+          "ensemble_score": 0.345655
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "PLATA D OCTOBRE",
+          "probability_winner": 0.107574,
+          "probability_top3": 0.276833,
+          "probability_top5": 0.451829,
+          "ensemble_score": 0.252448
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "COMME QUOI",
+          "probability_winner": 0.104254,
+          "probability_top3": 0.269227,
+          "probability_top5": 0.439223,
+          "ensemble_score": 0.24536
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "ZARAMIX",
+          "probability_winner": 0.090571,
+          "probability_top3": 0.25794,
+          "probability_top5": 0.430386,
+          "ensemble_score": 0.233723
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "JUST JIM",
+          "probability_winner": 0.092925,
+          "probability_top3": 0.25743,
+          "probability_top5": 0.427312,
+          "ensemble_score": 0.233695
+        }
+      ]
+    },
+    {
+      "race_key": "2026-11-20|PARIS-VINCENNES NOCTURNE|4",
+      "date": "2026-11-20",
+      "winner": 5,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "23/1",
+            "decimal": 24.0
+          },
+          "2": {
+            "fractional": "58/1",
+            "decimal": 59.0
+          },
+          "3": {
+            "fractional": "31/1",
+            "decimal": 32.0
+          },
+          "4": {
+            "fractional": "5/1",
+            "decimal": 6.0
+          },
+          "5": {
+            "fractional": "6/1",
+            "decimal": 7.0
+          },
+          "6": {
+            "fractional": "17/1",
+            "decimal": 18.0
+          },
+          "7": {
+            "fractional": "16/1",
+            "decimal": 17.0
+          },
+          "8": {
+            "fractional": "13/1",
+            "decimal": 14.0
+          },
+          "9": {
+            "fractional": "23/1",
+            "decimal": 24.0
+          },
+          "10": {
+            "fractional": "8/1",
+            "decimal": 9.0
+          },
+          "11": {
+            "fractional": "15/1",
+            "decimal": 16.0
+          },
+          "12": {
+            "fractional": "42/1",
+            "decimal": 43.0
+          },
+          "13": {
+            "fractional": "117/1",
+            "decimal": 118.0
+          },
+          "14": {
+            "fractional": "22/1",
+            "decimal": 23.0
+          },
+          "15": {
+            "fractional": "60/1",
+            "decimal": 61.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 9,
+          "horse_name": "KANNABIS JELOCA",
+          "probability_winner": 0.1306,
+          "probability_top3": 0.298999,
+          "probability_top5": 0.475002,
+          "ensemble_score": 0.27507
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "KANCALAIS",
+          "probability_winner": 0.109732,
+          "probability_top3": 0.274239,
+          "probability_top5": 0.446742,
+          "ensemble_score": 0.250962
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "KETBERNY",
+          "probability_winner": 0.105379,
+          "probability_top3": 0.266572,
+          "probability_top5": 0.43725,
+          "ensemble_score": 0.244053
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "JORLANDO",
+          "probability_winner": 0.095588,
+          "probability_top3": 0.254525,
+          "probability_top5": 0.420365,
+          "ensemble_score": 0.231893
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "KELLER DE L'ITON",
+          "probability_winner": 0.083188,
+          "probability_top3": 0.240875,
+          "probability_top5": 0.406859,
+          "ensemble_score": 0.218674
+        }
+      ]
+    },
+    {
+      "race_key": "2026-11-22|PARIS-VINCENNES|4",
+      "date": "2026-11-22",
+      "winner": 14,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "18/1",
+            "decimal": 19.0
+          },
+          "2": {
+            "fractional": "96/1",
+            "decimal": 97.0
+          },
+          "3": {
+            "fractional": "21/1",
+            "decimal": 22.0
+          },
+          "4": {
+            "fractional": "41/1",
+            "decimal": 42.0
+          },
+          "5": {
+            "fractional": "23/1",
+            "decimal": 24.0
+          },
+          "6": {
+            "fractional": "147/1",
+            "decimal": 148.0
+          },
+          "7": {
+            "fractional": "12/1",
+            "decimal": 13.0
+          },
+          "8": {
+            "fractional": "31/1",
+            "decimal": 32.0
+          },
+          "9": {
+            "fractional": "20/1",
+            "decimal": 21.0
+          },
+          "10": {
+            "fractional": "24/1",
+            "decimal": 25.0
+          },
+          "11": {
+            "fractional": "15/1",
+            "decimal": 16.0
+          },
+          "12": {
+            "fractional": "7/1",
+            "decimal": 8.0
+          },
+          "13": {
+            "fractional": "6/1",
+            "decimal": 7.0
+          },
+          "14": {
+            "fractional": "25/1",
+            "decimal": 26.0
+          },
+          "15": {
+            "fractional": "28/1",
+            "decimal": 29.0
+          },
+          "16": {
+            "fractional": "16/1",
+            "decimal": 17.0
+          },
+          "17": {
+            "fractional": "47/1",
+            "decimal": 48.0
+          },
+          "18": {
+            "fractional": "58/1",
+            "decimal": 59.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 10,
+          "horse_name": "FREE TIME JEPSON",
+          "probability_winner": 0.137785,
+          "probability_top3": 0.298594,
+          "probability_top5": 0.469037,
+          "ensemble_score": 0.276159
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "LIONHEART",
+          "probability_winner": 0.144302,
+          "probability_top3": 0.29666,
+          "probability_top5": 0.462037,
+          "ensemble_score": 0.276084
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "LOMBOK JIEL",
+          "probability_winner": 0.114669,
+          "probability_top3": 0.270818,
+          "probability_top5": 0.437631,
+          "ensemble_score": 0.249262
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "HARLEY GEMA",
+          "probability_winner": 0.108894,
+          "probability_top3": 0.268011,
+          "probability_top5": 0.435513,
+          "ensemble_score": 0.245611
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "HARMONY DU RABUTIN",
+          "probability_winner": 0.093435,
+          "probability_top3": 0.25089,
+          "probability_top5": 0.416621,
+          "ensemble_score": 0.22872
+        }
+      ]
+    },
+    {
+      "race_key": "2026-11-23|PARIS-VINCENNES|1",
+      "date": "2026-11-23",
+      "winner": 15,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "195/1",
+            "decimal": 196.0
+          },
+          "2": {
+            "fractional": "97/1",
+            "decimal": 98.0
+          },
+          "3": {
+            "fractional": "13/1",
+            "decimal": 14.0
+          },
+          "4": {
+            "fractional": "58/1",
+            "decimal": 59.0
+          },
+          "5": {
+            "fractional": "29/1",
+            "decimal": 30.0
+          },
+          "6": {
+            "fractional": "43/1",
+            "decimal": 44.0
+          },
+          "7": {
+            "fractional": "38/1",
+            "decimal": 39.0
+          },
+          "8": {
+            "fractional": "9/1",
+            "decimal": 10.0
+          },
+          "9": {
+            "fractional": "16/1",
+            "decimal": 17.0
+          },
+          "10": {
+            "fractional": "11/1",
+            "decimal": 12.0
+          },
+          "11": {
+            "fractional": "6/1",
+            "decimal": 7.0
+          },
+          "12": {
+            "fractional": "23/1",
+            "decimal": 24.0
+          },
+          "13": {
+            "fractional": "15/1",
+            "decimal": 16.0
+          },
+          "14": {
+            "fractional": "27/1",
+            "decimal": 28.0
+          },
+          "15": {
+            "fractional": "48/1",
+            "decimal": 49.0
+          },
+          "16": {
+            "fractional": "79/1",
+            "decimal": 80.0
+          },
+          "17": {
+            "fractional": "10/1",
+            "decimal": 11.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 14,
+          "horse_name": "KARAMBAR",
+          "probability_winner": 0.131856,
+          "probability_top3": 0.292017,
+          "probability_top5": 0.461391,
+          "ensemble_score": 0.269605
+        },
+        {
+          "horse_number": 3,
+          "horse_name": "CHITCHAT",
+          "probability_winner": 0.129239,
+          "probability_top3": 0.287198,
+          "probability_top5": 0.45751,
+          "ensemble_score": 0.265666
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "HOMARD LAND",
+          "probability_winner": 0.10974,
+          "probability_top3": 0.270393,
+          "probability_top5": 0.44253,
+          "ensemble_score": 0.248305
+        },
+        {
+          "horse_number": 1,
+          "horse_name": "KELMEC",
+          "probability_winner": 0.110128,
+          "probability_top3": 0.269138,
+          "probability_top5": 0.437687,
+          "ensemble_score": 0.246956
+        },
+        {
+          "horse_number": 17,
+          "horse_name": "IDYLLE EXPRESS",
+          "probability_winner": 0.108936,
+          "probability_top3": 0.267264,
+          "probability_top5": 0.435326,
+          "ensemble_score": 0.245218
+        }
+      ]
+    },
+    {
+      "race_key": "2026-12-12|PARIS-VINCENNES|4",
+      "date": "2026-12-12",
+      "winner": 14,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "80/1",
+            "decimal": 81.0
+          },
+          "2": {
+            "fractional": "58/1",
+            "decimal": 59.0
+          },
+          "3": {
+            "fractional": "77/1",
+            "decimal": 78.0
+          },
+          "4": {
+            "fractional": "16/1",
+            "decimal": 17.0
+          },
+          "5": {
+            "fractional": "17/1",
+            "decimal": 18.0
+          },
+          "6": {
+            "fractional": "23/1",
+            "decimal": 24.0
+          },
+          "7": {
+            "fractional": "32/1",
+            "decimal": 33.0
+          },
+          "8": {
+            "fractional": "9/1",
+            "decimal": 10.0
+          },
+          "9": {
+            "fractional": "96/1",
+            "decimal": 97.0
+          },
+          "10": {
+            "fractional": "15/1",
+            "decimal": 16.0
+          },
+          "11": {
+            "fractional": "10/1",
+            "decimal": 11.0
+          },
+          "12": {
+            "fractional": "5/1",
+            "decimal": 6.0
+          },
+          "13": {
+            "fractional": "22/1",
+            "decimal": 23.0
+          },
+          "14": {
+            "fractional": "19/1",
+            "decimal": 20.0
+          },
+          "15": {
+            "fractional": "83/1",
+            "decimal": 84.0
+          },
+          "16": {
+            "fractional": "60/1",
+            "decimal": 61.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 5,
+          "horse_name": "GOLDEN GIO",
+          "probability_winner": 0.20142,
+          "probability_top3": 0.352057,
+          "probability_top5": 0.525011,
+          "ensemble_score": 0.333367
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "GUGLIELMO JET",
+          "probability_winner": 0.162277,
+          "probability_top3": 0.324721,
+          "probability_top5": 0.502999,
+          "ensemble_score": 0.303125
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "MANHATTAN EMGE",
+          "probability_winner": 0.143744,
+          "probability_top3": 0.301461,
+          "probability_top5": 0.472906,
+          "ensemble_score": 0.280206
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "MAITRE JACQUES",
+          "probability_winner": 0.139368,
+          "probability_top3": 0.296333,
+          "probability_top5": 0.467837,
+          "ensemble_score": 0.275333
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "MAESTRO VRIE",
+          "probability_winner": 0.125206,
+          "probability_top3": 0.28311,
+          "probability_top5": 0.453078,
+          "ensemble_score": 0.261536
+        }
+      ]
+    },
+    {
+      "race_key": "2026-12-13|PARIS-VINCENNES|4",
+      "date": "2026-12-13",
+      "winner": 18,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "24/1",
+            "decimal": 25.0
+          },
+          "2": {
+            "fractional": "62/1",
+            "decimal": 63.0
+          },
+          "3": {
+            "fractional": "36/1",
+            "decimal": 37.0
+          },
+          "4": {
+            "fractional": "45/1",
+            "decimal": 46.0
+          },
+          "5": {
+            "fractional": "21/1",
+            "decimal": 22.0
+          },
+          "6": {
+            "fractional": "10/1",
+            "decimal": 11.0
+          },
+          "7": {
+            "fractional": "9/1",
+            "decimal": 10.0
+          },
+          "8": {
+            "fractional": "40/1",
+            "decimal": 41.0
+          },
+          "9": {
+            "fractional": "14/1",
+            "decimal": 15.0
+          },
+          "10": {
+            "fractional": "25/1",
+            "decimal": 26.0
+          },
+          "11": {
+            "fractional": "5/1",
+            "decimal": 6.0
+          },
+          "12": {
+            "fractional": "12/1",
+            "decimal": 13.0
+          },
+          "13": {
+            "fractional": "34/1",
+            "decimal": 35.0
+          },
+          "14": {
+            "fractional": "32/1",
+            "decimal": 33.0
+          },
+          "15": {
+            "fractional": "36/1",
+            "decimal": 37.0
+          },
+          "16": {
+            "fractional": "16/1",
+            "decimal": 17.0
+          },
+          "17": {
+            "fractional": "27/1",
+            "decimal": 28.0
+          },
+          "18": {
+            "fractional": "6/1",
+            "decimal": 7.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 14,
+          "horse_name": "JUSHUA TREE",
+          "probability_winner": 0.18474,
+          "probability_top3": 0.329305,
+          "probability_top5": 0.495266,
+          "ensemble_score": 0.311364
+        },
+        {
+          "horse_number": 18,
+          "horse_name": "IDAO DE TILLARD",
+          "probability_winner": 0.127887,
+          "probability_top3": 0.279912,
+          "probability_top5": 0.440547,
+          "ensemble_score": 0.258615
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "IGUSKI SAUTONNE",
+          "probability_winner": 0.112677,
+          "probability_top3": 0.270756,
+          "probability_top5": 0.438633,
+          "ensemble_score": 0.248759
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "JET EXPRESS",
+          "probability_winner": 0.10656,
+          "probability_top3": 0.267081,
+          "probability_top5": 0.437278,
+          "ensemble_score": 0.244696
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "LOMBOK JIEL",
+          "probability_winner": 0.10387,
+          "probability_top3": 0.263055,
+          "probability_top5": 0.430492,
+          "ensemble_score": 0.240621
+        }
+      ]
+    },
+    {
+      "race_key": "2026-12-14|CHANTILLY|5",
+      "date": "2026-12-14",
+      "winner": 1,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "3/1",
+            "decimal": 4.0
+          },
+          "2": {
+            "fractional": "9/1",
+            "decimal": 10.0
+          },
+          "3": {
+            "fractional": "7/1",
+            "decimal": 8.0
+          },
+          "4": {
+            "fractional": "5/1",
+            "decimal": 6.0
+          },
+          "5": {
+            "fractional": "33/1",
+            "decimal": 34.0
+          },
+          "6": {
+            "fractional": "41/1",
+            "decimal": 42.0
+          },
+          "7": {
+            "fractional": "27/1",
+            "decimal": 28.0
+          },
+          "8": {
+            "fractional": "53/1",
+            "decimal": 54.0
+          },
+          "9": {
+            "fractional": "23/1",
+            "decimal": 24.0
+          },
+          "10": {
+            "fractional": "15/1",
+            "decimal": 16.0
+          },
+          "11": {
+            "fractional": "58/1",
+            "decimal": 59.0
+          },
+          "12": {
+            "fractional": "24/1",
+            "decimal": 25.0
+          },
+          "13": {
+            "fractional": "36/1",
+            "decimal": 37.0
+          },
+          "14": {
+            "fractional": "6/1",
+            "decimal": 7.0
+          },
+          "15": {
+            "fractional": "7/1",
+            "decimal": 8.0
+          },
+          "16": {
+            "fractional": "4/1",
+            "decimal": 5.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 6,
+          "horse_name": "LIBECCIO WIND",
+          "probability_winner": 0.186613,
+          "probability_top3": 0.354071,
+          "probability_top5": 0.537308,
+          "ensemble_score": 0.331714
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "DUBALAA",
+          "probability_winner": 0.128021,
+          "probability_top3": 0.295095,
+          "probability_top5": 0.468501,
+          "ensemble_score": 0.271142
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "AZIMUTS",
+          "probability_winner": 0.118229,
+          "probability_top3": 0.289561,
+          "probability_top5": 0.47145,
+          "ensemble_score": 0.265709
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "TESTIFY",
+          "probability_winner": 0.111518,
+          "probability_top3": 0.278019,
+          "probability_top5": 0.448285,
+          "ensemble_score": 0.253703
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "TEN HORNS",
+          "probability_winner": 0.104991,
+          "probability_top3": 0.266033,
+          "probability_top5": 0.435013,
+          "ensemble_score": 0.243266
         }
       ]
     }
