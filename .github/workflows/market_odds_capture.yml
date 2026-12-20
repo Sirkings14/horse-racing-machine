@@ -10,6 +10,10 @@ on:
   schedule:
     # Offset away from the hour/half-hour peaks; scheduled runs can be delayed or dropped under load.
     - cron: "7,37 * * * *"
+  workflow_run:
+    workflows: ["V3 evidence brain validation"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 # Serialize the evidence writer with the autonomous machine. The collector
@@ -23,6 +27,9 @@ permissions:
 
 jobs:
   capture:
+    # Refresh evaluations after successful V3 validation only. Scheduled and
+    # manually dispatched runs retain their existing behavior.
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
