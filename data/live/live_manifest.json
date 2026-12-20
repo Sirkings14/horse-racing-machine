@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T11:05:45.388733+00:00",
+  "updated_at": "2026-12-20T12:01:18.063953+00:00",
   "races": [
     {
       "race_key": "2026-09-13|PARISLONGCHAMP|3",
@@ -296,11 +296,11 @@
       "discovered_at": "2026-09-26T19:18:07.019341+00:00",
       "result_status": "verified",
       "created_at": "2026-09-24T17:24:49.743132+00:00",
-      "updated_at": "2026-10-02T23:12:23.671460+00:00",
+      "updated_at": "2026-12-20T12:01:17.957126+00:00",
       "prediction_file": "data/predictions/2026-09-26_AUTEUIL_3.json",
       "predicted_at": "2026-09-26T19:18:10.204925+00:00",
       "evaluation_file": "data/evaluation/prediction_evaluations.json",
-      "result_verified_at": "2026-10-02T23:12:23.671455+00:00"
+      "result_verified_at": "2026-12-20T12:01:17.957122+00:00"
     },
     {
       "race_key": "2026-09-28|ENGHIEN|1",
@@ -320,11 +320,11 @@
       "discovered_at": "2026-09-28T22:12:29.919545+00:00",
       "result_status": "verified",
       "created_at": "2026-09-26T16:33:46.457382+00:00",
-      "updated_at": "2026-10-02T23:12:23.764629+00:00",
+      "updated_at": "2026-12-20T12:01:17.959391+00:00",
       "prediction_file": "data/predictions/2026-09-28_ENGHIEN_1.json",
       "predicted_at": "2026-09-28T22:12:33.294593+00:00",
       "evaluation_file": "data/evaluation/prediction_evaluations.json",
-      "result_verified_at": "2026-10-02T23:12:23.764623+00:00"
+      "result_verified_at": "2026-12-20T12:01:17.959386+00:00"
     },
     {
       "race_key": "2026-09-29|CHANTILLY|1",
@@ -548,9 +548,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-08T21:25:52.186114+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-06T15:54:47.995412+00:00",
-      "updated_at": "2026-10-08T21:25:52.186294+00:00"
+      "updated_at": "2026-12-20T12:01:17.962039+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.962035+00:00"
     },
     {
       "race_key": "2026-10-09|PARIS-VINCENNES NOCTURNE|4",
@@ -568,9 +570,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-09T21:05:36.895171+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-07T16:24:45.048400+00:00",
-      "updated_at": "2026-10-09T21:05:36.895299+00:00"
+      "updated_at": "2026-12-20T12:01:17.964047+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.964044+00:00"
     },
     {
       "race_key": "2026-10-10|CAEN|4",
@@ -588,9 +592,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-10T20:13:18.852066+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-08T16:26:29.697802+00:00",
-      "updated_at": "2026-10-10T20:13:18.852260+00:00"
+      "updated_at": "2026-12-20T12:01:17.966299+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.966295+00:00"
     },
     {
       "race_key": "2026-10-11|AUTEUIL|3",
@@ -608,9 +614,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-11T23:44:23.108962+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-09T18:27:05.072978+00:00",
-      "updated_at": "2026-10-11T23:44:23.109214+00:00"
+      "updated_at": "2026-12-20T12:01:17.968306+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.968302+00:00"
     },
     {
       "race_key": "2026-10-12|MARSEILLE-BORELY|4",
@@ -628,9 +636,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-12T23:07:41.108903+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-10T17:24:54.950286+00:00",
-      "updated_at": "2026-10-12T23:07:41.109136+00:00"
+      "updated_at": "2026-12-20T12:01:17.970285+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.970281+00:00"
     },
     {
       "race_key": "2026-10-13|PARISLONGCHAMP|1",
@@ -648,9 +658,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-13T21:24:32.761815+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-11T16:21:32.768246+00:00",
-      "updated_at": "2026-10-13T21:24:32.762085+00:00"
+      "updated_at": "2026-12-20T12:01:17.972272+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.972268+00:00"
     },
     {
       "race_key": "2026-10-15|CHANTILLY|1",
@@ -668,9 +680,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-15T19:57:41.828390+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-13T16:55:52.242529+00:00",
-      "updated_at": "2026-10-15T19:57:41.828634+00:00"
+      "updated_at": "2026-12-20T12:01:17.974280+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.974276+00:00"
     },
     {
       "race_key": "2026-10-16|PARIS-VINCENNES NOCTURNE|4",
@@ -688,9 +702,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-16T19:38:17.245292+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-14T17:24:22.343076+00:00",
-      "updated_at": "2026-10-16T19:38:17.245604+00:00"
+      "updated_at": "2026-12-20T12:01:17.976257+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.976252+00:00"
     },
     {
       "race_key": "2026-10-17|DEAUVILLE-LA TOUQUES|1",
@@ -748,9 +764,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-18T16:02:05.275988+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-16T16:50:08.282445+00:00",
-      "updated_at": "2026-10-18T16:02:05.276353+00:00"
+      "updated_at": "2026-12-20T12:01:17.978312+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.978309+00:00"
     },
     {
       "race_key": "2026-10-20|DEAUVILLE-CLAIREFONTAINE|1",
@@ -768,9 +786,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-20T20:04:17.281422+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-18T16:01:57.768705+00:00",
-      "updated_at": "2026-10-20T20:04:17.281710+00:00"
+      "updated_at": "2026-12-20T12:01:17.980280+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.980276+00:00"
     },
     {
       "race_key": "2026-10-21|TOULOUSE|1",
@@ -788,9 +808,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-21T20:17:25.132401+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-19T16:26:32.486686+00:00",
-      "updated_at": "2026-10-21T20:17:25.132863+00:00"
+      "updated_at": "2026-12-20T12:01:17.982224+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.982221+00:00"
     },
     {
       "race_key": "2026-10-22|AUTEUIL|1",
@@ -808,9 +830,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-22T20:14:35.001244+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-20T17:24:12.251587+00:00",
-      "updated_at": "2026-10-22T20:14:35.001522+00:00"
+      "updated_at": "2026-12-20T12:01:17.984173+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.984171+00:00"
     },
     {
       "race_key": "2026-10-23|PARIS-VINCENNES NOCTURNE|4",
@@ -828,9 +852,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-23T20:01:45.296936+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-21T17:26:58.912944+00:00",
-      "updated_at": "2026-10-23T20:01:45.297249+00:00"
+      "updated_at": "2026-12-20T12:01:17.986155+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.986152+00:00"
     },
     {
       "race_key": "2026-10-24|COMPIEGNE|3",
@@ -848,9 +874,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-24T18:55:24.481191+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-22T17:25:10.479357+00:00",
-      "updated_at": "2026-10-24T18:55:24.481518+00:00"
+      "updated_at": "2026-12-20T12:01:17.988120+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.988117+00:00"
     },
     {
       "race_key": "2026-10-25|SAINT-CLOUD|5",
@@ -868,9 +896,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-25T19:10:25.435741+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-23T17:20:20.178956+00:00",
-      "updated_at": "2026-10-25T19:10:25.436021+00:00"
+      "updated_at": "2026-12-20T12:01:17.990100+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.990097+00:00"
     },
     {
       "race_key": "2026-10-26|CHANTILLY|4",
@@ -888,9 +918,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-26T21:07:40.169767+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-24T16:08:54.566462+00:00",
-      "updated_at": "2026-10-26T21:07:40.170109+00:00"
+      "updated_at": "2026-12-20T12:01:17.992090+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.992087+00:00"
     },
     {
       "race_key": "2026-10-27|DEAUVILLE-LA TOUQUES|1",
@@ -928,9 +960,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-28T21:14:03.600350+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-26T18:45:38.127186+00:00",
-      "updated_at": "2026-10-28T21:14:03.600655+00:00"
+      "updated_at": "2026-12-20T12:01:17.994165+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.994162+00:00"
     },
     {
       "race_key": "2026-10-29|PARIS-VINCENNES|1",
@@ -948,9 +982,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-29T21:17:20.866489+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-27T18:11:19.723210+00:00",
-      "updated_at": "2026-10-29T21:17:20.866759+00:00"
+      "updated_at": "2026-12-20T12:01:17.996224+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.996222+00:00"
     },
     {
       "race_key": "2026-10-30|PARIS-VINCENNES NOCTURNE|5",
@@ -968,9 +1004,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-30T20:57:47.434225+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-28T18:28:28.766387+00:00",
-      "updated_at": "2026-10-30T20:57:47.434535+00:00"
+      "updated_at": "2026-12-20T12:01:17.998255+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:17.998251+00:00"
     },
     {
       "race_key": "2026-10-31|DEAUVILLE-LA TOUQUES|3",
@@ -988,9 +1026,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-10-31T20:10:05.927930+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-29T18:36:07.389921+00:00",
-      "updated_at": "2026-10-31T20:10:05.928295+00:00"
+      "updated_at": "2026-12-20T12:01:18.000229+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.000226+00:00"
     },
     {
       "race_key": "2026-11-01|LA V AL|4",
@@ -1028,9 +1068,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-02T23:39:01.286409+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-10-31T17:18:20.547940+00:00",
-      "updated_at": "2026-11-02T23:39:01.286632+00:00"
+      "updated_at": "2026-12-20T12:01:18.002343+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.002339+00:00"
     },
     {
       "race_key": "2026-11-03|PARIS-VINCENNES|1",
@@ -1048,9 +1090,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-03T21:56:59.877666+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-01T18:00:52.873624+00:00",
-      "updated_at": "2026-11-03T21:56:59.877994+00:00"
+      "updated_at": "2026-12-20T12:01:18.004345+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.004341+00:00"
     },
     {
       "race_key": "2026-11-05|PARIS-VINCENNES - PRIX D'A VRANCHES|1",
@@ -1088,9 +1132,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-06T21:42:19.727095+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-04T17:11:31.142695+00:00",
-      "updated_at": "2026-11-06T21:42:19.727389+00:00"
+      "updated_at": "2026-12-20T12:01:18.006450+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.006446+00:00"
     },
     {
       "race_key": "2026-11-07|DEAUVILLE-LA TOUQUES|3",
@@ -1128,9 +1174,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-08T20:40:27.690386+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-06T21:42:07.794371+00:00",
-      "updated_at": "2026-11-08T20:40:27.690708+00:00"
+      "updated_at": "2026-12-20T12:01:18.008559+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.008556+00:00"
     },
     {
       "race_key": "2026-11-09|BORDEAUX-LE BOUSCAT|2",
@@ -1148,9 +1196,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-09T22:35:50.960769+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-07T17:49:02.462714+00:00",
-      "updated_at": "2026-11-09T22:35:50.961049+00:00"
+      "updated_at": "2026-12-20T12:01:18.010559+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.010556+00:00"
     },
     {
       "race_key": "2026-11-10|FONTAINEBLEAU|4",
@@ -1168,9 +1218,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-10T21:53:04.668853+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-08T18:00:18.118092+00:00",
-      "updated_at": "2026-11-10T21:53:04.669139+00:00"
+      "updated_at": "2026-12-20T12:01:18.012568+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.012564+00:00"
     },
     {
       "race_key": "2026-11-11|TOULOUSE|3",
@@ -1188,9 +1240,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-11T22:54:51.707433+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-09T17:42:28.631950+00:00",
-      "updated_at": "2026-11-11T22:54:51.707722+00:00"
+      "updated_at": "2026-12-20T12:01:18.014605+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.014602+00:00"
     },
     {
       "race_key": "2026-11-12|PARIS-VINCENNES - PRIX MARCEL LAURENT|1",
@@ -1228,9 +1282,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-14T20:51:24.437112+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-12T17:33:11.213569+00:00",
-      "updated_at": "2026-11-14T20:51:24.437490+00:00"
+      "updated_at": "2026-12-20T12:01:18.016706+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.016703+00:00"
     },
     {
       "race_key": "2026-11-15|AUTEUIL|6",
@@ -1248,9 +1304,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-15T21:08:46.282843+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-13T17:10:25.851260+00:00",
-      "updated_at": "2026-11-15T21:08:46.283044+00:00"
+      "updated_at": "2026-12-20T12:01:18.018728+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.018725+00:00"
     },
     {
       "race_key": "2026-11-16|PARIS-VINCENNES - PRIX D'AIGUES MORTES|1",
@@ -1288,9 +1346,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-17T23:36:32.969272+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-15T19:00:26.734044+00:00",
-      "updated_at": "2026-11-17T23:36:32.969587+00:00"
+      "updated_at": "2026-12-20T12:01:18.020817+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.020814+00:00"
     },
     {
       "race_key": "2026-11-19|SAINT-CLOUD|6",
@@ -1308,9 +1368,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-19T23:09:00.013832+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-17T16:59:03.620884+00:00",
-      "updated_at": "2026-11-19T23:09:00.014125+00:00"
+      "updated_at": "2026-12-20T12:01:18.022793+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.022790+00:00"
     },
     {
       "race_key": "2026-11-20|PARIS-VINCENNES NOCTURNE|4",
@@ -1328,9 +1390,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-20T22:45:18.110525+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-18T16:37:36.228897+00:00",
-      "updated_at": "2026-11-20T22:45:18.110787+00:00"
+      "updated_at": "2026-12-20T12:01:18.024778+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.024774+00:00"
     },
     {
       "race_key": "2026-11-21|AUTEUIL|6",
@@ -1348,9 +1412,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-21T21:46:32.913236+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-19T16:41:27.287996+00:00",
-      "updated_at": "2026-11-21T21:46:32.913604+00:00"
+      "updated_at": "2026-12-20T12:01:18.026832+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.026829+00:00"
     },
     {
       "race_key": "2026-11-22|PARIS-VINCENNES|4",
@@ -1368,9 +1434,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-22T21:56:13.584961+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-20T17:45:39.169607+00:00",
-      "updated_at": "2026-11-22T21:56:13.585244+00:00"
+      "updated_at": "2026-12-20T12:01:18.028809+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.028806+00:00"
     },
     {
       "race_key": "2026-11-23|PARIS-VINCENNES|1",
@@ -1388,9 +1456,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-23T21:16:50.500230+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-21T16:45:28.880547+00:00",
-      "updated_at": "2026-11-23T21:16:50.501171+00:00"
+      "updated_at": "2026-12-20T12:01:18.030811+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.030808+00:00"
     },
     {
       "race_key": "2026-11-24|DEAUVILLE-LA TOUQUES|1",
@@ -1428,9 +1498,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-25T21:52:59.272695+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-23T16:18:20.165918+00:00",
-      "updated_at": "2026-11-25T21:52:59.273174+00:00"
+      "updated_at": "2026-12-20T12:01:18.032919+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.032916+00:00"
     },
     {
       "race_key": "2026-11-26|PARIS-VINCENNES|1",
@@ -1448,9 +1520,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-26T21:47:33.511420+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-24T18:59:33.022572+00:00",
-      "updated_at": "2026-11-26T21:47:33.511777+00:00"
+      "updated_at": "2026-12-20T12:01:18.034922+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.034920+00:00"
     },
     {
       "race_key": "2026-11-28|PARIS-VINCENNES|4",
@@ -1468,9 +1542,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-28T22:33:02.213363+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-26T17:49:40.631932+00:00",
-      "updated_at": "2026-11-28T22:33:02.213784+00:00"
+      "updated_at": "2026-12-20T12:01:18.036937+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.036935+00:00"
     },
     {
       "race_key": "2026-11-29|AUTEUIL|6",
@@ -1488,9 +1564,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-29T22:47:03.458945+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-27T17:34:11.119804+00:00",
-      "updated_at": "2026-11-29T22:47:03.459276+00:00"
+      "updated_at": "2026-12-20T12:01:18.038951+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.038948+00:00"
     },
     {
       "race_key": "2026-11-30|PARIS-VINCENNES|1",
@@ -1508,9 +1586,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-11-30T22:28:01.586800+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-28T20:25:23.060834+00:00",
-      "updated_at": "2026-11-30T22:28:01.587068+00:00"
+      "updated_at": "2026-12-20T12:01:18.040986+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.040983+00:00"
     },
     {
       "race_key": "2026-12-01|PARIS-VINCENNES|1",
@@ -1528,9 +1608,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-01T07:09:23.821341+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-11-29T17:45:35.940727+00:00",
-      "updated_at": "2026-12-01T07:09:23.821604+00:00"
+      "updated_at": "2026-12-20T12:01:18.043008+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.043006+00:00"
     },
     {
       "race_key": "2026-12-02|DEAUVILLE-LA TOUQUES|1",
@@ -1568,9 +1650,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-04T23:25:31.465730+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-12-03T05:24:54.829916+00:00",
-      "updated_at": "2026-12-04T23:25:31.466017+00:00"
+      "updated_at": "2026-12-20T12:01:18.045109+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.045106+00:00"
     },
     {
       "race_key": "2026-12-05|PARIS-VINCENNES|4",
@@ -1588,9 +1672,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-05T22:45:52.146277+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-12-03T18:21:05.387925+00:00",
-      "updated_at": "2026-12-05T22:45:52.146701+00:00"
+      "updated_at": "2026-12-20T12:01:18.047108+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.047105+00:00"
     },
     {
       "race_key": "2026-12-06|PARIS-VINCENNES|4",
@@ -1608,9 +1694,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-06T22:52:21.685441+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-12-04T17:54:59.124483+00:00",
-      "updated_at": "2026-12-06T22:52:21.685903+00:00"
+      "updated_at": "2026-12-20T12:01:18.049119+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.049116+00:00"
     },
     {
       "race_key": "2026-12-07|PARIS-VINCENNES|1",
@@ -1628,9 +1716,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-07T22:47:30.872899+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-12-05T16:29:13.996872+00:00",
-      "updated_at": "2026-12-07T22:47:30.873375+00:00"
+      "updated_at": "2026-12-20T12:01:18.051162+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.051159+00:00"
     },
     {
       "race_key": "2026-12-08|PARIS-VINCENNES - PRIX DE MANTES-LA-JOLIE|1",
@@ -1728,9 +1818,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-12T23:15:58.180319+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-12-10T21:09:45.454455+00:00",
-      "updated_at": "2026-12-12T23:15:58.180872+00:00"
+      "updated_at": "2026-12-20T12:01:18.053537+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.053533+00:00"
     },
     {
       "race_key": "2026-12-13|PARIS-VINCENNES|4",
@@ -1748,9 +1840,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-13T22:59:41.752436+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-12-11T22:14:06.124886+00:00",
-      "updated_at": "2026-12-13T22:59:41.752936+00:00"
+      "updated_at": "2026-12-20T12:01:18.055602+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.055598+00:00"
     },
     {
       "race_key": "2026-12-14|CHANTILLY|5",
@@ -1768,9 +1862,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-14T23:05:40.057913+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-12-12T20:56:46.160999+00:00",
-      "updated_at": "2026-12-14T23:05:40.058398+00:00"
+      "updated_at": "2026-12-20T12:01:18.057703+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.057701+00:00"
     },
     {
       "race_key": "2026-12-15|PAU|3",
@@ -1788,9 +1884,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-15T12:54:28.969538+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-12-13T20:11:02.897700+00:00",
-      "updated_at": "2026-12-15T12:54:28.969935+00:00"
+      "updated_at": "2026-12-20T12:01:18.059741+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.059739+00:00"
     },
     {
       "race_key": "2026-12-16|PARIS-VINCENNES|1",
@@ -1808,9 +1906,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-16T23:10:53.870376+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-12-14T23:05:21.331982+00:00",
-      "updated_at": "2026-12-16T23:10:53.870937+00:00"
+      "updated_at": "2026-12-20T12:01:18.061763+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.061760+00:00"
     },
     {
       "race_key": "2026-12-17|PARIS-VINCENNES - PRIX DE ROANNE|1",
@@ -1868,9 +1968,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-19T19:56:04.964799+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-12-17T17:59:46.121692+00:00",
-      "updated_at": "2026-12-19T19:56:04.965226+00:00"
+      "updated_at": "2026-12-20T12:01:18.063951+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-20T12:01:18.063949+00:00"
     },
     {
       "race_key": "2026-12-20|PARIS-VINCENNES|4",
