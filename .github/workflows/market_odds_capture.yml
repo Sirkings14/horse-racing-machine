@@ -65,7 +65,8 @@ jobs:
 
           python -m src.model.profitability
           python -m src.model.live_market_comparison
-          git add data/evaluation/profitability_report.json data/evaluation/live_market_comparison.json
+          python -m src.model.market_edge_benchmark
+          git add data/evaluation/profitability_report.json data/evaluation/live_market_comparison.json data/evaluation/market_edge_benchmark.json
           git config user.name "Horse Racing Market Evidence"
           git config user.email "market-evidence@users.noreply.github.com"
           git commit -m "Capture verified pre-race PMU odds [skip ci]"
