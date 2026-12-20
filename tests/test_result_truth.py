@@ -63,12 +63,12 @@ class ResultTruthTests(unittest.TestCase):
                  patch('src.learning.result_truth.HISTORICAL_ROSTERS_FILE', root / 'missing.json'):
                 index = build_program_runner_index()
 
-        meta = index['2026-10-12|MARSEILLE-BORELY|4']
+        meta = index['2026-10-12|MARSEILLE BORELY|4']
         self.assertFalse(meta['conflict'])
         self.assertEqual(meta['source_type'], 'live_structured_program')
         self.assertEqual(meta['horse_numbers'], set(range(1, 17)))
         self.assertTrue(validate_arrival(
-            '2026-10-12|MARSEILLE-BORELY|4', [2, 7, 12], index
+            '2026-10-12|MARSEILLE BORELY|4', [2, 7, 12], index
         )['accepted_for_learning'])
 
     def test_ignores_unvalidated_live_program(self):
@@ -90,7 +90,7 @@ class ResultTruthTests(unittest.TestCase):
                  patch('src.learning.result_truth.HISTORICAL_ROSTERS_FILE', root / 'missing.json'):
                 index = build_program_runner_index()
 
-        self.assertNotIn('2026-10-12|MARSEILLE-BORELY|4', index)
+        self.assertNotIn('2026-10-12|MARSEILLE BORELY|4', index)
 
 if __name__ == "__main__":
     unittest.main()
