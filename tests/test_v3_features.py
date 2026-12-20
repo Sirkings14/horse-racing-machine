@@ -41,7 +41,7 @@ def test_race_relative_features_change_only_from_pre_race_batch():
     ]
     matrix=build_v3_matrix(rows)
     assert matrix.shape==(2,len(FEATURE_NAMES))
-    assert matrix[0,-1] > matrix[1,-1]
+    assert matrix[0,-12] > matrix[1,-12]
 
 
 def test_walk_forward_profiles_expose_live_data_completeness():
