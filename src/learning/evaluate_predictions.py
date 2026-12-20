@@ -17,6 +17,8 @@ EVALUATION_FILE = EVALUATION_DIR / "prediction_evaluations.json"
 V4_PERFORMANCE_FILE = EVALUATION_DIR / "v4_live_performance.json"
 
 V4_MODES = {"v3_evidence_no_press", "v4_evidence_no_press"}
+V5_MODES = {"v5_market_opportunity_layer"}
+RANKED_CANDIDATE_MODES = V4_MODES | V5_MODES
 LEGACY_MODES = {"live_registry_prediction"}
 
 
@@ -216,22 +218,21 @@ def evaluate(prediction: dict[str, Any], result: dict[str, Any]) -> dict[str, An
     actual_top5 = result["arrival"][:5]
     ranked_top5 = _ranked_numbers(prediction)
 
-    # V4 deliberately clears final_five/recommended_numbers when NO_BET is
-    # enforced. Preserve the model's ranked candidates separately so the
-    # observation phase can still measure predictive quality without turning
-    # them into betting recommendations.
-    v4_mode = prediction.get("mode") in V4_MODES
+    # V4/V5 observation modes can clear recommended_numbers when NO_BET is
+    # enforced. Preserve ranked candidates separately so evaluation measures
+    # the model output without turning those candidates into betting advice.
+    ranked_candidate_mode = prediction.get("mode") in RANKED_CANDIDATE_MODES
     model_candidates = (
-        ranked_top5 if v4_mode else
+        ranked_top5 if ranked_candidate_mode else
         [int(x) for x in prediction.get("recommended_numbers") or []]
     )
     predicted_top3 = (
-        ranked_top5[:3] if v4_mode else
+        ranked_top5[:3] if ranked_candidate_mode else
         [int(x) for x in prediction.get("top3_numbers") or []]
     )
     predicted_order = (
         [int(x) for x in prediction.get("predicted_finish_order") or []]
-        if not v4_mode else ranked_top5
+        if not ranked_candidate_mode else ranked_top5
     )
     order_top5 = [int(x) for x in prediction.get("order_engine_top5") or []]
     fused_top5 = predicted_order[:5] if predicted_order else predicted_top3[:5]
@@ -368,7 +369,7 @@ def main() -> dict[str, Any]:
             print(f"Skipping unreadable prediction {path.name}: {error}")
             continue
         mode = prediction.get("mode")
-        if mode not in (LEGACY_MODES | V4_MODES):
+        if mode not in (LEGACY_MODES | RANKED_CANDIDATE_MODES):
             continue
         original_key = prediction.get("race_key")
         if not original_key:
