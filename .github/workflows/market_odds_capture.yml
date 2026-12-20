@@ -49,36 +49,42 @@ jobs:
         run: python -m compileall -q src
       - name: Capture current PMU win odds
         run: python -m src.model.live_pmu_odds_capture
-      - name: Commit new evidence snapshots
+      - name: Verify stored predictions against official results
+        run: python -m src.learning.evaluate_predictions
+      - name: Refresh market and paper-economics reports
+        run: |
+          python -m src.model.profitability
+          python -m src.model.live_market_comparison
+      - name: Commit refreshed evidence and settlement reports
         shell: bash
         run: |
           set -euo pipefail
-          if [ ! -f data/evaluation/market_evidence.json ]; then
-            echo "No verified odds have been captured; leaving the evidence ledger untouched."
-            exit 0
-          fi
           git add data/evaluation/market_evidence.json
+          git add data/evaluation/prediction_evaluations.json
+          git add data/evaluation/result_truth_audit.json
+          git add data/evaluation/v4_live_performance.json
+          git add data/evaluation/profitability_report.json
+          git add data/evaluation/live_market_comparison.json
+          git add data/live/live_manifest.json
+
           if git diff --cached --quiet; then
-            echo "No new market-odds snapshots."
+            echo "No new odds, verified results, or research-report changes."
             exit 0
           fi
 
-          python -m src.model.profitability
-          python -m src.model.live_market_comparison
-          git add data/evaluation/profitability_report.json data/evaluation/live_market_comparison.json
           git config user.name "Horse Racing Market Evidence"
           git config user.email "market-evidence@users.noreply.github.com"
-          git commit -m "Capture verified pre-race PMU odds [skip ci]"
+          git commit -m "Refresh verified PMU market settlements [skip ci]"
 
           for attempt in 1 2 3; do
             git fetch origin main
             if git rebase origin/main && git push origin HEAD:main; then
-              echo "Market odds evidence pushed successfully."
+              echo "Market evidence and verified settlement reports pushed successfully."
               exit 0
             fi
             git rebase --abort || true
             echo "Push/rebase attempt $attempt failed; refusing to overwrite main unsafely."
             sleep $((attempt * 3))
           done
-          echo "Could not safely publish market evidence after 3 attempts."
+          echo "Could not safely publish market and settlement evidence after 3 attempts."
           exit 1
