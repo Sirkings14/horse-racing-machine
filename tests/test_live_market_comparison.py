@@ -132,6 +132,7 @@ class LiveMarketComparisonTests(unittest.TestCase):
         evaluation = {
             "race_key": "2026-10-12|MARSEILLE-BORELY|4",
             "status": "result_verified",
+            "predicted_at": "2026-10-12T02:04:22+00:00",
             "verified_at": "2026-10-12T12:20:00+00:00",
             "result": {"winner": 3, "arrival": [3, 1, 2]},
             "result_validation": {"accepted_for_learning": True, "reason": "validated_against_program_roster"},
@@ -154,6 +155,7 @@ class LiveMarketComparisonTests(unittest.TestCase):
         evaluation = {
             "race_key": "2026-10-12|MARSEILLE-BORELY|4",
             "status": "result_verified",
+            "predicted_at": "2026-10-12T02:04:22+00:00",
             "verified_at": "2026-10-12T11:54:00+00:00",
             "result": {"winner": 3},
             "result_validation": {"accepted_for_learning": True},
@@ -165,6 +167,7 @@ class LiveMarketComparisonTests(unittest.TestCase):
         rejected = {
             "race_key": "2026-10-12|MARSEILLE-BORELY|4",
             "status": "result_verified",
+            "predicted_at": "2026-10-12T02:04:22+00:00",
             "result": {"winner": 3},
             "result_validation": {"accepted_for_learning": False},
         }
@@ -182,6 +185,7 @@ class LiveMarketComparisonTests(unittest.TestCase):
         evaluation = {
             "race_key": "2026-10-12|MARSEILLE-BORELY|4",
             "status": "result_verified",
+            "predicted_at": "2026-10-12T02:04:22+00:00",
             "verified_at": "2026-10-12T12:20:00+00:00",
             "result": {"winner": 3},
             "result_validation": {"accepted_for_learning": True},
@@ -198,6 +202,32 @@ class LiveMarketComparisonTests(unittest.TestCase):
         snapshot = valid_snapshot(odds={"1": 3.0, "2": 5.0, "3": 10.0})
         self.assertIsNone(build_comparison(valid_prediction(), snapshot))
 
+
+    def test_rejects_settlement_for_a_different_prediction_revision(self):
+        comparison = build_comparison(valid_prediction(), valid_snapshot())
+        evaluation = {
+            'race_key': '2026-10-12|MARSEILLE-BORELY|4',
+            'status': 'result_verified',
+            'predicted_at': '2026-10-12T08:47:16+00:00',
+            'verified_at': '2026-10-12T12:20:00+00:00',
+            'model_version': 'test-model',
+            'result': {'winner': 3, 'arrival': [3, 1, 2]},
+            'result_validation': {'accepted_for_learning': True},
+        }
+        self.assertIsNone(build_settlement_metrics(comparison, evaluation))
+
+    def test_rejects_settlement_for_a_different_model_version(self):
+        comparison = build_comparison(valid_prediction(), valid_snapshot())
+        evaluation = {
+            'race_key': '2026-10-12|MARSEILLE-BORELY|4',
+            'status': 'result_verified',
+            'predicted_at': '2026-10-12T02:04:22+00:00',
+            'verified_at': '2026-10-12T12:20:00+00:00',
+            'model_version': 'different-model',
+            'result': {'winner': 3, 'arrival': [3, 1, 2]},
+            'result_validation': {'accepted_for_learning': True},
+        }
+        self.assertIsNone(build_settlement_metrics(comparison, evaluation))
 
 if __name__ == "__main__":
     unittest.main()

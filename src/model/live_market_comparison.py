@@ -223,6 +223,21 @@ def build_settlement_metrics(
     if str(evaluation.get("status") or "").lower() not in {"result_verified", "verified"}:
         return None
 
+    # A race can have multiple saved prediction revisions over time. Never
+    # attach the result for one revision to market probabilities from another.
+    comparison_prediction_at = _aware_utc(comparison.get("prediction_generated_at"))
+    evaluation_prediction_at = _aware_utc(evaluation.get("predicted_at"))
+    if (
+        comparison_prediction_at is None
+        or evaluation_prediction_at is None
+        or comparison_prediction_at != evaluation_prediction_at
+    ):
+        return None
+    comparison_model = str(comparison.get("model_version") or "")
+    evaluation_model = str(evaluation.get("model_version") or "")
+    if comparison_model and evaluation_model and comparison_model != evaluation_model:
+        return None
+
     result = evaluation.get("result") or {}
     validation = evaluation.get("result_validation") or result.get("truth_validation") or {}
     if validation.get("accepted_for_learning") is not True:
