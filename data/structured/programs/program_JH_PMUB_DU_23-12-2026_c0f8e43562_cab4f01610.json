@@ -1,0 +1,207 @@
+{
+    "document_type": "program",
+    "source_file": "program_JH_PMUB_DU_23-12-2026_c0f8e43562_cab4f01610.txt",
+    "parsed_at": "2026-12-22T23:57:09.325600Z",
+    "date": "2026-12-23",
+    "race": {
+        "race_name": "PRIX DE LA SUISSE NORMANDE",
+        "track": "DEAUVILLE-LA TOUQUES",
+        "race_number": 1,
+        "race_type": "MONTE",
+        "runners_count": 16,
+        "distance": 1300,
+        "prize_euros": 50900
+    },
+    "horses": [
+        {
+            "number": 1,
+            "horse": "SWEET CHOP",
+            "description": ""
+        },
+        {
+            "number": 2,
+            "horse": "WEEKEN",
+            "description": ""
+        },
+        {
+            "number": 3,
+            "horse": "TISSIMO",
+            "description": ""
+        },
+        {
+            "number": 4,
+            "horse": "FELIX AUX ORMES",
+            "description": ""
+        },
+        {
+            "number": 5,
+            "horse": "TALENTUOSO",
+            "description": ""
+        },
+        {
+            "number": 6,
+            "horse": "SAINT SAENS",
+            "description": ""
+        },
+        {
+            "number": 7,
+            "horse": "FIRE REBEL",
+            "description": ""
+        },
+        {
+            "number": 8,
+            "horse": "IMDALA",
+            "description": ""
+        },
+        {
+            "number": 9,
+            "horse": "OMICRONE",
+            "description": ""
+        },
+        {
+            "number": 10,
+            "horse": "ZAKOSHA",
+            "description": ""
+        },
+        {
+            "number": 11,
+            "horse": "WADI",
+            "description": ""
+        },
+        {
+            "number": 12,
+            "horse": "NOFIX",
+            "description": ""
+        },
+        {
+            "number": 13,
+            "horse": "ROYALWOOD",
+            "description": ""
+        },
+        {
+            "number": 14,
+            "horse": "PAINTELLO",
+            "description": ""
+        },
+        {
+            "number": 15,
+            "horse": "CITY BABE",
+            "description": ""
+        },
+        {
+            "number": 16,
+            "horse": "TIZIAN",
+            "description": ""
+        }
+    ],
+    "program_table_mapping_status": "unmapped",
+    "rankings": {
+        "favorites": [
+            3,
+            7,
+            6,
+            2,
+            9,
+            1,
+            12
+        ],
+        "form": [
+            2,
+            6,
+            3,
+            1,
+            12
+        ],
+        "class": [
+            7,
+            9,
+            15,
+            3,
+            5
+        ],
+        "progress": [
+            9,
+            5,
+            10,
+            3,
+            4
+        ],
+        "regularity": [
+            15,
+            12,
+            6,
+            2,
+            1
+        ]
+    },
+    "press_odds": {
+        "tierce_magazine": {
+            "1": {
+                "fractional": "14/1",
+                "decimal": 15.0
+            },
+            "2": {
+                "fractional": "13/1",
+                "decimal": 14.0
+            },
+            "3": {
+                "fractional": "7/1",
+                "decimal": 8.0
+            },
+            "4": {
+                "fractional": "19/1",
+                "decimal": 20.0
+            },
+            "5": {
+                "fractional": "24/1",
+                "decimal": 25.0
+            },
+            "6": {
+                "fractional": "15/1",
+                "decimal": 16.0
+            },
+            "7": {
+                "fractional": "27/1",
+                "decimal": 28.0
+            },
+            "8": {
+                "fractional": "21/1",
+                "decimal": 22.0
+            },
+            "9": {
+                "fractional": "17/1",
+                "decimal": 18.0
+            },
+            "10": {
+                "fractional": "43/1",
+                "decimal": 44.0
+            },
+            "11": {
+                "fractional": "36/1",
+                "decimal": 37.0
+            },
+            "12": {
+                "fractional": "28/1",
+                "decimal": 29.0
+            },
+            "13": {
+                "fractional": "10/1",
+                "decimal": 11.0
+            },
+            "14": {
+                "fractional": "11/1",
+                "decimal": 12.0
+            },
+            "15": {
+                "fractional": "10/1",
+                "decimal": 11.0
+            },
+            "16": {
+                "fractional": "4/1",
+                "decimal": 5.0
+            }
+        }
+    },
+    "press_odds_status": "observed_in_program",
+    "published_arrival": []
+}

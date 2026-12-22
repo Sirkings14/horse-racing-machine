@@ -1,0 +1,97 @@
+{
+    "document_type": "result",
+    "source_file": "result_ECD_22-12-2026_R3_781e43291b_62f4dbcc80.txt",
+    "parsed_at": "2026-12-22T23:57:12.528037Z",
+    "date": "2026-12-22",
+    "meeting": 3,
+    "track": "PAU",
+    "races": [
+        {
+            "race_number": 1,
+            "arrival": [
+                1,
+                4
+            ],
+            "winner": 1,
+            "second": 4,
+            "third": null
+        },
+        {
+            "race_number": 2,
+            "arrival": [
+                4,
+                6,
+                3
+            ],
+            "winner": 4,
+            "second": 6,
+            "third": 3
+        },
+        {
+            "race_number": 3,
+            "arrival": [
+                6,
+                4,
+                2
+            ],
+            "winner": 6,
+            "second": 4,
+            "third": 2
+        },
+        {
+            "race_number": 4,
+            "arrival": [
+                15,
+                8,
+                3
+            ],
+            "winner": 15,
+            "second": 8,
+            "third": 3
+        },
+        {
+            "race_number": 5,
+            "arrival": [
+                6,
+                5,
+                3
+            ],
+            "winner": 6,
+            "second": 5,
+            "third": 3
+        },
+        {
+            "race_number": 6,
+            "arrival": [
+                16,
+                11,
+                7
+            ],
+            "winner": 16,
+            "second": 11,
+            "third": 7
+        },
+        {
+            "race_number": 7,
+            "arrival": [
+                6,
+                10,
+                2
+            ],
+            "winner": 6,
+            "second": 10,
+            "third": 2
+        },
+        {
+            "race_number": 8,
+            "arrival": [
+                11,
+                3,
+                15
+            ],
+            "winner": 11,
+            "second": 3,
+            "third": 15
+        }
+    ]
+}

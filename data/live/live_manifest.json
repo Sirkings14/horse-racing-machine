@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T21:38:09.096155+00:00",
+  "updated_at": "2026-12-22T23:59:29.175890+00:00",
   "races": [
     {
       "race_key": "2026-09-13|PARISLONGCHAMP|3",
@@ -1990,9 +1990,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-20T11:05:45.388208+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-12-18T17:47:49.181032+00:00",
-      "updated_at": "2026-12-20T11:05:45.388710+00:00"
+      "updated_at": "2026-12-22T23:59:29.173259+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-22T23:59:29.173254+00:00"
     },
     {
       "race_key": "2026-12-21|DEAUVILLE-LA TOUQUES|1",
@@ -2030,9 +2032,11 @@
       "status": "validated",
       "prediction_status": "pending",
       "discovered_at": "2026-12-22T21:38:09.095567+00:00",
-      "result_status": "pending",
+      "result_status": "verified",
       "created_at": "2026-12-22T20:02:48.195726+00:00",
-      "updated_at": "2026-12-22T21:38:09.096129+00:00"
+      "updated_at": "2026-12-22T23:59:29.175888+00:00",
+      "evaluation_file": "data/evaluation/prediction_evaluations.json",
+      "result_verified_at": "2026-12-22T23:59:29.175884+00:00"
     },
     {
       "race_key": "2026-12-23|DEAUVILLE-LA TOUQUES|1",
