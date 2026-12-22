@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import unittest
+from pathlib import Path
+from unittest.mock import patch
 
 from src.model.feature_drift import compare_feature_distributions
 from src.model.logistic_model import LogisticModel
@@ -35,19 +37,23 @@ class ModelV2SafetyTests(unittest.TestCase):
 
     def test_play_candidate_requires_clean_evidence(self):
         from src.model.autopilot_guard import build_autopilot_guard
-        result = build_autopilot_guard({
-            "monitoring": {"agreement": "strong_agreement"},
-            "ranked_horses": [
-                {"horse_number": 1, "probability_top3": 0.30},
-                {"horse_number": 2, "probability_top3": 0.20},
-                {"horse_number": 3, "probability_top3": 0.15},
-                {"horse_number": 4, "probability_top3": 0.10},
-                {"horse_number": 5, "probability_top3": 0.05},
-            ],
-            "difficulty": {"bucket": "low"},
-        })
+        # Isolate the intended zero-history condition from the repository's
+        # changing persisted evaluation ledger.
+        with patch("src.model.autopilot_guard.EVALUATION_FILE", Path("/tmp/nonexistent-test-evaluations.json")):
+            result = build_autopilot_guard({
+                "monitoring": {"agreement": "strong_agreement"},
+                "ranked_horses": [
+                    {"horse_number": 1, "probability_top3": 0.30},
+                    {"horse_number": 2, "probability_top3": 0.20},
+                    {"horse_number": 3, "probability_top3": 0.15},
+                    {"horse_number": 4, "probability_top3": 0.10},
+                    {"horse_number": 5, "probability_top3": 0.05},
+                ],
+                "difficulty": {"bucket": "low"},
+            })
         self.assertEqual(result["decision"], "PASS")
         self.assertIn("insufficient_verified_history", result["gate_reasons"])
+        self.assertIn("economic_validation_unavailable", result["gate_reasons"])
 
     def test_single_race_drift_is_not_classified_as_severe(self):
         reference = [{"favorites_rank": 1, "form_rank": 1} for _ in range(100)]
