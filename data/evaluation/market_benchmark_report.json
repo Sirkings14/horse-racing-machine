@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-12-22T20:01:31.648917+00:00",
+  "status": "descriptive_only",
+  "unique_complete_field_races": 25,
+  "minimum_races_for_review": 200,
+  "invalid_or_incomplete_races_excluded": 0,
+  "multiple_snapshots_policy": "latest eligible pre-race snapshot per unique race",
+  "metrics": {
+    "model_multiclass_brier_mean": 0.964435,
+    "market_multiclass_brier_mean": 0.899223,
+    "model_minus_market_brier": 0.065211,
+    "model_winner_top3_rate": 0.2,
+    "market_winner_top3_rate": 0.4,
+    "model_winner_top5_rate": 0.36,
+    "market_winner_top5_rate": 0.68
+  },
+  "calibration": {
+    "model": {
+      "ece": 0.017341,
+      "runner_count": 398,
+      "bins": [
+        {
+          "bin": 0,
+          "lower_bound": 0.0,
+          "upper_bound": 0.1,
+          "runner_count": 323,
+          "mean_predicted_probability": 0.045044,
+          "observed_win_rate": 0.055728
+        },
+        {
+          "bin": 1,
+          "lower_bound": 0.1,
+          "upper_bound": 0.2,
+          "runner_count": 68,
+          "mean_predicted_probability": 0.125658,
+          "observed_win_rate": 0.102941
+        },
+        {
+          "bin": 2,
+          "lower_bound": 0.2,
+          "upper_bound": 0.3,
+          "runner_count": 5,
+          "mean_predicted_probability": 0.239104,
+          "observed_win_rate": 0.0
+        },
+        {
+          "bin": 3,
+          "lower_bound": 0.3,
+          "upper_bound": 0.4,
+          "runner_count": 2,
+          "mean_predicted_probability": 0.355307,
+          "observed_win_rate": 0.0
+        }
+      ]
+    },
+    "market": {
+      "ece": 0.014701,
+      "runner_count": 398,
+      "bins": [
+        {
+          "bin": 0,
+          "lower_bound": 0.0,
+          "upper_bound": 0.1,
+          "runner_count": 335,
+          "mean_predicted_probability": 0.042361,
+          "observed_win_rate": 0.050746
+        },
+        {
+          "bin": 1,
+          "lower_bound": 0.1,
+          "upper_bound": 0.2,
+          "runner_count": 45,
+          "mean_predicted_probability": 0.137683,
+          "observed_win_rate": 0.088889
+        },
+        {
+          "bin": 2,
+          "lower_bound": 0.2,
+          "upper_bound": 0.3,
+          "runner_count": 14,
+          "mean_predicted_probability": 0.218203,
+          "observed_win_rate": 0.214286
+        },
+        {
+          "bin": 3,
+          "lower_bound": 0.3,
+          "upper_bound": 0.4,
+          "runner_count": 2,
+          "mean_predicted_probability": 0.337416,
+          "observed_win_rate": 0.0
+        },
+        {
+          "bin": 4,
+          "lower_bound": 0.4,
+          "upper_bound": 0.5,
+          "runner_count": 2,
+          "mean_predicted_probability": 0.441752,
+          "observed_win_rate": 0.5
+        }
+      ]
+    },
+    "interpretation": "Runner-level reliability is descriptive; races, not runners, are the independent sampling units."
+  },
+  "model_minus_market_edge_buckets": [
+    {
+      "bucket": 1,
+      "runner_count": 79,
+      "mean_model_minus_market_probability": -0.101174,
+      "mean_model_probability": 0.045908,
+      "mean_market_probability": 0.147082,
+      "observed_win_rate": 0.164557,
+      "wins": 13
+    },
+    {
+      "bucket": 2,
+      "runner_count": 80,
+      "mean_model_minus_market_probability": -0.02002,
+      "mean_model_probability": 0.036391,
+      "mean_market_probability": 0.056411,
+      "observed_win_rate": 0.05,
+      "wins": 4
+    },
+    {
+      "bucket": 3,
+      "runner_count": 79,
+      "mean_model_minus_market_probability": 0.007008,
+      "mean_model_probability": 0.046835,
+      "mean_market_probability": 0.039827,
+      "observed_win_rate": 0.012658,
+      "wins": 1
+    },
+    {
+      "bucket": 4,
+      "runner_count": 80,
+      "mean_model_minus_market_probability": 0.028112,
+      "mean_model_probability": 0.061923,
+      "mean_market_probability": 0.033811,
+      "observed_win_rate": 0.05,
+      "wins": 4
+    },
+    {
+      "bucket": 5,
+      "runner_count": 80,
+      "mean_model_minus_market_probability": 0.084897,
+      "mean_model_probability": 0.122602,
+      "mean_market_probability": 0.037705,
+      "observed_win_rate": 0.0375,
+      "wins": 3
+    }
+  ],
+  "research_policy": {
+    "research_only": true,
+    "real_money_authorized": false,
+    "model_promotion_authorized": false,
+    "roi_claim_permitted": false,
+    "no_bet_policy_changed": false,
+    "minimum_sample_is_not_a_profitability_certificate": true,
+    "edge_buckets_are_exploratory_not_a_betting_rule": true
+  },
+  "conclusion": "Insufficient unique complete-field races for model review."
+}
