@@ -6,6 +6,7 @@ on:
     paths:
       - ".github/workflows/market_odds_capture.yml"
       - "src/model/live_pmu_odds_capture.py"
+      - "src/model/market_benchmark.py"
       - "src/model/market_evidence.py"
   schedule:
     # Offset away from the hour/half-hour peaks; scheduled runs can be delayed or dropped under load.
@@ -17,7 +18,7 @@ on:
   workflow_dispatch:
 
 # Serialize the evidence writer with the autonomous machine. The collector
-# only commits when it has added a new validated pre-race snapshot.
+# commits newly captured odds or refreshed verified research reports.
 concurrency:
   group: horse-racing-machine-main-writer
   cancel-in-progress: false
@@ -62,6 +63,7 @@ jobs:
         run: |
           python -m src.model.profitability
           python -m src.model.live_market_comparison
+          python -m src.model.market_benchmark
       - name: Commit refreshed evidence and settlement reports
         shell: bash
         run: |
@@ -72,6 +74,7 @@ jobs:
           git add data/evaluation/v4_live_performance.json
           git add data/evaluation/profitability_report.json
           git add data/evaluation/live_market_comparison.json
+          git add data/evaluation/market_benchmark_report.json
           git add data/live/live_manifest.json
 
           if git diff --cached --quiet; then
