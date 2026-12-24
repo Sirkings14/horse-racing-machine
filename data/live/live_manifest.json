@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T14:58:53.538046+00:00",
+  "updated_at": "2026-12-24T16:27:08.046309+00:00",
   "races": [
     {
       "race_key": "2026-09-13|PARISLONGCHAMP|3",
@@ -2075,10 +2075,10 @@
       "structured_file": "structured/2026-12-24_PARIS-VINCENNES - PRIX DE PLESSE_6.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-24T14:58:53.537521+00:00",
+      "discovered_at": "2026-12-24T16:27:08.045756+00:00",
       "result_status": "pending",
       "created_at": "2026-12-22T20:02:46.590167+00:00",
-      "updated_at": "2026-12-24T14:58:53.538022+00:00"
+      "updated_at": "2026-12-24T16:27:08.046283+00:00"
     },
     {
       "race_key": "2026-12-25|PARIS-VINCENNES - PRIX DU GARD|5",
@@ -2095,10 +2095,30 @@
       "structured_file": "structured/2026-12-25_PARIS-VINCENNES - PRIX DU GARD_5.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-24T14:58:53.386268+00:00",
+      "discovered_at": "2026-12-24T16:27:07.716262+00:00",
       "result_status": "pending",
       "created_at": "2026-12-23T19:12:38.188680+00:00",
-      "updated_at": "2026-12-24T14:58:53.386792+00:00"
+      "updated_at": "2026-12-24T16:27:07.716805+00:00"
+    },
+    {
+      "race_key": "2026-12-26|PARIS -VINCENNES|4",
+      "date": "2026-12-26",
+      "track": "PARIS -VINCENNES",
+      "race_number": 4,
+      "race_name": "PRIX DE STRASBOURG",
+      "race_type": "ATTELE",
+      "distance": 2700,
+      "runners_count": 14,
+      "horse_count": 14,
+      "source_url": "https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_26-12-2026.pdf",
+      "source_file": "live_program_JH_PMUB_DU_26-12-2026_f76c14a598.pdf",
+      "structured_file": "structured/2026-12-26_PARIS -VINCENNES_4.json",
+      "status": "validated",
+      "prediction_status": "pending",
+      "discovered_at": "2026-12-24T16:27:07.424398+00:00",
+      "result_status": "pending",
+      "created_at": "2026-12-24T16:26:47.613134+00:00",
+      "updated_at": "2026-12-24T16:27:07.424952+00:00"
     }
   ]
 }

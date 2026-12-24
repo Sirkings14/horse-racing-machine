@@ -1447,6 +1447,26 @@
       "prediction_id": "2026-12-25|PARIS-VINCENNES - PRIX DU GARD|5|2026-12-23T19:12:50.418937+00:00",
       "model_version": "v4-evidence-no-press",
       "telegram_message_id": 305
+    },
+    "2026-12-26|PARIS -VINCENNES|4": {
+      "signature": {
+        "decision": "NO_BET",
+        "candidates_in_order": [
+          10,
+          14,
+          5,
+          12,
+          8
+        ],
+        "gate_reasons": [
+          "economic_validation_unavailable",
+          "low_model_confidence"
+        ]
+      },
+      "sent_at": "2026-12-24T16:27:14.323633+00:00",
+      "prediction_id": "2026-12-26|PARIS -VINCENNES|4|2026-12-24T16:27:13.796335+00:00",
+      "model_version": "v4-evidence-no-press",
+      "telegram_message_id": 306
     }
   }
 }
