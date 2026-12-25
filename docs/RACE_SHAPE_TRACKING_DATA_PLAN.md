@@ -54,6 +54,38 @@ No paid plan is approved by this document. Obtain a current written quote, sampl
 3. **Keep trot coverage as a separate research track.** Do not assume the France Galop source fills the trot gap. Identify a lawful trot-specific source and verify its actual sectional/in-running fields before building an adapter.
 4. Do not scrape authenticated interfaces, evade access controls, reuse another account, or commit licensed raw tracking files to this public repository.
 
+
+## 3A. Trot-specific candidate: turf.bzh chronos API
+
+A current third-party API documentation page advertises a separate dataset for French harness and mounted trot. This is a better discipline match for the trot side of this project than the France Galop / McLloyd archive, but it is **not** a sectional-position feed.
+
+Documented claims and limits:
+
+- Per-runner trot results are available from **2025-02-01**.
+- The documentation reports 400,388 starters across 34,948 races as of 2026-11-30.
+- The `chronos` endpoints provide realized kilometre reduction, total elapsed time, race distance, runner's start distance, handicap/back-distance (`recul_m`), shoeing, blinkers, finish place and incident.
+- The provider explicitly says disqualified, stopped and non-runner horses may have no time/reduction and are identified by an incident field.
+- The documentation lists course/day/horse-history endpoints and CSV output.
+- These are post-race realized performance fields. The docs do **not** establish intermediate sectional times or positions in the pack. Do not count them as sectional/in-running evidence in the race-shape readiness gate.
+
+Documentation:
+- https://www.turf.bzh/api-docs.php
+- https://www.turf.bzh/api-licence.php
+
+### Potential research value
+
+If a lawful sample becomes available, these fields could support a separate **trot performance-history** challenger: time/reduction trends, distance and handicap-adjusted performance, equipment changes, and incident-aware form. Every feature for a target race must be calculated only from races completed before that target race's off time. Missing times for disqualified/stopped/non-runners must remain missing and must not be treated as slow performances.
+
+This can improve the horse-form evidence without pretending to solve in-running race shape.
+
+### Access and licence status
+
+The provider's API licence page currently says new licence sales are temporarily suspended. It advertises a seven-day sample without an account or API key; the paid API licence is listed at €49.90 once and requires an active Premium subscription from €14.90/month. These are the page's current displayed terms, not a purchase recommendation.
+
+The same page says API keys are personal, usage is private and non-commercial, and raw data may not be shared or redistributed; it says aggregated results may be published. Confirm the current terms before use. Do not place keys, raw exports or licensed data in this public GitHub repository.
+
+**Current decision:** record turf.bzh as a candidate for trot post-race performance enrichment only. Do not claim it supplies pace-section ranks, and do not build a production connector until access is available and the sample, schema, usage rights and retention terms have been checked.
+
 ## 4. Required intake contract before model use
 
 A source sample is not ready for modelling until it supplies, or can be lawfully mapped to, all of the following:
