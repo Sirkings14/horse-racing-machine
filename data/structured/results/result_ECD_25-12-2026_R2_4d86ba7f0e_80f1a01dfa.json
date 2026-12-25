@@ -1,0 +1,84 @@
+{
+    "document_type": "result",
+    "source_file": "result_ECD_25-12-2026_R2_4d86ba7f0e_80f1a01dfa.txt",
+    "parsed_at": "2026-12-25T23:31:59.708584Z",
+    "date": "2026-12-25",
+    "meeting": 2,
+    "track": null,
+    "races": [
+        {
+            "race_number": 1,
+            "arrival": [
+                3,
+                4
+            ],
+            "winner": 3,
+            "second": 4,
+            "third": null
+        },
+        {
+            "race_number": 2,
+            "arrival": [
+                7,
+                1
+            ],
+            "winner": 7,
+            "second": 1,
+            "third": null
+        },
+        {
+            "race_number": 3,
+            "arrival": [
+                5,
+                1
+            ],
+            "winner": 5,
+            "second": 1,
+            "third": null
+        },
+        {
+            "race_number": 4,
+            "arrival": [
+                9,
+                2,
+                7
+            ],
+            "winner": 9,
+            "second": 2,
+            "third": 7
+        },
+        {
+            "race_number": 5,
+            "arrival": [
+                3,
+                1,
+                11
+            ],
+            "winner": 3,
+            "second": 1,
+            "third": 11
+        },
+        {
+            "race_number": 6,
+            "arrival": [
+                5,
+                4,
+                3
+            ],
+            "winner": 5,
+            "second": 4,
+            "third": 3
+        },
+        {
+            "race_number": 7,
+            "arrival": [
+                11,
+                10,
+                4
+            ],
+            "winner": 11,
+            "second": 10,
+            "third": 4
+        }
+    ]
+}
