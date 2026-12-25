@@ -212,14 +212,67 @@ The first automatic sample audit ran successfully after PR #100 merged:
 - Gaits: 6 trot and 3 mounted trot (`monte`).
 - 123 runner rows; 100% had horse IDs, driver IDs, trainer IDs and runner numbers.
 - 89/123 runner rows carried a kilometre time (72.4% for this particular day).
+- 61.8% of runner rows had an official place; statuses must still be retained for non-finishers and other no-place cases.
 - No runner had a non-null `calls` field; no race had non-null `sectionals`.
+- Actual runner `odds` value coverage and `market.odds` value coverage were both 0% on the free key.
 - Race-level and runner-row counts matched in all 9 races.
 
-The sample's `field_quality.odds` counter reported 122 of 123 runners (99.2%) as having a provider-side final-price record. This is **not** a free-key odds feed: actual runner `odds` and `market.odds` remain hidden/null on the free plan. The next audit revision reports these two concepts separately.
+The sample's `field_quality.odds` counter reported 122 of 123 runners (99.2%) as having a provider-side final-price record. This is **not** a free-key odds feed: actual runner `odds` and `market.odds` remain hidden/null on the free plan. The audit now reports the provider-side availability counter separately from visible odds values.
 
 This one-day smoke test is enough to validate stable provider IDs and the structure of the French result payload. It does not establish multi-year matching, sectional data or profitability.
 
 The sample is a schema/quality smoke test, not a historical training dataset. One day cannot validate 2024–2025 historical coverage or economic performance. Do not use this sample to claim a predictive or betting edge.
+
+
+## 3E. Research-only adapter for historical trot form
+
+The repository now includes `src/model/harness_trot_performance.py` and synthetic regression tests.
+
+### What it does
+
+- Accepts already-fetched Harness Racing API result objects; it does not call the provider or write vendor records.
+- Parses the provider's `m:ss.t` kilometre time into seconds per kilometre.
+- Joins an API race to the existing historical participant rows only on exact date, normalized racecourse, race number and distance.
+- Then requires the complete set of runner numbers to match exactly. It rejects ambiguous race identities, incomplete fields, duplicate runner numbers and runner-set mismatches.
+- Carries the provider's stable horse, driver and trainer IDs into the in-memory joined records. It does not use horse names as join keys.
+- Keeps `trot`, `monte` and `pace` as separate gait cohorts.
+- Builds a small set of prior-performance features from earlier same-horse, same-gait starts within 200 metres of the target distance: prior timed-start count, latest time, median and best time over the last five eligible starts.
+
+### Leakage policy
+
+The feature builder uses only races on a **strictly earlier calendar date** than the target race. It deliberately excludes all same-day races, even where an off-time is available, to avoid uncertain sequencing and accidental same-day leakage. Only prior starts with status `finished` and a valid kilometre time contribute to the time statistics. Disqualified, pulled-up, fell, scratched and declared statuses remain distinct; they are not silently converted into slow times.
+
+### Offline archive importer
+
+The provider documents a year-at-a-time NDJSON.GZ archive export for a country. The repository now includes `scripts/build_harness_trot_private_features.py`, which reads legally obtained `.ndjson.gz` or JSON exports from disk; it makes no API calls and uses no key.
+
+After obtaining a permitted Archive export for France, the intended local command is:
+
+```bash
+python scripts/build_harness_trot_private_features.py --archive-files /path/to/france-2024.ndjson.gz /path/to/france-2025.ndjson.gz /path/to/france-2026.ndjson.gz
+```
+
+The script writes only to `data/private_vendor/harness_trot/`, which is now in `.gitignore`. It produces compressed joined runner history, a separate prior-time feature file and an aggregate join report. It does not copy the original archive export into the output directory.
+
+Final win odds, when present in the Archive response, are preserved in a dedicated `provider_final_win_odds_decimal` field and counted in the coverage report. They are **not** included in the prior-performance feature builder; they will be reserved for a separate market benchmark, never fed into the horse's pre-race prediction for the same race. Archive has final prices where held; historical pre-off prices are a Complete/Analyst feature.
+
+### What it does not do
+
+- It does not write a training dataset, train a model, change V3/V4/V5, or modify the economic/NO BET gates.
+- It does not claim that kilometre times are sectional splits or in-running positions.
+- It does not fuzzy-match tracks or match horses by name. Unmatched/ambiguous records are rejected rather than guessed.
+- It is not yet validated against a multi-year authentic Archive export. The free-key one-day smoke test cannot establish that.
+
+### Next validation gate
+
+When a permitted historical export is available in a private working environment, run the adapter and inspect:
+1. joined race rate by season, track and gait;
+2. exact runner-number set agreement and unmatched/ambiguous rates;
+3. km-time coverage after joins and malformed-time rate;
+4. horse/driver/trainer stable-ID reuse across starts;
+5. chronology and no same-day look-ahead.
+
+Only after those checks pass should a separate 2024–2025 training / 2026 evaluation challenger be built. Keep the existing model and market baseline as comparators, and require calibrated out-of-sample improvements before promotion.
 
 ## 4. Required intake contract before model use
 
