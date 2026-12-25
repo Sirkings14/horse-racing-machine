@@ -118,7 +118,7 @@ The API schema includes a race-level `sectionals` field, but its documented cove
 
 ### Pricing and permitted use
 
-The current pricing page lists a free key for yesterday's results (100 calls/day, no odds), an Archive plan at DKK 570/month for historical results and final prices where available, and a Complete plan at DKK 858/month for Live plus Archive and pre-off prices where held. Prices are subject to checkout confirmation and can change.
+The current pricing page displays a free key for yesterday's results (100 calls/day, no odds), an Archive plan at PLN 337/month for historical results and final prices where available, and a Complete plan at PLN 507/month for Live plus Archive and pre-off prices where held. The page says PLN prices are a guide and checkout shows the exact amount; prices can change.
 
 The provider's terms, last updated 2026-12-24, say users may store data obtained on any plan and train their own models, but may not resell or republish the data in bulk, rebuild the provider's database, or use it to build a competing product. Keep API keys out of source control and raw data out of this public repository. Confirm whether the intended use of this public project and any future commercial activity is permitted before paying.
 
