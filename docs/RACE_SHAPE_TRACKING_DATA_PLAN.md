@@ -252,6 +252,8 @@ After obtaining a permitted Archive export for France, the intended local comman
 python scripts/build_harness_trot_private_features.py --archive-files /path/to/france-2024.ndjson.gz /path/to/france-2025.ndjson.gz /path/to/france-2026.ndjson.gz
 ```
 
+The script reads the existing `data/dataset/training_dataset_clean.json`. If that file is not present in the local checkout, build it first with `python scripts/build_historical_dataset.py`.
+
 The script writes only to `data/private_vendor/harness_trot/`, which is now in `.gitignore`. It produces compressed joined runner history, a separate prior-time feature file and an aggregate join report. It does not copy the original archive export into the output directory.
 
 Final win odds, when present in the Archive response, are preserved in a dedicated `provider_final_win_odds_decimal` field and counted in the coverage report. They are **not** included in the prior-performance feature builder; they will be reserved for a separate market benchmark, never fed into the horse's pre-race prediction for the same race. Archive has final prices where held; historical pre-off prices are a Complete/Analyst feature.
