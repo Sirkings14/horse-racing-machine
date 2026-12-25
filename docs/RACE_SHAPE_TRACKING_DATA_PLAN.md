@@ -86,6 +86,48 @@ The same page says API keys are personal, usage is private and non-commercial, a
 
 **Current decision:** record turf.bzh as a candidate for trot post-race performance enrichment only. Do not claim it supplies pace-section ranks, and do not build a production connector until access is available and the sample, schema, usage rights and retention terms have been checked.
 
+
+## 3B. Trot-specific candidate: Harness Racing API
+
+The provider's current documentation describes a multi-country trot/pace API with France listed from 1981. It exposes stable provider IDs for horses, drivers and trainers, race distance/start method/gait, runner status, kilometre time and (on paid plans, where held) final win odds. Its Archive plan is described as providing the historical archive and final prices where available.
+
+Relevant documentation:
+- https://harnessracingapi.com/
+- https://harnessracingapi.com/documentation
+- https://harnessracingapi.com/documentation/archive-results
+- https://harnessracingapi.com/documentation/race-runners
+- https://harnessracingapi.com/documentation/coverage
+- https://harnessracingapi.com/pricing
+- https://harnessracingapi.com/terms
+
+### Important France-specific coverage limitations
+
+The published runner-field documentation reports, across the stated French history, approximately:
+- official place: 57% of runners;
+- kilometre time: 41%;
+- final win odds: 53%;
+- starting post: 12% (France from 2005);
+- start distance: 11% (France from 2012);
+- shoes: 14% (France from 2023).
+
+These are historical coverage figures, not guaranteed coverage for each recent season. The API's `/v1/coverage?country=FR` endpoint is explicitly designed to report field coverage season by season. We must inspect 2024, 2025 and 2026 individually before deciding whether the archive is useful.
+
+### Not a French in-running tracking source
+
+The API schema includes a race-level `sectionals` field, but its documented coverage is for the United States, Canada and selected Australian jurisdictions, with split-time text for Finland. Runner-level `calls` (in-running positions and gaps) are documented for Australia, Canada and the United States. The published field coverage does not establish those fields for France. Do not treat French kilometre times or finish order as in-running sectionals.
+
+### Pricing and permitted use
+
+The current pricing page lists a free key for yesterday's results (100 calls/day, no odds), an Archive plan at DKK 570/month for historical results and final prices where available, and a Complete plan at DKK 858/month for Live plus Archive and pre-off prices where held. Prices are subject to checkout confirmation and can change.
+
+The provider's terms, last updated 2026-12-24, say users may store data obtained on any plan and train their own models, but may not resell or republish the data in bulk, rebuild the provider's database, or use it to build a competing product. Keep API keys out of source control and raw data out of this public repository. Confirm whether the intended use of this public project and any future commercial activity is permitted before paying.
+
+### Integration decision
+
+A **free-key coverage audit** is the next low-risk check: the documented coverage endpoint is available on the free key, so inspect the 2024–2026 France field rates before considering an Archive subscription. The coverage audit must not download the full archive, expose credentials, or change model/staking gates.
+
+If coverage is adequate, the API may be evaluated as a trot form/market enrichment source. It still does not close the French in-running race-shape gap. Only use time, odds, IDs and other fields after checking each field's season-level coverage and matching provider IDs to the repository's race/runner identities without ambiguous joins.
+
 ## 4. Required intake contract before model use
 
 A source sample is not ready for modelling until it supplies, or can be lawfully mapped to, all of the following:
