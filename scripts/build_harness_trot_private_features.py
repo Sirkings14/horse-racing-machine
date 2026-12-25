@@ -137,6 +137,9 @@ def build_private_features(
     joined_timed = sum(
         row.get("provider_km_time_seconds_per_km") is not None for row in joined
     )
+    joined_priced = sum(
+        row.get("provider_final_win_odds_decimal") is not None for row in joined
+    )
     report = {
         "status": "local_research_tables_built",
         "archive_races_loaded": len(archive_races),
@@ -147,7 +150,9 @@ def build_private_features(
         "join": join_report,
         "joined_runner_rows": joined_count,
         "joined_runner_rows_with_km_time": joined_timed,
+        "joined_runner_rows_with_final_odds": joined_priced,
         "joined_runner_km_time_coverage_pct": round(100 * joined_timed / joined_count, 1) if joined_count else None,
+        "joined_runner_final_odds_coverage_pct": round(100 * joined_priced / joined_count, 1) if joined_count else None,
         "prior_feature_rows": feature_count,
         "output_directory": "data/private_vendor/harness_trot",
         "raw_provider_archive_copied": False,
