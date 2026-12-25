@@ -24,3 +24,6 @@ Thumbs.db
 # Raw live PDFs are disposable fetch artifacts and should not create
 # long-term repository churn or GitHub Actions push failures.
 data/live/raw/
+
+# Private licensed vendor data and local derived training tables (never commit).
+data/private_vendor/
