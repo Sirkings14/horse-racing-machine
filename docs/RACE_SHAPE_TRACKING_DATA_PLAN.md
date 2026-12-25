@@ -128,6 +128,54 @@ A **free-key coverage audit** is the next low-risk check: the documented coverag
 
 If coverage is adequate, the API may be evaluated as a trot form/market enrichment source. It still does not close the French in-running race-shape gap. Only use time, odds, IDs and other fields after checking each field's season-level coverage and matching provider IDs to the repository's race/runner identities without ambiguous joins.
 
+
+## 3C. Live coverage audit results (2026-12-25)
+
+The free-key coverage-only workflow completed successfully on 25 December 2026:
+
+- GitHub Actions run: https://github.com/Sirkings14/horse-racing-machine/actions/runs/51852715145
+- Run ID: `51852715145`
+- France coverage endpoint: `/v1/coverage?country=FR`
+- The run returned all three requested seasons: 2024, 2025 and 2026.
+
+### Provider-reported coverage
+
+| Measure | 2024 | 2025 | 2026 (year to date) |
+|---|---:|---:|---:|
+| Meetings held | 1,512 | 1,504 | 1,478 |
+| Races held in archive | 11,227 | 11,190 | 10,991 |
+| Races expected | 11,631 | 11,556 | Not final |
+| Results held | 11,168 | 11,162 | 10,923 |
+| Partial result cards | 17 | 7 | 8 |
+| Starters | 79,170 | 78,056 | 75,195 |
+| Starters without km time | 2,634 | 2,640 | 3,189 |
+| `fields_pct.km_time` | 53.2% | 52.5% | 51.2% |
+| `fields_pct.odds` (final win price) | 61.7% | 60.8% | 59.8% |
+| `pre_off_prices_pct` (races/results) | 39.2% | 36.9% | 40.5% |
+
+### Derived denominator-specific measures
+
+The coverage documentation defines `starters_no_km` as actual starters without a kilometre time, while `fields_pct.km_time` is a separate percentage of runner records. Keep the two measures separate.
+
+From the reported starter counts:
+
+| Measure | 2024 | 2025 | 2026 (year to date) |
+|---|---:|---:|---:|
+| Starters with km time | 76,536 | 75,416 | 72,006 |
+| Starter-only km-time availability | 96.7% | 96.6% | 95.8% |
+| Races held / races expected | 96.5% | 96.8% | Not final |
+| Complete result cards / results | 99.85% | 99.94% | 99.93% |
+
+These figures make the French trot history promising for realized kilometre-time form modelling. They do not prove that every historical race has every runner, complete odds or clean identifiers. The archive must still be sampled and runner/race joins validated before training.
+
+The price opportunity is more limited: final odds are present on about 60% of runner records, while races with a price before the off account for about 37–41% of results. The historical odds guide says French races since 2014 mostly have one pre-off price from about 30 minutes before the off, plus the final price; this is not a dense, continuous market tape. Use only race/runner records with verified timestamps and a complete comparable field for market benchmarking.
+
+The published runner schema says French `calls` (in-running positions and gaps) are not held, and the API does not establish French sectional splits. Therefore, this source can support **trot form and partial market evidence**, but does not remove the existing race-shape evidence block.
+
+### Access limitation
+
+The successful run used the free key only for coverage metadata. The provider's current documentation says the free key does not return historical final odds, while archive history beyond the recent period requires a paid Archive, Complete or Analyst plan. Pre-off odds history is a separate plan feature; Archive alone does not provide odds-history reads. No paid plan has been selected or approved.
+
 ## 4. Required intake contract before model use
 
 A source sample is not ready for modelling until it supplies, or can be lawfully mapped to, all of the following:
