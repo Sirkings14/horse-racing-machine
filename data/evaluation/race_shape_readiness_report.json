@@ -1,0 +1,98 @@
+{
+  "method": "explicit_field_coverage_audit",
+  "status": "blocked_no_direct_pace_evidence",
+  "race_shape_evidence_ready": false,
+  "minimum_required_records_per_group": 100,
+  "minimum_required_coverage": 0.1,
+  "required_groups": [
+    "sectional_times",
+    "in_running_positions"
+  ],
+  "sources": [
+    {
+      "source": "training_dataset",
+      "horse_records": 1948407,
+      "groups": {
+        "running_style": {
+          "records_with_evidence": 0,
+          "coverage": 0.0
+        },
+        "early_speed": {
+          "records_with_evidence": 0,
+          "coverage": 0.0
+        },
+        "sectional_times": {
+          "records_with_evidence": 0,
+          "coverage": 0.0
+        },
+        "in_running_positions": {
+          "records_with_evidence": 0,
+          "coverage": 0.0
+        },
+        "speed_figures": {
+          "records_with_evidence": 0,
+          "coverage": 0.0
+        }
+      }
+    },
+    {
+      "source": "structured_programs",
+      "horse_records": 24431,
+      "groups": {
+        "running_style": {
+          "records_with_evidence": 0,
+          "coverage": 0.0
+        },
+        "early_speed": {
+          "records_with_evidence": 0,
+          "coverage": 0.0
+        },
+        "sectional_times": {
+          "records_with_evidence": 0,
+          "coverage": 0.0
+        },
+        "in_running_positions": {
+          "records_with_evidence": 0,
+          "coverage": 0.0
+        },
+        "speed_figures": {
+          "records_with_evidence": 0,
+          "coverage": 0.0
+        }
+      }
+    }
+  ],
+  "combined": [
+    {
+      "group": "running_style",
+      "records_with_evidence": 0,
+      "coverage": 0.0
+    },
+    {
+      "group": "early_speed",
+      "records_with_evidence": 0,
+      "coverage": 0.0
+    },
+    {
+      "group": "sectional_times",
+      "records_with_evidence": 0,
+      "coverage": 0.0
+    },
+    {
+      "group": "in_running_positions",
+      "records_with_evidence": 0,
+      "coverage": 0.0
+    },
+    {
+      "group": "speed_figures",
+      "records_with_evidence": 0,
+      "coverage": 0.0
+    }
+  ],
+  "policy": {
+    "narrative_descriptions_are_not_pace_measurements": true,
+    "finishing_positions_are_not_in_running_positions": true,
+    "missing_tactical_inputs_must_not_be_imputed_as_observed": true,
+    "no_betting_recommendations_or_stake_logic": true
+  }
+}
