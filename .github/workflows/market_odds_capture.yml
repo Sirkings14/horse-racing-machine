@@ -7,6 +7,7 @@ on:
       - ".github/workflows/market_odds_capture.yml"
       - "src/model/live_pmu_odds_capture.py"
       - "src/model/market_benchmark.py"
+      - "src/model/market_movement.py"
       - "src/model/market_evidence.py"
   schedule:
     # Offset away from the hour/half-hour peaks; scheduled runs can be delayed or dropped under load.
@@ -64,6 +65,7 @@ jobs:
           python -m src.model.profitability
           python -m src.model.live_market_comparison
           python -m src.model.market_benchmark
+          python -m src.model.market_movement
       - name: Commit refreshed evidence and settlement reports
         shell: bash
         run: |

@@ -9,6 +9,7 @@ on:
       - "src/model/live_pmu_odds_capture.py"
       - "src/model/live_market_comparison.py"
       - "src/model/market_benchmark.py"
+      - "src/model/market_movement.py"
       - "src/main.py"
       - "src/model/turf_bzh_odds.py"
       - "src/model/profitability.py"
