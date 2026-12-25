@@ -118,9 +118,19 @@ The API schema includes a race-level `sectionals` field, but its documented cove
 
 ### Pricing and permitted use
 
-The current pricing page displays a free key for yesterday's results (100 calls/day, no odds), an Archive plan at PLN 337/month for historical results and final prices where available, and a Complete plan at PLN 507/month for Live plus Archive and pre-off prices where held. The page says PLN prices are a guide and checkout shows the exact amount; prices can change.
+The provider's pricing page currently displays these euro prices:
 
-The provider's terms, last updated 2026-12-24, say users may store data obtained on any plan and train their own models, but may not resell or republish the data in bulk, rebuild the provider's database, or use it to build a competing product. Keep API keys out of source control and raw data out of this public repository. Confirm whether the intended use of this public project and any future commercial activity is permitted before paying.
+| Plan | Monthly | Relevant access |
+|---|---:|---|
+| Free key | €0 | Yesterday's results only; 100 calls/day; actual odds values are empty |
+| Live | €43.99 | Today's cards/results, last 30 days and pre-off prices |
+| Archive | €70.99 | Full historical archive and final win prices where held |
+| Complete | €106.99 | Live + Archive, including historical and available pre-off prices |
+| Analyst | €160.99 | Complete plus 29 statistics endpoints |
+
+The provider says France history starts in 1981. For a **2024–2025 historical training + 2026 holdout using final prices**, Archive is the relevant lower-cost tier. Complete is needed if we decide to use historical pre-off price observations too. Archive does not include pre-off price history; Live only covers the recent 30 days. Prices are those displayed on the provider's page when checked on 2026-12-25 and may change.
+
+The provider's terms were last updated 2026-12-24. They explicitly allow users on any plan, including the free key, to store data they retrieve and train their own models on it. They prohibit reselling, bulk redistribution or republishing the raw data, rebuilding the provider's database, or using the data to build a competing product. Keep the API key private and never commit raw licensed provider data to this public repository. The permission for this project's intended use appears consistent with private model research; confirm directly with the provider before turning it into a public or commercial racing-data product.
 
 ### Integration decision
 
