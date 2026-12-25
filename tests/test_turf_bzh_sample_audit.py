@@ -225,6 +225,15 @@ class TurfBzhSampleAuditTests(unittest.TestCase):
                         verify_sha256=False,
                     )
 
+    def test_utc_timestamps_are_normalized_to_paris_local_time(self):
+        utc_value = audit._parse_local_datetime(
+            "2026-11-30T13:00:00Z", "2026-11-30"
+        )
+        paris_value = audit._parse_local_datetime(
+            "14:00:00", "2026-11-30"
+        )
+        self.assertEqual(utc_value, paris_value)
+
     def test_parse_headers_handles_accented_and_punctuated_names(self):
         columns = audit._resolve_columns(["Date", "Code course", "Hippodrome", "N°", "Heure relevé", "Cote"])
         self.assertEqual(columns["date"], "Date")
