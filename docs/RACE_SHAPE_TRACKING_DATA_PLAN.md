@@ -242,6 +242,20 @@ The repository now includes `src/model/harness_trot_performance.py` and syntheti
 
 The feature builder uses only races on a **strictly earlier calendar date** than the target race. It deliberately excludes all same-day races, even where an off-time is available, to avoid uncertain sequencing and accidental same-day leakage. Only prior starts with status `finished` and a valid kilometre time contribute to the time statistics. Disqualified, pulled-up, fell, scratched and declared statuses remain distinct; they are not silently converted into slow times.
 
+### Offline archive importer
+
+The provider documents a year-at-a-time NDJSON.GZ archive export for a country. The repository now includes `scripts/build_harness_trot_private_features.py`, which reads legally obtained `.ndjson.gz` or JSON exports from disk; it makes no API calls and uses no key.
+
+After obtaining a permitted Archive export for France, the intended local command is:
+
+```bash
+python scripts/build_harness_trot_private_features.py --archive-files /path/to/france-2024.ndjson.gz /path/to/france-2025.ndjson.gz /path/to/france-2026.ndjson.gz
+```
+
+The script writes only to `data/private_vendor/harness_trot/`, which is now in `.gitignore`. It produces compressed joined runner history, a separate prior-time feature file and an aggregate join report. It does not copy the original archive export into the output directory.
+
+Final win odds, when present in the Archive response, are preserved in a dedicated `provider_final_win_odds_decimal` field and counted in the coverage report. They are **not** included in the prior-performance feature builder; they will be reserved for a separate market benchmark, never fed into the horse's pre-race prediction for the same race. Archive has final prices where held; historical pre-off prices are a Complete/Analyst feature.
+
 ### What it does not do
 
 - It does not write a training dataset, train a model, change V3/V4/V5, or modify the economic/NO BET gates.
