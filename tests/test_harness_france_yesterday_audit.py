@@ -17,7 +17,7 @@ class HarnessFranceYesterdayAuditTests(unittest.TestCase):
                 "sectionals": None,
                 "field_quality": {
                     "runners": 2, "post": 2, "driver": 2,
-                    "trainer": 2, "km_time": 1, "odds": 0, "prize": 1,
+                    "trainer": 2, "km_time": 1, "odds": 2, "prize": 1,
                 },
                 "runners": [
                     {
@@ -78,6 +78,9 @@ class HarnessFranceYesterdayAuditTests(unittest.TestCase):
         self.assertEqual(report["runner_totals"]["horse_id_present_pct"], 100.0)
         self.assertEqual(report["runner_totals"]["km_time_present_pct"], 66.7)
         self.assertEqual(report["runner_totals"]["calls_present_pct"], 33.3)
+        self.assertEqual(report["runner_totals"]["runner_odds_value_present_pct"], 0.0)
+        self.assertEqual(report["runner_totals"]["market_odds_value_present_pct"], 0.0)
+        self.assertEqual(report["field_quality_runner_level_pct"]["odds"], 66.7)
         self.assertEqual(report["field_quality_runner_level_pct"]["km_time"], 66.7)
         self.assertEqual(report["runner_count_mismatches_vs_field_quality"], 0)
         self.assertNotIn("Hidden track name", str(report))
