@@ -276,6 +276,60 @@ When a permitted historical export is available in a private working environment
 
 Only after those checks pass should a separate 2024–2025 training / 2026 evaluation challenger be built. Keep the existing model and market baseline as comparators, and require calibrated out-of-sample improvements before promotion.
 
+
+## 3F. turf.bzh seven-day free sample: timestamped market data
+
+The current turf.bzh API documentation provides a public seven-day sample ZIP, free to download without an account or API key:
+
+- Sample dates: **30 November–6 December 2026**.
+- 415 races across all disciplines; the trot-only chronos file contains trot results.
+- 4,841 runners/partants.
+- 89,647 timestamped win-odds observations.
+- The ZIP includes daily `partants`, `resultats`, `rapports`, `chronos`, `fil_direct`, and `cotes_historique` JSON/CSV files, plus `schema.json`, `manifest.json` and checksums.
+- Published ZIP SHA-256: `feabff065c764d4cda18845ee2f3877c94076c1f8fae13b0308de689268d131a`.
+
+Official documentation and download:
+- https://www.turf.bzh/api-docs.php (section “Échantillon gratuit”)
+- ZIP download link shown on that page: https://www.turf.bzh/api-modeles.php?dl=echantillon
+- Terms: https://www.turf.bzh/cgv.php (Article 18, Licence API)
+
+### What makes this sample useful
+
+The odds history is materially richer than the Harness Racing API free-key sample: it contains a timestamp for each Simple Gagnant quote and distinguishes:
+- `masse`: `point_de_vente` versus `en_ligne`;
+- `operateur`: PMU retail, PMU Play and ZEturf;
+- `finale`: the provider's final-price marker.
+
+The collection began on 25 November 2026 for the three operators. The provider says its sample collector's cadence varies by time to off: roughly 30–35 minutes when more than two hours out, about 15 minutes between two hours and 30 minutes, then 5–10 minutes to the start. Earlier notes about “every five minutes” must not be interpreted as a uniform interval. The full historical odds series starts only on 27 July 2026 and cannot be reconstructed before then.
+
+The separate `chronos` dataset is for trot, one row per runner, with realized kilometre reduction (`reduction_s`), total time (`temps_s`), race distance, runner's start distance, handicap/back-distance, shoeing, blinkers, finish place and incident. These are **post-race results**, not intermediate sectional times or in-running pack positions. The source therefore offers a stronger market-movement sample and useful trot performance history, but it still does not unlock the race-shape gate.
+
+### Licence and use boundary
+
+The sample page specifies personal evaluation only and prohibits commercial use or redistribution. The current CGV (26 November 2026), Article 18.3–18.4, says API access is private/non-commercial; raw data may be downloaded, retained and used for personal analysis, tests and training one's own models; aggregate results may be published only when they do not reproduce or permit reconstruction of the underlying data. The vendor states that no commercial API licence is offered. The one-time API licence sale is currently suspended and requires an active Premium subscription. Do not use this source for a commercial service, share the raw ZIP, share keys, commit raw files or publish reconstructable horse/runner/odds rows.
+
+### Repository audit tool
+
+The repository now includes `scripts/audit_turf_bzh_sample.py`. It:
+- reads the user-downloaded ZIP in place and validates its ZIP integrity and published SHA-256;
+- summarises the root `partants.csv`, `chronos.csv` and `cotes_historique.csv` without extracting raw files;
+- checks race/runner key joins, trot reduction/time coverage, odds timestamps, operator/mass splits, declared-field snapshot completeness and read intervals;
+- compares quote timestamps with scheduled off times only where that time is actually present; otherwise it labels pre-off status unknown;
+- emits aggregate counts and column headers only, never horse/driver names or identifiers;
+- writes the report solely to `data/private_vendor/turf_bzh/sample_audit_report.json`, which is covered by the existing git-ignore rule.
+
+Run locally from the repository root after downloading the ZIP from the official documentation page:
+
+```bash
+python scripts/audit_turf_bzh_sample.py --sample-zip "$env:USERPROFILE\Downloads\turf-bzh-sample.zip"
+```
+
+No ZIP, raw data, API key or extracted file belongs in GitHub. Share only the aggregate report if we need to review it together.
+
+### Evaluation decision
+
+Treat the 7-day sample as a **market-data and ingestion proof-of-concept**, not a profitability test. It can test whether quote streams are complete, correctly time-stamped, comparable across PMU retail/PMU Play/ZEturf, and linkable to the declared runners. The sample is too short to support a robust market-edge claim. If the parser passes, use the documented personal-use boundaries and the available historical data to define a chronological, private evaluation; keep a separate untouched holdout and do not promote from the sample itself.
+
 ## 4. Required intake contract before model use
 
 A source sample is not ready for modelling until it supplies, or can be lawfully mapped to, all of the following:
