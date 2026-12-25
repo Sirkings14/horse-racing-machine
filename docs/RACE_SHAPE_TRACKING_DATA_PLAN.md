@@ -181,7 +181,7 @@ The successful run used the free key only for coverage metadata. The provider's 
 
 The provider's free key can read all French races from the previous racecourse-local day via `GET /v1/results/yesterday?country=FR`, with up to 50 races per page and cursor pagination. Each race can include stable provider race/racecourse/meeting identifiers, gait, date, off time, `every_runner`, `field_quality`, and runner rows with horse/driver/trainer IDs, place, status and kilometre time.
 
-The free key explicitly returns runner `odds`, `market.odds` and `pools` as null. It therefore cannot validate price availability or build a market benchmark, even though those fields exist on paid plans. Race-level `sectionals` examples are documented for other jurisdictions; the France sample must be checked rather than assumed to contain them.
+The free key explicitly returns runner `odds`, `market.odds` and `pools` values as null, so it cannot build a market benchmark. However, the race-level `field_quality.odds` counter is availability metadata and can be non-zero even when the plan hides the actual price values. Keep that provider-side coverage counter separate from odds values returned to the free key. Race-level `sectionals` examples are documented for other jurisdictions; the France sample must be checked rather than assumed to contain them.
 
 ### Repository implementation
 
@@ -190,6 +190,24 @@ The free key explicitly returns runner `odds`, `market.odds` and `pools` as null
 - It prints aggregate-only metrics: race counts by gait/status, whole-field flags, runner ID/time completeness, field-quality totals, sectionals/calls presence and race/runner count consistency.
 - It does not print race/horse/driver/trainer names or IDs, write raw records to disk, commit vendor data, or emit API credentials.
 - `.github/workflows/harness_france_yesterday_audit.yml` runs the local tests and the aggregate audit. It uses only the existing `HARNESS_RACING_API_KEY` Actions secret.
+
+
+### First verified France sample (racecourse-local day 2026-12-24)
+
+The first automatic sample audit ran successfully after PR #100 merged:
+
+- Actions run: https://github.com/Sirkings14/horse-racing-machine/actions/runs/51854195206
+- 9 result races returned in one page; pagination was complete.
+- All 9 race IDs were unique and present; all 9 had `every_runner=true`.
+- Gaits: 6 trot and 3 mounted trot (`monte`).
+- 123 runner rows; 100% had horse IDs, driver IDs, trainer IDs and runner numbers.
+- 89/123 runner rows carried a kilometre time (72.4% for this particular day).
+- No runner had a non-null `calls` field; no race had non-null `sectionals`.
+- Race-level and runner-row counts matched in all 9 races.
+
+The sample's `field_quality.odds` counter reported 122 of 123 runners (99.2%) as having a provider-side final-price record. This is **not** a free-key odds feed: actual runner `odds` and `market.odds` remain hidden/null on the free plan. The next audit revision reports these two concepts separately.
+
+This one-day smoke test is enough to validate stable provider IDs and the structure of the French result payload. It does not establish multi-year matching, sectional data or profitability.
 
 The sample is a schema/quality smoke test, not a historical training dataset. One day cannot validate 2024–2025 historical coverage or economic performance. Do not use this sample to claim a predictive or betting edge.
 

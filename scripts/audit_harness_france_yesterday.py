@@ -96,6 +96,12 @@ def summarize_races(races: list[dict[str, Any]], pages_read: int, pagination_com
     calls = [row.get("calls") for row in runner_rows]
     last_quarter_values = [row.get("last_quarter_s") for row in runner_rows]
     finish_times = [row.get("finish_time_s") for row in runner_rows]
+    odds_values = [row.get("odds") for row in runner_rows]
+    market_odds_values = [
+        row.get("market", {}).get("odds") if isinstance(row.get("market"), dict) else None
+        for row in runner_rows
+    ]
+    places = [row.get("place") for row in runner_rows]
 
     return {
         "country": "FR",
@@ -125,6 +131,9 @@ def summarize_races(races: list[dict[str, Any]], pages_read: int, pagination_com
             "calls_present_pct": pct(_count_nonempty(calls), total_runners),
             "last_quarter_s_present_pct": pct(_count_nonempty(last_quarter_values), total_runners),
             "finish_time_s_present_pct": pct(_count_nonempty(finish_times), total_runners),
+            "place_present_pct": pct(_count_nonempty(places), total_runners),
+            "runner_odds_value_present_pct": pct(_count_nonempty(odds_values), total_runners),
+            "market_odds_value_present_pct": pct(_count_nonempty(market_odds_values), total_runners),
         },
         "field_quality_totals": dict(sorted(field_quality_totals.items())),
         "field_quality_runner_level_pct": {
@@ -134,8 +143,9 @@ def summarize_races(races: list[dict[str, Any]], pages_read: int, pagination_com
         "races_with_field_quality": field_quality_races,
         "runner_count_mismatches_vs_field_quality": race_runner_count_mismatches,
         "free_plan_note": (
-            "The provider documents odds, market.odds and pools as null on the free key. "
-            "A zero odds count here is a plan limitation, not proof that the source has no odds."
+            "On the free key, runner odds, market.odds and pools values are null. "
+            "field_quality.odds is a provider-side availability counter and may be non-zero; "
+            "it is coverage metadata, not an odds value available to this workflow."
         ),
         "race_shape_note": (
             "A non-null calls or sectionals field is counted as a candidate field only; "
