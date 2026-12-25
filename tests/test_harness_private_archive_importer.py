@@ -26,6 +26,7 @@ def api_race():
                 "driver": {"id": "driver-1"},
                 "trainer": {"id": "trainer-1"},
                 "km_time": "1:13.6",
+                "odds": 3.4,
                 "place": 1,
                 "status": "finished",
             },
@@ -105,6 +106,8 @@ class HarnessPrivateArchiveImporterTests(unittest.TestCase):
             self.assertEqual(report["join"]["joined_races"], 1)
             self.assertEqual(report["joined_runner_rows"], 2)
             self.assertEqual(report["joined_runner_rows_with_km_time"], 1)
+            self.assertEqual(report["joined_runner_rows_with_final_odds"], 1)
+            self.assertEqual(report["joined_runner_final_odds_coverage_pct"], 50.0)
             self.assertTrue((private_dir / "join_report.json").is_file())
             self.assertTrue((private_dir / "joined_runner_history.jsonl.gz").is_file())
             self.assertTrue((private_dir / "prior_km_time_features.jsonl.gz").is_file())
@@ -113,6 +116,7 @@ class HarnessPrivateArchiveImporterTests(unittest.TestCase):
             with gzip.open(private_dir / "joined_runner_history.jsonl.gz", "rt", encoding="utf-8") as handle:
                 first = json.loads(next(handle))
             self.assertEqual(first["provider_horse_id"], "horse-1")
+            self.assertEqual(first["provider_final_win_odds_decimal"], 3.4)
 
     def test_rejects_output_outside_private_vendor_directory(self):
         with tempfile.TemporaryDirectory() as temp:
