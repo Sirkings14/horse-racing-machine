@@ -1,0 +1,27 @@
+name: Harness API France Yesterday Sample Audit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sample-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install test runner
+        run: python -m pip install pytest
+      - name: Test aggregate-only audit
+        run: python -m pytest -q tests/test_harness_france_yesterday_audit.py
+      - name: Audit yesterday's French results (aggregate output only)
+        env:
+          HARNESS_RACING_API_KEY: ${{ secrets.HARNESS_RACING_API_KEY }}
+        run: python scripts/audit_harness_france_yesterday.py
