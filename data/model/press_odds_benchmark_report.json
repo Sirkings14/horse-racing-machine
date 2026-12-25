@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T20:07:39.315910+00:00",
+  "generated_at": "2026-12-25T18:17:22.872577+00:00",
   "status": "benchmark_available",
   "method": "out_of_sample_v4_scoring_on_stored_lonab_programs_vs_published_press_prices",
   "training_history_end_date": "2026-05-05",
   "programs_found_before_cutoff": 155,
-  "benchmark_races": 42,
+  "benchmark_races": 43,
   "market_evidence_gate_unlocked": false,
   "press_prices_are_market_evidence": false,
   "policy": {
@@ -18,7 +18,7 @@
     "paris_turf": {
       "label": "Paris Turf",
       "priced_races": 1,
-      "priced_race_coverage": 0.0238,
+      "priced_race_coverage": 0.0233,
       "all_top5_accounting": {
         "bets": 5,
         "wins": 1,
@@ -67,17 +67,17 @@
     },
     "tierce_magazine": {
       "label": "Tierce Magazine",
-      "priced_races": 42,
+      "priced_races": 43,
       "priced_race_coverage": 1.0,
       "all_top5_accounting": {
-        "bets": 210,
-        "wins": 24,
-        "win_rate": 0.1143,
-        "total_stake": 210.0,
-        "total_return": 551.0,
-        "profit": 341.0,
-        "roi": 1.6238,
-        "average_probability_edge": 0.0555,
+        "bets": 215,
+        "wins": 25,
+        "win_rate": 0.1163,
+        "total_stake": 215.0,
+        "total_return": 566.0,
+        "profit": 351.0,
+        "roi": 1.6326,
+        "average_probability_edge": 0.055,
         "maximum_drawdown_units": 20.0,
         "chronological": [
           {
@@ -541,18 +541,29 @@
               4
             ],
             "profit": -5.0
+          },
+          {
+            "race_key": "2026-12-23|DEAUVILLE-LA TOUQUES|1",
+            "selected": [
+              1,
+              6,
+              16,
+              10,
+              4
+            ],
+            "profit": 10.0
           }
         ]
       },
       "value_filtered_accounting": {
-        "bets": 75,
+        "bets": 76,
         "wins": 6,
-        "win_rate": 0.08,
-        "total_stake": 75.0,
+        "win_rate": 0.0789,
+        "total_stake": 76.0,
         "total_return": 246.0,
-        "profit": 171.0,
-        "roi": 2.28,
-        "average_probability_edge": 0.1065,
+        "profit": 170.0,
+        "roi": 2.2368,
+        "average_probability_edge": 0.1062,
         "maximum_drawdown_units": 22.0,
         "chronological": [
           {
@@ -877,6 +888,13 @@
               5
             ],
             "profit": -2.0
+          },
+          {
+            "race_key": "2026-12-23|DEAUVILLE-LA TOUQUES|1",
+            "selected": [
+              10
+            ],
+            "profit": -1.0
           }
         ]
       }
@@ -5896,6 +5914,125 @@
           "probability_top3": 0.266033,
           "probability_top5": 0.435013,
           "ensemble_score": 0.243266
+        }
+      ]
+    },
+    {
+      "race_key": "2026-12-23|DEAUVILLE-LA TOUQUES|1",
+      "date": "2026-12-23",
+      "winner": 1,
+      "press_odds": {
+        "tierce_magazine": {
+          "1": {
+            "fractional": "14/1",
+            "decimal": 15.0
+          },
+          "2": {
+            "fractional": "13/1",
+            "decimal": 14.0
+          },
+          "3": {
+            "fractional": "7/1",
+            "decimal": 8.0
+          },
+          "4": {
+            "fractional": "19/1",
+            "decimal": 20.0
+          },
+          "5": {
+            "fractional": "24/1",
+            "decimal": 25.0
+          },
+          "6": {
+            "fractional": "15/1",
+            "decimal": 16.0
+          },
+          "7": {
+            "fractional": "27/1",
+            "decimal": 28.0
+          },
+          "8": {
+            "fractional": "21/1",
+            "decimal": 22.0
+          },
+          "9": {
+            "fractional": "17/1",
+            "decimal": 18.0
+          },
+          "10": {
+            "fractional": "43/1",
+            "decimal": 44.0
+          },
+          "11": {
+            "fractional": "36/1",
+            "decimal": 37.0
+          },
+          "12": {
+            "fractional": "28/1",
+            "decimal": 29.0
+          },
+          "13": {
+            "fractional": "10/1",
+            "decimal": 11.0
+          },
+          "14": {
+            "fractional": "11/1",
+            "decimal": 12.0
+          },
+          "15": {
+            "fractional": "10/1",
+            "decimal": 11.0
+          },
+          "16": {
+            "fractional": "4/1",
+            "decimal": 5.0
+          }
+        }
+      },
+      "complete_top5_prices": {
+        "paris_turf": false,
+        "tierce_magazine": true
+      },
+      "top5": [
+        {
+          "horse_number": 1,
+          "horse_name": "SWEET CHOP",
+          "probability_winner": 0.131682,
+          "probability_top3": 0.294726,
+          "probability_top5": 0.469437,
+          "ensemble_score": 0.272311
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "SAINT SAENS",
+          "probability_winner": 0.120861,
+          "probability_top3": 0.29127,
+          "probability_top5": 0.469109,
+          "ensemble_score": 0.267009
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "TIZIAN",
+          "probability_winner": 0.105239,
+          "probability_top3": 0.270148,
+          "probability_top5": 0.442817,
+          "ensemble_score": 0.246769
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ZAKOSHA",
+          "probability_winner": 0.104746,
+          "probability_top3": 0.266929,
+          "probability_top5": 0.435922,
+          "ensemble_score": 0.243793
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "FELIX AUX ORMES",
+          "probability_winner": 0.101813,
+          "probability_top3": 0.262875,
+          "probability_top5": 0.42995,
+          "ensemble_score": 0.239768
         }
       ]
     }
