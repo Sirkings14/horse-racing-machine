@@ -16,6 +16,7 @@ import json
 import math
 import re
 import statistics
+import unicodedata
 import sys
 import zipfile
 from collections import Counter, defaultdict
@@ -31,8 +32,8 @@ EXPECTED_SAMPLE_DATES = ("2026-11-30", "2026-12-06")
 ALIASES = {
     "date": ("date", "jour", "journee"),
     "course": ("code_course", "course", "codecourse", "course_code"),
-    "runner": ("numero", "num_partant", "numero_partant", "n_partant", "num"),
-    "timestamp": ("horodatage", "timestamp", "date_heure", "datetime", "heure", "heure_releve"),
+    "runner": ("numero", "num_partant", "numero_partant", "n_partant", "num", "n", "no"),
+    "timestamp": ("horodatage", "timestamp", "date_heure", "datetime", "heure", "heure_releve", "heure_lecture", "heure_cote"),
     "odds": ("cote", "odds", "cote_sg", "cote_simple_gagnant"),
     "operator": ("operateur", "operator", "source_cote"),
     "mass": ("masse", "pool", "origine_masse"),
@@ -46,7 +47,9 @@ ALIASES = {
 
 
 def _norm_header(value: Any) -> str:
-    return re.sub(r"[^a-z0-9]", "", str(value or "").strip().casefold())
+    text = unicodedata.normalize("NFKD", str(value or "").strip().casefold())
+    text = text.encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9]", "", text)
 
 
 def _resolve_columns(headers: Iterable[str]) -> dict[str, str | None]:
@@ -69,9 +72,9 @@ def _read_csv_member(zf: zipfile.ZipFile, member: str) -> tuple[list[dict[str, s
         dialect = csv.Sniffer().sniff(sample, delimiters=",;\t|")
     except csv.Error:
         delimiter = ";" if sample.count(";") > sample.count(",") else ","
-        dialect = csv.excel
-        dialect.delimiter = delimiter
-    reader = csv.DictReader(io.StringIO(text), dialect=dialect)
+        reader = csv.DictReader(io.StringIO(text), delimiter=delimiter)
+    else:
+        reader = csv.DictReader(io.StringIO(text), dialect=dialect)
     headers = list(reader.fieldnames or [])
     rows = [dict(row) for row in reader]
     return rows, headers
@@ -108,8 +111,11 @@ def _row_value(row: dict[str, str], columns: dict[str, str | None], field: str) 
 
 def _race_date(row: dict[str, str], columns: dict[str, str | None], member: str) -> str:
     value = _row_value(row, columns, "date")
-    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
-        return value
+    for fmt in ("%Y-%m-%d", "%d/%m/%Y", "%Y%m%d"):
+        try:
+            return datetime.strptime(value, fmt).date().isoformat()
+        except ValueError:
+            continue
     match = re.search(r"(\d{4}-\d{2}-\d{2})/", member)
     return match.group(1) if match else ""
 
