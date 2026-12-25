@@ -54,6 +54,16 @@ def _provider_id(value: Any) -> str | None:
     return identifier.strip() if isinstance(identifier, str) and identifier.strip() else None
 
 
+def _decimal_odds(value: Any) -> float | None:
+    if isinstance(value, bool):
+        return None
+    try:
+        odds = float(value)
+    except (TypeError, ValueError, OverflowError):
+        return None
+    return round(odds, 6) if math.isfinite(odds) and odds > 0 else None
+
+
 def _race_identity(date: Any, track: Any, race_number: Any, distance: Any) -> tuple[str, str, int, int] | None:
     race_date = str(date or "").strip()[:10]
     normalized_track = normalize_track(track)
@@ -124,6 +134,7 @@ def _adapt_race(race: Any) -> tuple[dict[str, Any] | None, str | None]:
             "trainer_id": _provider_id(runner.get("trainer")),
             "km_time_seconds_per_km": km_time,
             "km_time_malformed": malformed_km,
+            "final_win_odds_decimal": _decimal_odds(runner.get("odds")),
             "place": place,
             "status": status,
             "start_distance_m": start_distance,
@@ -216,6 +227,7 @@ def join_harness_races(
                 "provider_trainer_id": runner["trainer_id"],
                 "provider_km_time_seconds_per_km": runner["km_time_seconds_per_km"],
                 "provider_km_time_malformed": runner["km_time_malformed"],
+                "provider_final_win_odds_decimal": runner["final_win_odds_decimal"],
                 "provider_place": runner["place"],
                 "provider_status": runner["status"],
                 "provider_start_distance_m": runner["start_distance_m"],
@@ -232,6 +244,8 @@ def join_harness_races(
                 counters["joined_runner_rows_with_km_time"] += 1
             if runner["km_time_malformed"]:
                 counters["malformed_km_time_values"] += 1
+            if runner["final_win_odds_decimal"] is not None:
+                counters["joined_runner_rows_with_final_odds"] += 1
         counters["joined_races"] += 1
 
     report = {
@@ -246,6 +260,7 @@ def join_harness_races(
         "invalid_historical_runner_roster": counters["invalid_historical_runner_roster"],
         "joined_runner_rows": counters["joined_runner_rows"],
         "joined_runner_rows_with_km_time": counters["joined_runner_rows_with_km_time"],
+        "joined_runner_rows_with_final_odds": counters["joined_runner_rows_with_final_odds"],
         "malformed_km_time_values": counters["malformed_km_time_values"],
         "gait_runner_rows": dict(sorted(gait_counts.items())),
         "skipped": {
