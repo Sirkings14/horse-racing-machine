@@ -321,7 +321,7 @@ The repository now includes `scripts/audit_turf_bzh_sample.py`. It:
 Run locally from the repository root after downloading the ZIP from the official documentation page:
 
 ```bash
-python scripts/audit_turf_bzh_sample.py --sample-zip "C:\\Users\\YOUR_USER\\Downloads\\turf-bzh-sample.zip"
+python scripts/audit_turf_bzh_sample.py --sample-zip "$env:USERPROFILE\Downloads\turf-bzh-sample.zip"
 ```
 
 No ZIP, raw data, API key or extracted file belongs in GitHub. Share only the aggregate report if we need to review it together.
