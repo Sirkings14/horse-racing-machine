@@ -375,7 +375,7 @@ def audit_sample_zip(
         chrono_runner_match_rate = round(
             100.0 * len(chrono_join_keys.intersection({
                 key for race_key, runners in declared_fields.items()
-                for key in ((race_key[0], race_key[1], runner) for runner in runners)
+                for key in ((race_key[0], race_key[1], race_key[2], runner) for runner in runners)
             })) / len(chrono_join_keys),
             1,
         )
