@@ -176,6 +176,23 @@ The published runner schema says French `calls` (in-running positions and gaps) 
 
 The successful run used the free key only for coverage metadata. The provider's current documentation says the free key does not return historical final odds, while archive history beyond the recent period requires a paid Archive, Complete or Analyst plan. Pre-off odds history is a separate plan feature; Archive alone does not provide odds-history reads. No paid plan has been selected or approved.
 
+
+## 3D. Free-key sample validation path
+
+The provider's free key can read all French races from the previous racecourse-local day via `GET /v1/results/yesterday?country=FR`, with up to 50 races per page and cursor pagination. Each race can include stable provider race/racecourse/meeting identifiers, gait, date, off time, `every_runner`, `field_quality`, and runner rows with horse/driver/trainer IDs, place, status and kilometre time.
+
+The free key explicitly returns runner `odds`, `market.odds` and `pools` as null. It therefore cannot validate price availability or build a market benchmark, even though those fields exist on paid plans. Race-level `sectionals` examples are documented for other jurisdictions; the France sample must be checked rather than assumed to contain them.
+
+### Repository implementation
+
+- `scripts/audit_harness_france_yesterday.py` fetches only the previous racecourse-local day for France.
+- It follows the provider cursor for at most five pages (maximum 250 race rows) to keep within the 100-call daily free-key limit and stop safely if pagination remains incomplete.
+- It prints aggregate-only metrics: race counts by gait/status, whole-field flags, runner ID/time completeness, field-quality totals, sectionals/calls presence and race/runner count consistency.
+- It does not print race/horse/driver/trainer names or IDs, write raw records to disk, commit vendor data, or emit API credentials.
+- `.github/workflows/harness_france_yesterday_audit.yml` runs the local tests and the aggregate audit. It uses only the existing `HARNESS_RACING_API_KEY` Actions secret.
+
+The sample is a schema/quality smoke test, not a historical training dataset. One day cannot validate 2024–2025 historical coverage or economic performance. Do not use this sample to claim a predictive or betting edge.
+
 ## 4. Required intake contract before model use
 
 A source sample is not ready for modelling until it supplies, or can be lawfully mapped to, all of the following:
