@@ -1,6 +1,13 @@
 name: Harness API France Yesterday Sample Audit
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/harness_france_yesterday_audit.yml"
+      - "scripts/audit_harness_france_yesterday.py"
+      - "tests/test_harness_france_yesterday_audit.py"
+      - "docs/RACE_SHAPE_TRACKING_DATA_PLAN.md"
   workflow_dispatch:
 
 permissions:
