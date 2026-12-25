@@ -20,7 +20,7 @@ import unicodedata
 import sys
 import zipfile
 from collections import Counter, defaultdict
-from datetime import date, datetime, time
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -201,6 +201,11 @@ def audit_sample_zip(
             raise ValueError(f"ZIP integrity check failed at member: {Path(bad_member).name}")
         names = [name for name in zf.namelist() if not name.endswith("/")]
         days = _unique_day_members(names)
+        start_day = date.fromisoformat(EXPECTED_SAMPLE_DATES[0])
+        expected_days = [
+            (start_day + timedelta(days=offset)).isoformat()
+            for offset in range(7)
+        ]
 
         partants_member = _select_csv_member(names, "partants.csv")
         chronos_member = _select_csv_member(names, "chronos.csv")
@@ -380,6 +385,8 @@ def audit_sample_zip(
         "zip_integrity": "passed",
         "sample_days": days,
         "day_count": len(days),
+        "published_sample_window_matches": days == expected_days,
+        "expected_sample_days": expected_days,
         "files": {
             "partants_csv": partants_member,
             "chronos_csv": chronos_member,
