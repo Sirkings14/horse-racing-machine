@@ -57,6 +57,17 @@ class HarnessPrivateArchiveImporterTests(unittest.TestCase):
             self.assertEqual(rows[0]["id"], "hr_race_1")
             self.assertEqual(rows[1]["country"], "FR")
 
+    def test_reads_pretty_json_export_documents(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "archive.json"
+            path.write_text(
+                json.dumps({"data": [api_race()]}, indent=2),
+                encoding="utf-8",
+            )
+            rows = list(importer.iter_archive_records([path]))
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(rows[0]["id"], "hr_race_1")
+
     def test_duplicate_race_ids_are_counted_and_not_silently_reused(self):
         rows, duplicates = importer._unique_provider_races([
             api_race(),
