@@ -221,6 +221,43 @@ This one-day smoke test is enough to validate stable provider IDs and the struct
 
 The sample is a schema/quality smoke test, not a historical training dataset. One day cannot validate 2024–2025 historical coverage or economic performance. Do not use this sample to claim a predictive or betting edge.
 
+
+## 3E. Research-only adapter for historical trot form
+
+The repository now includes `src/model/harness_trot_performance.py` and synthetic regression tests.
+
+### What it does
+
+- Accepts already-fetched Harness Racing API result objects; it does not call the provider or write vendor records.
+- Parses the provider's `m:ss.t` kilometre time into seconds per kilometre.
+- Joins an API race to the existing historical participant rows only on exact date, normalized racecourse, race number and distance.
+- Then requires the complete set of runner numbers to match exactly. It rejects ambiguous race identities, incomplete fields, duplicate runner numbers and runner-set mismatches.
+- Carries the provider's stable horse, driver and trainer IDs into the in-memory joined records. It does not use horse names as join keys.
+- Keeps `trot`, `monte` and `pace` as separate gait cohorts.
+- Builds a small set of prior-performance features from earlier same-horse, same-gait starts within 200 metres of the target distance: prior timed-start count, latest time, median and best time over the last five eligible starts.
+
+### Leakage policy
+
+The feature builder uses only races on a **strictly earlier calendar date** than the target race. It deliberately excludes all same-day races, even where an off-time is available, to avoid uncertain sequencing and accidental same-day leakage. Only prior starts with status `finished` and a valid kilometre time contribute to the time statistics. Disqualified, pulled-up, fell, scratched and declared statuses remain distinct; they are not silently converted into slow times.
+
+### What it does not do
+
+- It does not write a training dataset, train a model, change V3/V4/V5, or modify the economic/NO BET gates.
+- It does not claim that kilometre times are sectional splits or in-running positions.
+- It does not fuzzy-match tracks or match horses by name. Unmatched/ambiguous records are rejected rather than guessed.
+- It is not yet validated against a multi-year authentic Archive export. The free-key one-day smoke test cannot establish that.
+
+### Next validation gate
+
+When a permitted historical export is available in a private working environment, run the adapter and inspect:
+1. joined race rate by season, track and gait;
+2. exact runner-number set agreement and unmatched/ambiguous rates;
+3. km-time coverage after joins and malformed-time rate;
+4. horse/driver/trainer stable-ID reuse across starts;
+5. chronology and no same-day look-ahead.
+
+Only after those checks pass should a separate 2024–2025 training / 2026 evaluation challenger be built. Keep the existing model and market baseline as comparators, and require calibrated out-of-sample improvements before promotion.
+
 ## 4. Required intake contract before model use
 
 A source sample is not ready for modelling until it supplies, or can be lawfully mapped to, all of the following:
