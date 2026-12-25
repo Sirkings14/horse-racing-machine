@@ -27,12 +27,34 @@ from src.model.harness_trot_performance import (  # noqa: E402
 )
 
 
+def _records_from_payload(payload: Any, source_name: str) -> Iterator[dict[str, Any]]:
+    if isinstance(payload, dict) and isinstance(payload.get("data"), list):
+        records = payload["data"]
+    elif isinstance(payload, list):
+        records = payload
+    else:
+        records = [payload]
+    for record in records:
+        if not isinstance(record, dict):
+            raise ValueError(f"Non-object race record in {source_name}")
+        yield record
+
+
 def iter_archive_records(paths: Iterable[str | Path]) -> Iterator[dict[str, Any]]:
-    """Read provider NDJSON.GZ or JSON exports without copying the raw files."""
+    """Read yearly NDJSON.GZ exports or regular JSON exports without copying them."""
     for source in paths:
         path = Path(source)
         opener = gzip.open if path.name.lower().endswith(".gz") else open
+        is_ndjson = ".ndjson" in path.name.lower() or path.name.lower().endswith(".jsonl")
         with opener(path, "rt", encoding="utf-8") as handle:
+            if not is_ndjson:
+                try:
+                    payload = json.load(handle)
+                except json.JSONDecodeError as exc:
+                    raise ValueError(f"Invalid JSON document in {path.name}") from exc
+                yield from _records_from_payload(payload, path.name)
+                continue
+
             for line_number, line in enumerate(handle, start=1):
                 if not line.strip():
                     continue
@@ -40,20 +62,9 @@ def iter_archive_records(paths: Iterable[str | Path]) -> Iterator[dict[str, Any]
                     payload = json.loads(line)
                 except json.JSONDecodeError as exc:
                     raise ValueError(
-                        f"Invalid JSON in {path.name} at line {line_number}"
+                        f"Invalid NDJSON in {path.name} at line {line_number}"
                     ) from exc
-                if isinstance(payload, dict) and isinstance(payload.get("data"), list):
-                    records = payload["data"]
-                elif isinstance(payload, list):
-                    records = payload
-                else:
-                    records = [payload]
-                for record in records:
-                    if not isinstance(record, dict):
-                        raise ValueError(
-                            f"Non-object race record in {path.name} at line {line_number}"
-                        )
-                    yield record
+                yield from _records_from_payload(payload, f"{path.name}:{line_number}")
 
 
 def _unique_provider_races(races: Iterable[dict[str, Any]]) -> tuple[list[dict[str, Any]], int]:
