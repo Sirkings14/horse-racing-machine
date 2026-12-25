@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T16:31:44.418049+00:00",
+  "updated_at": "2026-12-25T17:59:19.634803+00:00",
   "races": [
     {
       "race_key": "2026-09-13|PARISLONGCHAMP|3",
@@ -2095,10 +2095,10 @@
       "structured_file": "structured/2026-12-25_PARIS-VINCENNES - PRIX DU GARD_5.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-25T16:31:44.417535+00:00",
+      "discovered_at": "2026-12-25T17:59:19.634217+00:00",
       "result_status": "pending",
       "created_at": "2026-12-23T19:12:38.188680+00:00",
-      "updated_at": "2026-12-25T16:31:44.418026+00:00"
+      "updated_at": "2026-12-25T17:59:19.634775+00:00"
     },
     {
       "race_key": "2026-12-26|PARIS -VINCENNES|4",
@@ -2115,10 +2115,30 @@
       "structured_file": "structured/2026-12-26_PARIS -VINCENNES_4.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-25T16:31:44.278731+00:00",
+      "discovered_at": "2026-12-25T17:59:19.356539+00:00",
       "result_status": "pending",
       "created_at": "2026-12-24T16:26:47.613134+00:00",
-      "updated_at": "2026-12-25T16:31:44.279166+00:00"
+      "updated_at": "2026-12-25T17:59:19.357128+00:00"
+    },
+    {
+      "race_key": "2026-12-27|PARIS -VINCENNES|4",
+      "date": "2026-12-27",
+      "track": "PARIS -VINCENNES",
+      "race_number": 4,
+      "race_name": "PRIX TENOR DE BAUNE-AMERIQUE RACES Q4",
+      "race_type": "ATTELE",
+      "distance": 2700,
+      "runners_count": 18,
+      "horse_count": 18,
+      "source_url": "https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_27-12-2026.pdf",
+      "source_file": "live_program_JH_PMUB_DU_27-12-2026_c43406e93c.pdf",
+      "structured_file": "structured/2026-12-27_PARIS -VINCENNES_4.json",
+      "status": "validated",
+      "prediction_status": "pending",
+      "discovered_at": "2026-12-25T17:59:19.092990+00:00",
+      "result_status": "pending",
+      "created_at": "2026-12-25T17:58:56.846077+00:00",
+      "updated_at": "2026-12-25T17:59:19.093554+00:00"
     }
   ]
 }
