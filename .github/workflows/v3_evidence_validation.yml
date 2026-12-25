@@ -47,6 +47,8 @@ jobs:
           pip install pytest
       - name: Build verified historical dataset
         run: python scripts/build_historical_dataset.py
+      - name: Audit race-shape tactical data coverage
+        run: python -m src.model.race_shape_readiness
       - name: Run V3 tests
         run: python -m pytest -q
       - name: Audit result truth using validated historical rosters
