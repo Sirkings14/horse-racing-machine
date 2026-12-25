@@ -21,6 +21,7 @@ import sys
 import zipfile
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -32,6 +33,7 @@ EXPECTED_SAMPLE_DATES = ("2026-11-30", "2026-12-06")
 ALIASES = {
     "date": ("date", "jour", "journee"),
     "course": ("code_course", "course", "codecourse", "course_code"),
+    "track": ("hippodrome", "track", "racecourse", "venue"),
     "runner": ("numero", "num_partant", "numero_partant", "n_partant", "num", "n", "no"),
     "timestamp": ("horodatage", "timestamp", "date_heure", "datetime", "heure", "heure_releve", "heure_lecture", "heure_cote"),
     "odds": ("cote", "odds", "cote_sg", "cote_simple_gagnant"),
@@ -127,7 +129,7 @@ def _parse_local_datetime(value: str, race_date: str) -> datetime | None:
     try:
         parsed = datetime.fromisoformat(raw.replace("Z", "+00:00"))
         if parsed.tzinfo is not None:
-            return parsed.replace(tzinfo=None)
+            return parsed.astimezone(ZoneInfo("Europe/Paris")).replace(tzinfo=None)
         return parsed
     except ValueError:
         pass
@@ -156,12 +158,7 @@ def _select_csv_member(names: list[str], filename: str) -> str | None:
         (name for name in names if name.casefold() == preferred),
         None,
     )
-    if root:
-        return root
-    return next(
-        (name for name in names if name.casefold().endswith("/" + preferred)),
-        None,
-    )
+    return root
 
 
 def _write_private_report(report: dict[str, Any], output_dir: Path) -> None:
@@ -229,19 +226,20 @@ def audit_sample_zip(
     ccols = _resolve_columns(chronos_headers)
     ocols = _resolve_columns(odds_headers)
 
-    partant_fields_ok = all(pcols.get(key) for key in ("date", "course", "runner"))
-    chrono_fields_ok = all(ccols.get(key) for key in ("date", "course", "runner", "discipline"))
-    odds_fields_ok = all(ocols.get(key) for key in ("date", "course", "runner", "timestamp", "odds"))
+    partant_fields_ok = all(pcols.get(key) for key in ("date", "course", "track", "runner"))
+    chrono_fields_ok = all(ccols.get(key) for key in ("date", "course", "track", "runner", "discipline"))
+    odds_fields_ok = all(ocols.get(key) for key in ("date", "course", "track", "runner", "timestamp", "odds"))
 
-    declared_fields: dict[tuple[str, str], set[str]] = defaultdict(set)
-    scheduled_off: dict[tuple[str, str], datetime] = {}
-    partant_races: set[tuple[str, str]] = set()
+    declared_fields: dict[tuple[str, str, str], set[str]] = defaultdict(set)
+    scheduled_off: dict[tuple[str, str, str], datetime] = {}
+    partant_races: set[tuple[str, str, str]] = set()
     for row in partants:
         race_date = _race_date(row, pcols, partants_member)
         course = _row_value(row, pcols, "course").upper()
+        track = _row_value(row, pcols, "track").upper()
         runner = _row_value(row, pcols, "runner")
-        if race_date and course and runner:
-            race_key = (race_date, course)
+        if race_date and course and track and runner:
+            race_key = (race_date, course, track)
             declared_fields[race_key].add(runner)
             partant_races.add(race_key)
             off_time = _parse_local_datetime(_row_value(row, pcols, "off_time"), race_date)
@@ -253,17 +251,18 @@ def audit_sample_zip(
     chrono_rows_valid = 0
     chrono_reductions = 0
     chrono_times = 0
-    chrono_join_keys: set[tuple[str, str, str]] = set()
+    chrono_join_keys: set[tuple[str, str, str, str]] = set()
     chrono_malformed = 0
     if chrono_fields_ok:
         for row in chronos:
             race_date = _race_date(row, ccols, chronos_member)
             course = _row_value(row, ccols, "course").upper()
+            track = _row_value(row, ccols, "track").upper()
             runner = _row_value(row, ccols, "runner")
             discipline = _row_value(row, ccols, "discipline").casefold()
-            if race_date and course and runner:
+            if race_date and course and track and runner:
                 chrono_rows_valid += 1
-                chrono_join_keys.add((race_date, course, runner))
+                chrono_join_keys.add((race_date, course, track, runner))
             if discipline:
                 chrono_gaits[discipline] += 1
             reduction = _parse_number(_row_value(row, ccols, "reduction"))
@@ -278,9 +277,9 @@ def audit_sample_zip(
             if incident:
                 chrono_incidents[incident] += 1
 
-    odds_snapshot_runners: dict[tuple[str, str, str, str, str], set[str]] = defaultdict(set)
-    odds_snapshot_rows: Counter[tuple[str, str, str, str, str]] = Counter()
-    odds_snapshot_pre_off: dict[tuple[str, str, str, str, str], bool | None] = {}
+    odds_snapshot_runners: dict[tuple[str, str, str, str, str, str], set[str]] = defaultdict(set)
+    odds_snapshot_rows: Counter[tuple[str, str, str, str, str, str]] = Counter()
+    odds_snapshot_pre_off: dict[tuple[str, str, str, str, str, str], bool | None] = {}
     odds_ops: Counter[str] = Counter()
     odds_masses: Counter[str] = Counter()
     odds_valid = 0
@@ -288,14 +287,15 @@ def audit_sample_zip(
     odds_bad_timestamp = 0
     odds_final_true = 0
     odds_final_false = 0
-    odds_join_keys: set[tuple[str, str, str]] = set()
+    odds_join_keys: set[tuple[str, str, str, str]] = set()
     odds_intervals_minutes: list[float] = []
-    per_runner_times: dict[tuple[str, str, str, str, str], list[datetime]] = defaultdict(list)
+    per_runner_times: dict[tuple[str, str, str, str, str, str], list[datetime]] = defaultdict(list)
 
     if odds_fields_ok:
         for row in odds_rows:
             race_date = _race_date(row, ocols, odds_member)
             course = _row_value(row, ocols, "course").upper()
+            track = _row_value(row, ocols, "track").upper()
             runner = _row_value(row, ocols, "runner")
             raw_time = _row_value(row, ocols, "timestamp")
             timestamp = _parse_local_datetime(raw_time, race_date)
@@ -311,9 +311,9 @@ def audit_sample_zip(
                 odds_ops[operator] += 1
             if mass:
                 odds_masses[mass] += 1
-            if race_date and course and runner:
-                odds_join_keys.add((race_date, course, runner))
-            if not (race_date and course and runner and timestamp is not None):
+            if race_date and course and track and runner:
+                odds_join_keys.add((race_date, course, track, runner))
+            if not (race_date and course and track and runner and timestamp is not None):
                 if raw_time:
                     odds_bad_timestamp += 1
                 continue
@@ -321,15 +321,15 @@ def audit_sample_zip(
             if odds is None or odds <= 0:
                 continue
             odds_valid += 1
-            race_key = (race_date, course)
-            snapshot_key = (race_date, course, operator, mass, timestamp.isoformat(timespec="seconds"))
+            race_key = (race_date, course, track)
+            snapshot_key = (race_date, course, track, operator, mass, timestamp.isoformat(timespec="seconds"))
             odds_snapshot_runners[snapshot_key].add(runner)
             odds_snapshot_rows[snapshot_key] += 1
             if race_key in scheduled_off:
                 odds_snapshot_pre_off[snapshot_key] = timestamp < scheduled_off[race_key]
             else:
                 odds_snapshot_pre_off[snapshot_key] = None
-            per_runner_key = (race_date, course, runner, operator, mass)
+            per_runner_key = (race_date, course, track, runner, operator, mass)
             per_runner_times[per_runner_key].append(timestamp)
 
     full_field_snapshots = 0
@@ -339,7 +339,7 @@ def audit_sample_zip(
     snapshot_sizes: list[int] = []
     for key, runners in odds_snapshot_runners.items():
         snapshot_sizes.append(len(runners))
-        race_key = (key[0], key[1])
+        race_key = (key[0], key[1], key[2])
         expected_runners = declared_fields.get(race_key, set())
         # A count match is not enough: one missing runner plus one unrelated
         # number must never be labelled a complete declared-field snapshot.
@@ -365,7 +365,7 @@ def audit_sample_zip(
         odds_runner_match_rate = round(
             100.0 * len(odds_join_keys.intersection({
                 key for race_key, runners in declared_fields.items()
-                for key in ((race_key[0], race_key[1], runner) for runner in runners)
+                for key in ((race_key[0], race_key[1], race_key[2], runner) for runner in runners)
             })) / len(odds_join_keys),
             1,
         )
@@ -375,7 +375,7 @@ def audit_sample_zip(
         chrono_runner_match_rate = round(
             100.0 * len(chrono_join_keys.intersection({
                 key for race_key, runners in declared_fields.items()
-                for key in ((race_key[0], race_key[1], runner) for runner in runners)
+                for key in ((race_key[0], race_key[1], race_key[2], runner) for runner in runners)
             })) / len(chrono_join_keys),
             1,
         )

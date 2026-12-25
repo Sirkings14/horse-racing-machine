@@ -312,8 +312,9 @@ The sample page specifies personal evaluation only and prohibits commercial use 
 
 The repository now includes `scripts/audit_turf_bzh_sample.py`. It:
 - reads the user-downloaded ZIP in place and validates its ZIP integrity and published SHA-256;
-- summarises the root `partants.csv`, `chronos.csv` and `cotes_historique.csv` without extracting raw files;
-- checks race/runner key joins, trot reduction/time coverage, odds timestamps, operator/mass splits, declared-field snapshot completeness and read intervals;
+- reads the three **combined root CSVs** (`partants.csv`, `chronos.csv`, `cotes_historique.csv`) that the official sample ZIP documents as all seven days concatenated; if a combined root file is absent, it fails rather than silently auditing only the first daily folder;
+- joins each row on date + course code + hippodrome + runner number, because the provider warns that an `R1C1` code may be reused by another meeting on the same date;
+- checks trot reduction/time coverage, odds timestamps, operator/mass splits, exact declared-field snapshot completeness and read intervals;
 - compares quote timestamps with scheduled off times only where that time is actually present; otherwise it labels pre-off status unknown;
 - emits aggregate counts and column headers only, never horse/driver names or identifiers;
 - writes the report solely to `data/private_vendor/turf_bzh/sample_audit_report.json`, which is covered by the existing git-ignore rule.

@@ -20,13 +20,13 @@ class TurfBzhSampleAuditTests(unittest.TestCase):
 
     def _make_sample_zip(self, path, odds_runner_numbers=(1, 2, 3)):
         partants = self._write_csv(
-            ["date", "code_course", "numero", "cheval", "heure_depart"],
+            ["date", "code_course", "hippodrome", "numero", "cheval", "heure_depart"],
             [
-                {"date": "2026-11-30", "code_course": "R1C1", "numero": "1",
+                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "VINCENNES", "numero": "1",
                  "cheval": "PRIVATE HORSE ONE", "heure_depart": "14:00:00"},
-                {"date": "2026-11-30", "code_course": "R1C1", "numero": "2",
+                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "VINCENNES", "numero": "2",
                  "cheval": "PRIVATE HORSE TWO", "heure_depart": "14:00:00"},
-                {"date": "2026-11-30", "code_course": "R1C1", "numero": "3",
+                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "VINCENNES", "numero": "3",
                  "cheval": "PRIVATE HORSE THREE", "heure_depart": "14:00:00"},
             ],
         )
@@ -103,6 +103,85 @@ class TurfBzhSampleAuditTests(unittest.TestCase):
             self.assertNotIn("PRIVATE DRIVER", saved)
             self.assertFalse((private_output / "sample.zip").exists())
 
+    def test_same_race_code_at_two_hippodromes_is_kept_separate(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            sample = root / "two-meetings.zip"
+            private_output = root / "private" / "turf_bzh"
+
+            partants = self._write_csv(
+                ["date", "code_course", "hippodrome", "numero", "heure_depart"],
+                [
+                    {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "VINCENNES",
+                     "numero": str(n), "heure_depart": "14:00:00"}
+                    for n in (1, 2, 3)
+                ] + [
+                    {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "DEAUVILLE",
+                     "numero": str(n), "heure_depart": "15:00:00"}
+                    for n in (1, 2, 3, 4)
+                ],
+            )
+            chronos = self._write_csv(
+                ["date", "code_course", "hippodrome", "discipline", "numero",
+                 "reduction_s", "temps_s", "incident"],
+                [
+                    {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "VINCENNES",
+                     "discipline": "attele", "numero": "1", "reduction_s": "73.8",
+                     "temps_s": "199.31", "incident": ""},
+                    {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "DEAUVILLE",
+                     "discipline": "attele", "numero": "1", "reduction_s": "74.1",
+                     "temps_s": "200.07", "incident": ""},
+                ],
+            )
+            odds = self._write_csv(
+                ["date", "code_course", "hippodrome", "numero", "heure", "cote",
+                 "operateur", "masse", "finale"],
+                [
+                    {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "VINCENNES",
+                     "numero": str(n), "heure": "13:30:00", "cote": str(2 + n),
+                     "operateur": "pmu_pdv", "masse": "point_de_vente", "finale": "0"}
+                    for n in (1, 2, 3)
+                ] + [
+                    {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "DEAUVILLE",
+                     "numero": str(n), "heure": "13:30:00", "cote": str(3 + n),
+                     "operateur": "pmu_pdv", "masse": "point_de_vente", "finale": "0"}
+                    for n in (1, 2, 3, 4)
+                ],
+            )
+            with zipfile.ZipFile(sample, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+                zf.writestr("partants.csv", partants)
+                zf.writestr("chronos.csv", chronos)
+                zf.writestr("cotes_historique.csv", odds)
+                zf.writestr("2026-11-30/partants.json", "[]")
+
+            with patch.object(audit, "PRIVATE_OUTPUT_DIR", private_output):
+                report = audit.audit_sample_zip(
+                    sample, output_dir=private_output, verify_sha256=False
+                )
+
+            self.assertEqual(report["partants"]["unique_races"], 2)
+            self.assertEqual(report["timestamped_odds"]["unique_snapshots"], 2)
+            self.assertEqual(
+                report["timestamped_odds"]["complete_declared_field_snapshots"], 2
+            )
+            self.assertEqual(
+                report["timestamped_odds"]["runner_key_match_to_partants_pct"], 100.0
+            )
+            self.assertEqual(
+                report["trot_chronos"]["runner_key_match_to_partants_pct"], 100.0
+            )
+
+    def test_only_uses_combined_root_csv_not_a_single_day_fallback(self):
+        self.assertEqual(
+            audit._select_csv_member(
+                ["2026-11-30/partants.csv", "partants.csv"], "partants.csv"
+            ),
+            "partants.csv",
+        )
+        self.assertIsNone(
+            audit._select_csv_member(["2026-11-30/partants.csv"], "partants.csv")
+        )
+
     def test_snapshot_with_wrong_runner_number_set_is_not_full_field(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -146,10 +225,20 @@ class TurfBzhSampleAuditTests(unittest.TestCase):
                         verify_sha256=False,
                     )
 
+    def test_utc_timestamps_are_normalized_to_paris_local_time(self):
+        utc_value = audit._parse_local_datetime(
+            "2026-11-30T13:00:00Z", "2026-11-30"
+        )
+        paris_value = audit._parse_local_datetime(
+            "14:00:00", "2026-11-30"
+        )
+        self.assertEqual(utc_value, paris_value)
+
     def test_parse_headers_handles_accented_and_punctuated_names(self):
-        columns = audit._resolve_columns(["Date", "Code course", "N°", "Heure relevé", "Cote"])
+        columns = audit._resolve_columns(["Date", "Code course", "Hippodrome", "N°", "Heure relevé", "Cote"])
         self.assertEqual(columns["date"], "Date")
         self.assertEqual(columns["course"], "Code course")
+        self.assertEqual(columns["track"], "Hippodrome")
         self.assertEqual(columns["runner"], "N°")
         self.assertEqual(columns["timestamp"], "Heure relevé")
         self.assertEqual(columns["odds"], "Cote")
