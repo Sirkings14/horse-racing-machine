@@ -212,10 +212,12 @@ The first automatic sample audit ran successfully after PR #100 merged:
 - Gaits: 6 trot and 3 mounted trot (`monte`).
 - 123 runner rows; 100% had horse IDs, driver IDs, trainer IDs and runner numbers.
 - 89/123 runner rows carried a kilometre time (72.4% for this particular day).
+- 61.8% of runner rows had an official place; statuses must still be retained for non-finishers and other no-place cases.
 - No runner had a non-null `calls` field; no race had non-null `sectionals`.
+- Actual runner `odds` value coverage and `market.odds` value coverage were both 0% on the free key.
 - Race-level and runner-row counts matched in all 9 races.
 
-The sample's `field_quality.odds` counter reported 122 of 123 runners (99.2%) as having a provider-side final-price record. This is **not** a free-key odds feed: actual runner `odds` and `market.odds` remain hidden/null on the free plan. The next audit revision reports these two concepts separately.
+The sample's `field_quality.odds` counter reported 122 of 123 runners (99.2%) as having a provider-side final-price record. This is **not** a free-key odds feed: actual runner `odds` and `market.odds` remain hidden/null on the free plan. The audit now reports the provider-side availability counter separately from visible odds values.
 
 This one-day smoke test is enough to validate stable provider IDs and the structure of the French result payload. It does not establish multi-year matching, sectional data or profitability.
 
