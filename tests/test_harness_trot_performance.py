@@ -28,6 +28,7 @@ def api_race(date="2024-01-03", race_id="api-race-3", *, distance=2700, runners=
                 "driver": {"id": "driver-stable-1", "name": "Driver display name"},
                 "trainer": {"id": "trainer-stable-1"},
                 "km_time": "1:13.6",
+                "odds": 2.8,
                 "place": 1,
                 "status": "finished",
                 "start_distance_m": 2700,
@@ -79,11 +80,13 @@ class HarnessTrotPerformanceAdapterTests(unittest.TestCase):
         self.assertEqual(report["joined_races"], 1)
         self.assertEqual(report["joined_runner_rows"], 2)
         self.assertEqual(report["joined_runner_rows_with_km_time"], 1)
+        self.assertEqual(report["joined_runner_rows_with_final_odds"], 1)
         self.assertEqual({row["provider_horse_id"] for row in joined}, {
             "horse-stable-1", "horse-stable-2"
         })
         first = next(row for row in joined if row["horse_number"] == 1)
         self.assertEqual(first["provider_km_time_seconds_per_km"], 73.6)
+        self.assertEqual(first["provider_final_win_odds_decimal"], 2.8)
         self.assertEqual(first["provider_driver_id"], "driver-stable-1")
         self.assertEqual(first["provider_trainer_id"], "trainer-stable-1")
         self.assertNotIn("Provider display name", str(first))
