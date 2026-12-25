@@ -16,6 +16,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Install test runner
+        run: python -m pip install pytest
       - name: Run local summary tests
         run: python -m pytest -q tests/test_harness_api_coverage.py
       - name: Audit France 2024-2026 coverage
