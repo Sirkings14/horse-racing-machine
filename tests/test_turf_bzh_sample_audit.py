@@ -18,7 +18,7 @@ class TurfBzhSampleAuditTests(unittest.TestCase):
         writer.writerows(rows)
         return output.getvalue()
 
-    def _make_sample_zip(self, path):
+    def _make_sample_zip(self, path, odds_runner_numbers=(1, 2, 3)):
         partants = self._write_csv(
             ["date", "code_course", "numero", "cheval", "heure_depart"],
             [
@@ -55,13 +55,13 @@ class TurfBzhSampleAuditTests(unittest.TestCase):
                  "numero": str(n), "cheval": f"PRIVATE HORSE {n}", "heure": "13:30:00",
                  "cote": str(2.0 + n), "cote_reference": "4.0",
                  "masse": "point_de_vente", "operateur": "pmu_pdv", "finale": "0"}
-                for n in (1, 2, 3)
+                for n in odds_runner_numbers
             ] + [
                 {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "VINCENNES",
                  "numero": str(n), "cheval": f"PRIVATE HORSE {n}", "heure": "14:05:00",
                  "cote": str(1.5 + n), "cote_reference": "4.0",
                  "masse": "en_ligne", "operateur": "pmu_play", "finale": "1"}
-                for n in (1, 2, 3)
+                for n in odds_runner_numbers
             ],
         )
         with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
@@ -102,6 +102,27 @@ class TurfBzhSampleAuditTests(unittest.TestCase):
             self.assertNotIn("PRIVATE HORSE", saved)
             self.assertNotIn("PRIVATE DRIVER", saved)
             self.assertFalse((private_output / "sample.zip").exists())
+
+    def test_snapshot_with_wrong_runner_number_set_is_not_full_field(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            sample = root / "sample.zip"
+            private_output = root / "private" / "turf_bzh"
+            # Same count as the declared field, but runner 4 replaces runner 3.
+            self._make_sample_zip(sample, odds_runner_numbers=(1, 2, 4))
+
+            with patch.object(audit, "PRIVATE_OUTPUT_DIR", private_output):
+                report = audit.audit_sample_zip(
+                    sample, output_dir=private_output, verify_sha256=False
+                )
+
+            self.assertEqual(report["timestamped_odds"]["unique_snapshots"], 2)
+            self.assertEqual(
+                report["timestamped_odds"]["complete_declared_field_snapshots"], 0
+            )
+            self.assertEqual(
+                report["timestamped_odds"]["runner_key_match_to_partants_pct"], 66.7
+            )
 
     def test_rejects_a_changed_zip_checksum_by_default(self):
         with tempfile.TemporaryDirectory() as temp:

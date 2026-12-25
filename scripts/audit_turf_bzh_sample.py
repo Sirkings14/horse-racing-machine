@@ -340,8 +340,10 @@ def audit_sample_zip(
     for key, runners in odds_snapshot_runners.items():
         snapshot_sizes.append(len(runners))
         race_key = (key[0], key[1])
-        expected = len(declared_fields.get(race_key, set()))
-        if expected > 0 and len(runners) >= expected:
+        expected_runners = declared_fields.get(race_key, set())
+        # A count match is not enough: one missing runner plus one unrelated
+        # number must never be labelled a complete declared-field snapshot.
+        if expected_runners and runners == expected_runners:
             full_field_snapshots += 1
         state = odds_snapshot_pre_off.get(key)
         if state is True:
