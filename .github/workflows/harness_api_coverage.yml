@@ -1,0 +1,24 @@
+name: Harness API France Coverage Audit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  coverage-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run local summary tests
+        run: python -m pytest -q tests/test_harness_api_coverage.py
+      - name: Audit France 2024-2026 coverage
+        env:
+          HARNESS_RACING_API_KEY: ${{ secrets.HARNESS_RACING_API_KEY }}
+        run: python scripts/check_harness_api_coverage.py
