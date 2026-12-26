@@ -2864,5 +2864,51 @@
       "13": "2026-12-26T02:30:00+00:00",
       "14": "2026-12-26T02:30:00+00:00"
     }
+  },
+  {
+    "race_key": "2026-12-26|PARIS -VINCENNES|4",
+    "captured_at": "2026-12-26T09:01:45.777918+00:00",
+    "source": "PMU public live JSON (undocumented)",
+    "source_type": "tote_win",
+    "market_type": "winner",
+    "odds": {
+      "1": 96.0,
+      "2": 13.0,
+      "3": 16.0,
+      "4": 68.0,
+      "5": 27.0,
+      "6": 37.0,
+      "7": 17.0,
+      "8": 6.5,
+      "9": 12.0,
+      "10": 10.0,
+      "11": 96.0,
+      "12": 3.2,
+      "13": 48.0,
+      "14": 7.7
+    },
+    "official_dividends": {},
+    "price_timestamp": "2026-12-26T09:01:45.777918+00:00",
+    "race_off_at": "2026-12-26T14:15:00+00:00",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/26122026/R1/C4/participants?specialisation=INTERNET",
+    "raw_reference": "https://online.turfinfo.api.pmu.fr/rest/client/61/programme/26122026/R1/C4/participants?specialisation=INTERNET",
+    "evidence_grade": "verified_pre_race_market_odds",
+    "observed": true,
+    "runner_price_timestamps": {
+      "1": "2026-12-26T09:00:00+00:00",
+      "2": "2026-12-26T09:00:00+00:00",
+      "3": "2026-12-26T09:00:00+00:00",
+      "4": "2026-12-26T09:00:00+00:00",
+      "5": "2026-12-26T09:00:00+00:00",
+      "6": "2026-12-26T09:00:00+00:00",
+      "7": "2026-12-26T09:00:00+00:00",
+      "8": "2026-12-26T09:00:00+00:00",
+      "9": "2026-12-26T09:00:00+00:00",
+      "10": "2026-12-26T09:00:00+00:00",
+      "11": "2026-12-26T09:00:00+00:00",
+      "12": "2026-12-26T09:00:00+00:00",
+      "13": "2026-12-26T09:00:00+00:00",
+      "14": "2026-12-26T09:00:00+00:00"
+    }
   }
 ]

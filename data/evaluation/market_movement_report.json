@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T02:36:31.749942+00:00",
+  "generated_at": "2026-12-26T09:01:49.437884+00:00",
   "status": "descriptive_only",
-  "input_snapshot_count": 58,
-  "valid_unique_snapshot_count": 58,
-  "races_with_comparable_movement": 11,
+  "input_snapshot_count": 59,
+  "valid_unique_snapshot_count": 59,
+  "races_with_comparable_movement": 12,
   "races_excluded": {
-    "fewer_than_two_snapshots": 19,
+    "fewer_than_two_snapshots": 18,
     "runner_field_changed": 5
   },
   "snapshots_rejected": {},
@@ -37,6 +37,11 @@
       "market_share_change": -0.11410549228944403
     },
     {
+      "race_key": "2026-12-26|PARIS -VINCENNES|4",
+      "horse_number": 8,
+      "market_share_change": -0.10918820458308323
+    },
+    {
       "race_key": "2026-10-12|MARSEILLE-BORELY|4",
       "horse_number": 9,
       "market_share_change": -0.10778560319105286
@@ -52,6 +57,11 @@
       "market_share_change": 0.09701806263040731
     },
     {
+      "race_key": "2026-12-26|PARIS -VINCENNES|4",
+      "horse_number": 14,
+      "market_share_change": 0.09261418150363976
+    },
+    {
       "race_key": "2026-10-18|PARISLONGCHAMP|3",
       "horse_number": 4,
       "market_share_change": -0.09061478560338881
@@ -65,6 +75,11 @@
       "race_key": "2026-10-24|COMPIEGNE|3",
       "horse_number": 7,
       "market_share_change": -0.08536801564505078
+    },
+    {
+      "race_key": "2026-12-26|PARIS -VINCENNES|4",
+      "horse_number": 7,
+      "market_share_change": -0.06298142071486376
     },
     {
       "race_key": "2026-10-28|AUTEUIL|4",
@@ -92,6 +107,11 @@
       "market_share_change": -0.05437599464107806
     },
     {
+      "race_key": "2026-12-26|PARIS -VINCENNES|4",
+      "horse_number": 10,
+      "market_share_change": 0.05366436353186374
+    },
+    {
       "race_key": "2026-10-12|MARSEILLE-BORELY|4",
       "horse_number": 10,
       "market_share_change": 0.052636318154168256
@@ -115,26 +135,6 @@
       "race_key": "2026-10-15|CHANTILLY|1",
       "horse_number": 7,
       "market_share_change": 0.04833364647694556
-    },
-    {
-      "race_key": "2026-10-26|CHANTILLY|4",
-      "horse_number": 10,
-      "market_share_change": 0.04795401870245511
-    },
-    {
-      "race_key": "2026-10-12|MARSEILLE-BORELY|4",
-      "horse_number": 11,
-      "market_share_change": 0.047726497289673944
-    },
-    {
-      "race_key": "2026-10-13|PARISLONGCHAMP|1",
-      "horse_number": 10,
-      "market_share_change": 0.04644579213433289
-    },
-    {
-      "race_key": "2026-10-24|COMPIEGNE|3",
-      "horse_number": 5,
-      "market_share_change": -0.04509353803673523
     }
   ],
   "races": [
@@ -2287,6 +2287,183 @@
           "market_share_change_percentage_points": -5.5562,
           "opening_market_rank": 2,
           "latest_market_rank": 11
+        }
+      ]
+    },
+    {
+      "race_key": "2026-12-26|PARIS -VINCENNES|4",
+      "source": "PMU public live JSON (undocumented)",
+      "source_type": "tote_win",
+      "market_type": "winner",
+      "race_off_at": "2026-12-26T14:15:00+00:00",
+      "snapshot_count": 2,
+      "runner_count": 14,
+      "first_snapshot_at": "2026-12-26T02:36:28.515093+00:00",
+      "last_snapshot_at": "2026-12-26T09:01:45.777918+00:00",
+      "minutes_between_first_and_last_snapshot": 385.29,
+      "favorite_sequence": [
+        12,
+        12
+      ],
+      "favorite_changes": 0,
+      "largest_absolute_market_share_move": {
+        "horse_number": 8,
+        "change_percentage_points": -10.9188
+      },
+      "runner_movements": [
+        {
+          "horse_number": 1,
+          "opening_decimal_odds": 124.0,
+          "latest_decimal_odds": 96.0,
+          "decimal_odds_change_pct": -22.5806,
+          "opening_normalized_market_share": 0.00723697,
+          "latest_normalized_market_share": 0.00948493,
+          "market_share_change_percentage_points": 0.2248,
+          "opening_market_rank": 12,
+          "latest_market_rank": 13
+        },
+        {
+          "horse_number": 2,
+          "opening_decimal_odds": 10.0,
+          "latest_decimal_odds": 13.0,
+          "decimal_odds_change_pct": 30.0,
+          "opening_normalized_market_share": 0.08973842,
+          "latest_normalized_market_share": 0.07004259,
+          "market_share_change_percentage_points": -1.9696,
+          "opening_market_rank": 4,
+          "latest_market_rank": 6
+        },
+        {
+          "horse_number": 3,
+          "opening_decimal_odds": 41.0,
+          "latest_decimal_odds": 16.0,
+          "decimal_odds_change_pct": -60.9756,
+          "opening_normalized_market_share": 0.02188742,
+          "latest_normalized_market_share": 0.05690961,
+          "market_share_change_percentage_points": 3.5022,
+          "opening_market_rank": 10,
+          "latest_market_rank": 7
+        },
+        {
+          "horse_number": 4,
+          "opening_decimal_odds": 124.0,
+          "latest_decimal_odds": 68.0,
+          "decimal_odds_change_pct": -45.1613,
+          "opening_normalized_market_share": 0.00723697,
+          "latest_normalized_market_share": 0.0133905,
+          "market_share_change_percentage_points": 0.6154,
+          "opening_market_rank": 13,
+          "latest_market_rank": 12
+        },
+        {
+          "horse_number": 5,
+          "opening_decimal_odds": 31.0,
+          "latest_decimal_odds": 27.0,
+          "decimal_odds_change_pct": -12.9032,
+          "opening_normalized_market_share": 0.02894788,
+          "latest_normalized_market_share": 0.03372421,
+          "market_share_change_percentage_points": 0.4776,
+          "opening_market_rank": 8,
+          "latest_market_rank": 9
+        },
+        {
+          "horse_number": 6,
+          "opening_decimal_odds": 20.0,
+          "latest_decimal_odds": 37.0,
+          "decimal_odds_change_pct": 85.0,
+          "opening_normalized_market_share": 0.04486921,
+          "latest_normalized_market_share": 0.02460956,
+          "market_share_change_percentage_points": -2.026,
+          "opening_market_rank": 6,
+          "latest_market_rank": 10
+        },
+        {
+          "horse_number": 7,
+          "opening_decimal_odds": 7.7,
+          "latest_decimal_odds": 17.0,
+          "decimal_odds_change_pct": 120.7792,
+          "opening_normalized_market_share": 0.1165434,
+          "latest_normalized_market_share": 0.05356198,
+          "market_share_change_percentage_points": -6.2981,
+          "opening_market_rank": 3,
+          "latest_market_rank": 8
+        },
+        {
+          "horse_number": 8,
+          "opening_decimal_odds": 3.6,
+          "latest_decimal_odds": 6.5,
+          "decimal_odds_change_pct": 80.5556,
+          "opening_normalized_market_share": 0.24927339,
+          "latest_normalized_market_share": 0.14008519,
+          "market_share_change_percentage_points": -10.9188,
+          "opening_market_rank": 2,
+          "latest_market_rank": 2
+        },
+        {
+          "horse_number": 9,
+          "opening_decimal_odds": 19.0,
+          "latest_decimal_odds": 12.0,
+          "decimal_odds_change_pct": -36.8421,
+          "opening_normalized_market_share": 0.04723075,
+          "latest_normalized_market_share": 0.07587948,
+          "market_share_change_percentage_points": 2.8649,
+          "opening_market_rank": 5,
+          "latest_market_rank": 5
+        },
+        {
+          "horse_number": 10,
+          "opening_decimal_odds": 24.0,
+          "latest_decimal_odds": 10.0,
+          "decimal_odds_change_pct": -58.3333,
+          "opening_normalized_market_share": 0.03739101,
+          "latest_normalized_market_share": 0.09105537,
+          "market_share_change_percentage_points": 5.3664,
+          "opening_market_rank": 7,
+          "latest_market_rank": 4
+        },
+        {
+          "horse_number": 11,
+          "opening_decimal_odds": 82.0,
+          "latest_decimal_odds": 96.0,
+          "decimal_odds_change_pct": 17.0732,
+          "opening_normalized_market_share": 0.01094371,
+          "latest_normalized_market_share": 0.00948493,
+          "market_share_change_percentage_points": -0.1459,
+          "opening_market_rank": 11,
+          "latest_market_rank": 14
+        },
+        {
+          "horse_number": 12,
+          "opening_decimal_odds": 2.9,
+          "latest_decimal_odds": 3.2,
+          "decimal_odds_change_pct": 10.3448,
+          "opening_normalized_market_share": 0.30944283,
+          "latest_normalized_market_share": 0.28454804,
+          "market_share_change_percentage_points": -2.4895,
+          "opening_market_rank": 1,
+          "latest_market_rank": 1
+        },
+        {
+          "horse_number": 13,
+          "opening_decimal_odds": 248.0,
+          "latest_decimal_odds": 48.0,
+          "decimal_odds_change_pct": -80.6452,
+          "opening_normalized_market_share": 0.00361848,
+          "latest_normalized_market_share": 0.01896987,
+          "market_share_change_percentage_points": 1.5351,
+          "opening_market_rank": 14,
+          "latest_market_rank": 11
+        },
+        {
+          "horse_number": 14,
+          "opening_decimal_odds": 35.0,
+          "latest_decimal_odds": 7.7,
+          "decimal_odds_change_pct": -78.0,
+          "opening_normalized_market_share": 0.02563955,
+          "latest_normalized_market_share": 0.11825373,
+          "market_share_change_percentage_points": 9.2614,
+          "opening_market_rank": 9,
+          "latest_market_rank": 3
         }
       ]
     }
