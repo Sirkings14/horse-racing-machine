@@ -10,6 +10,7 @@ on:
       - main
       - v2-model-calibration
       - fix/mask-unknown-labels-during-v2-training
+      - research/fixed-2024-2025-train-2026-eval
     paths:
       - "src/model/**"
       - "tests/**"
