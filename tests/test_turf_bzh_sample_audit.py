@@ -18,15 +18,16 @@ class TurfBzhSampleAuditTests(unittest.TestCase):
         writer.writerows(rows)
         return output.getvalue()
 
-    def _make_sample_zip(self, path, odds_runner_numbers=(1, 2, 3), odds_include_track=True):
+    def _make_sample_zip(self, path, odds_runner_numbers=(1, 2, 3), odds_include_track=True,
+                         partants_track="VINCENNES", chrono_track="VINCENNES"):
         partants = self._write_csv(
             ["date", "code_course", "hippodrome", "numero", "cheval", "heure_depart"],
             [
-                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "VINCENNES", "numero": "1",
+                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": partants_track, "numero": "1",
                  "cheval": "PRIVATE HORSE ONE", "heure_depart": "14:00:00"},
-                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "VINCENNES", "numero": "2",
+                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": partants_track, "numero": "2",
                  "cheval": "PRIVATE HORSE TWO", "heure_depart": "14:00:00"},
-                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "VINCENNES", "numero": "3",
+                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": partants_track, "numero": "3",
                  "cheval": "PRIVATE HORSE THREE", "heure_depart": "14:00:00"},
             ],
         )
@@ -35,12 +36,12 @@ class TurfBzhSampleAuditTests(unittest.TestCase):
              "cheval", "driver", "place", "incident", "reduction_s", "temps_s",
              "distance_course", "distance_depart", "recul_m", "ferrure", "oeilleres"],
             [
-                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "VINCENNES",
+                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": chrono_track,
                  "discipline": "attele", "numero": "1", "cheval": "PRIVATE HORSE ONE",
                  "driver": "PRIVATE DRIVER", "place": "1", "incident": "",
                  "reduction_s": "73.8", "temps_s": "199.31", "distance_course": "2700",
                  "distance_depart": "2700", "recul_m": "0", "ferrure": "D4", "oeilleres": ""},
-                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": "VINCENNES",
+                {"date": "2026-11-30", "code_course": "R1C1", "hippodrome": chrono_track,
                  "discipline": "attele", "numero": "2", "cheval": "PRIVATE HORSE TWO",
                  "driver": "PRIVATE DRIVER 2", "place": "", "incident": "DISQUALIFIE",
                  "reduction_s": "", "temps_s": "", "distance_course": "2700",
@@ -111,7 +112,7 @@ class TurfBzhSampleAuditTests(unittest.TestCase):
             root = Path(temp)
             sample = root / "sample-no-track.zip"
             private_output = root / "private" / "turf_bzh"
-            self._make_sample_zip(sample, odds_include_track=False)
+            self._make_sample_zip(sample, odds_include_track=False, partants_track="PARIS-VINCENNES", chrono_track="VINCENNES")
 
             with patch.object(audit, "PRIVATE_OUTPUT_DIR", private_output):
                 report = audit.audit_sample_zip(
@@ -127,6 +128,8 @@ class TurfBzhSampleAuditTests(unittest.TestCase):
             self.assertEqual(report["timestamped_odds"]["pre_off_snapshots_when_off_time_available"], 1)
             self.assertEqual(report["timestamped_odds"]["post_off_snapshots_when_off_time_available"], 1)
             self.assertEqual(report["timestamped_odds"]["runner_key_match_to_partants_pct"], 100.0)
+            self.assertEqual(report["trot_chronos_track_resolution"]["rows_with_resolved_track"], 2)
+            self.assertEqual(report["trot_chronos"]["runner_key_match_to_partants_pct"], 100.0)
 
     def test_same_race_code_at_two_hippodromes_is_kept_separate(self):
         with tempfile.TemporaryDirectory() as temp:
