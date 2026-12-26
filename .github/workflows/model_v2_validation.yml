@@ -2,11 +2,15 @@ name: Model V2 Validation
 
 on:
   workflow_dispatch:
+  pull_request:
+    branches:
+      - main
   push:
     branches:
       - main
       - v2-model-calibration
       - fix/mask-unknown-labels-during-v2-training
+      - research/fixed-2024-2025-train-2026-eval
     paths:
       - "src/model/**"
       - "tests/**"
@@ -35,6 +39,8 @@ jobs:
         run: python -m src.model.backtest
       - name: Walk-forward order backtest
         run: python -m src.model.order_backtest
+      - name: Fixed 2024-2025 train / 2026+ holdout backtest
+        run: python -m src.model.fixed_period_backtest
       - name: Verify baseline report
         run: |
           python - <<'PY'
