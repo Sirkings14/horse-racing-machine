@@ -53,10 +53,17 @@ def row_to_features(row: Dict[str, Any]) -> List[float]:
     ]
 
 
-def build_matrix(rows: Sequence[Dict[str, Any]]) -> np.ndarray:
+def build_matrix(rows: Sequence[Dict[str, Any]], feature_names: Sequence[str] | None = None) -> np.ndarray:
+    selected = list(FEATURE_NAMES if feature_names is None else feature_names)
+    unknown = sorted(set(selected) - set(FEATURE_NAMES))
+    if unknown:
+        raise ValueError(f"Unsupported feature names: {unknown}")
+    if len(selected) != len(set(selected)):
+        raise ValueError("Feature names must be unique.")
     if not rows:
-        return np.empty((0, len(FEATURE_NAMES)), dtype=float)
-    return np.asarray([row_to_features(row) for row in rows], dtype=float)
+        return np.empty((0, len(selected)), dtype=float)
+    indices = [FEATURE_NAMES.index(name) for name in selected]
+    return np.asarray([[row_to_features(row)[index] for index in indices] for row in rows], dtype=float)
 
 
 def standardize_fit(x: np.ndarray) -> Tuple[np.ndarray, np.ndarray, np.ndarray]:
