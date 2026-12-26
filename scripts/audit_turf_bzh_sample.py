@@ -266,11 +266,23 @@ def audit_sample_zip(
     chrono_times = 0
     chrono_join_keys: set[tuple[str, str, str, str]] = set()
     chrono_malformed = 0
+    chrono_track_resolved_rows = 0
+    chrono_track_unresolved_rows = 0
     if chrono_fields_ok:
         for row in chronos:
             race_date = _race_date(row, ccols, chronos_member)
             course = _row_value(row, ccols, "course").upper()
-            track = _row_value(row, ccols, "track").upper()
+            raw_track = _row_value(row, ccols, "track").upper()
+            candidate_tracks = tracks_by_day_course.get((race_date, course), set())
+            if raw_track in candidate_tracks:
+                track = raw_track
+                chrono_track_resolved_rows += 1
+            elif len(candidate_tracks) == 1:
+                track = next(iter(candidate_tracks))
+                chrono_track_resolved_rows += 1
+            else:
+                track = ""
+                chrono_track_unresolved_rows += 1
             runner = _row_value(row, ccols, "runner")
             discipline = _row_value(row, ccols, "discipline").casefold()
             if race_date and course and track and runner:
@@ -430,6 +442,11 @@ def audit_sample_zip(
             "rows": len(partants),
             "unique_races": len(partant_races),
             "unique_runners": sum(len(runners) for runners in declared_fields.values()),
+        },
+        "trot_chronos_track_resolution": {
+            "rows_with_resolved_track": chrono_track_resolved_rows,
+            "rows_with_unresolved_track": chrono_track_unresolved_rows,
+            "resolution_rule": "Use exact declared venue when it matches; otherwise use the sole declared venue for the same date and course code. Leave ambiguous keys unresolved.",
         },
         "trot_chronos": {
             "rows": len(chronos),
