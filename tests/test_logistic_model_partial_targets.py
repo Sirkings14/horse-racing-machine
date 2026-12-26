@@ -4,6 +4,7 @@ import unittest
 
 import numpy as np
 
+from src.model.feature_engineering import FEATURE_NAMES, build_matrix
 from src.model.logistic_model import fit_top3_model, known_binary_targets
 
 
@@ -35,6 +36,20 @@ class LogisticModelPartialTargetTests(unittest.TestCase):
         self.assertAlmostEqual(baseline.intercept, with_unknowns.intercept)
         self.assertTrue(np.allclose(baseline.coefficients, with_unknowns.coefficients))
         self.assertAlmostEqual(baseline.positive_weight, with_unknowns.positive_weight)
+
+    def test_selected_feature_subset_is_used_for_training_and_prediction(self):
+        selected = ["form_score", "class_score", "distance_score"]
+        model = fit_top3_model(self.known_rows, epochs=8, feature_names=selected)
+        self.assertEqual(model.feature_names, selected)
+        self.assertEqual(len(model.coefficients), len(selected))
+        self.assertEqual(build_matrix(self.known_rows, selected).shape, (4, 3))
+        self.assertEqual(model.predict_proba(self.known_rows).shape, (4,))
+
+    def test_feature_subset_rejects_unknown_or_duplicate_names(self):
+        with self.assertRaisesRegex(ValueError, "Unsupported feature names"):
+            build_matrix(self.known_rows, ["not_a_real_feature"])
+        with self.assertRaisesRegex(ValueError, "must be unique"):
+            build_matrix(self.known_rows, ["form_score", "form_score"])
 
     def test_training_fails_closed_when_no_known_binary_labels_exist(self):
         rows = [{"horse_number": 1, "top5": None}, {"horse_number": 2, "top5": ""}]
