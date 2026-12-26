@@ -46,6 +46,78 @@ def partition_rows(rows: list[dict[str, Any]]) -> tuple[dict[str, list[dict[str,
     return dict(train), dict(evaluation)
 
 
+
+def _segment_labels(race_key: str, race_rows: list[dict[str, Any]]) -> dict[str, str]:
+    """Build coarse, pre-race segment labels without using outcome fields."""
+    first = race_rows[0] if race_rows else {}
+    try:
+        distance = float(first.get("distance") or 0)
+    except (TypeError, ValueError):
+        distance = 0.0
+    if distance <= 0:
+        distance_band = "unknown"
+    elif distance <= 1400:
+        distance_band = "sprint_<=1400m"
+    elif distance <= 2200:
+        distance_band = "middle_1401_2200m"
+    elif distance <= 3000:
+        distance_band = "long_2201_3000m"
+    else:
+        distance_band = "staying_>3000m"
+
+    field_size = len(race_rows)
+    if field_size <= 8:
+        field_band = "small_<=8"
+    elif field_size <= 12:
+        field_band = "medium_9_12"
+    else:
+        field_band = "large_>12"
+
+    race_type = str(first.get("race_type") or "unknown").strip().upper()
+    if not race_type:
+        race_type = "unknown"
+    return {
+        "field_size": field_band,
+        "distance": distance_band,
+        "race_type": race_type,
+    }
+
+
+def summarize_holdout_segments(race_results: list[dict[str, Any]], min_races: int = 10) -> dict[str, Any]:
+    """Paired model-vs-favorite diagnostics; small segments are explicitly withheld."""
+    grouped: dict[str, dict[str, list[dict[str, Any]]]] = defaultdict(lambda: defaultdict(list))
+    for result in race_results:
+        for dimension, label in (result.get("segments") or {}).items():
+            grouped[dimension][label].append(result)
+
+    summary: dict[str, Any] = {}
+    for dimension, labels in grouped.items():
+        summary[dimension] = {}
+        for label, races in sorted(labels.items()):
+            if len(races) < min_races:
+                summary[dimension][label] = {
+                    "status": "insufficient_segment_sample",
+                    "races": len(races),
+                    "minimum_races": min_races,
+                }
+                continue
+            model_top3 = sum(bool(r["winner_hit_at_3"]) for r in races) / len(races)
+            favorite_top3 = sum(bool(r["baselines"]["favorites"]["winner_hit_at_3"]) for r in races) / len(races)
+            model_coverage = sum(float(r["top3_coverage_by_top3"]) for r in races) / len(races)
+            favorite_coverage = sum(float(r["baselines"]["favorites"]["top3_coverage_by_top3"]) for r in races) / len(races)
+            summary[dimension][label] = {
+                "status": "scored",
+                "races": len(races),
+                "model_winner_hit_rate_at_3": round(model_top3, 4),
+                "favorites_winner_hit_rate_at_3": round(favorite_top3, 4),
+                "winner_hit_rate_at_3_delta_vs_favorites": round(model_top3 - favorite_top3, 4),
+                "model_top3_coverage": round(model_coverage, 4),
+                "favorites_top3_coverage": round(favorite_coverage, 4),
+                "top3_coverage_delta_vs_favorites": round(model_coverage - favorite_coverage, 4),
+            }
+    return summary
+
+
 def run_fixed_period_backtest(rows: list[dict[str, Any]]) -> dict[str, Any]:
     train_groups, eval_groups = partition_rows(rows)
     train_rows = [row for group in train_groups.values() for row in group]
@@ -115,6 +187,8 @@ def run_fixed_period_backtest(rows: list[dict[str, Any]]) -> dict[str, Any]:
         ranked = rank_rows(race_rows, probabilities)
         result = evaluate_race(ranked)
         result["race_key"] = race_key
+        result["segments"] = _segment_labels(race_key, race_rows)
+        result["baselines"] = {}
         model_predictions.append(result)
         model_probabilities.extend(float(row["predicted_probability"]) for row in ranked)
         calibration_labels.extend(int(row["top3"]) for row in ranked)
@@ -125,6 +199,12 @@ def run_fixed_period_backtest(rows: list[dict[str, Any]]) -> dict[str, Any]:
             baseline_totals[name]["winner_hit_at_3"] += int(baseline_result["winner_hit_at_3"])
             baseline_totals[name]["top3_coverage_by_top3"] += baseline_result["top3_coverage_by_top3"]
             baseline_totals[name]["top3_coverage_by_top5"] += baseline_result["top3_coverage_by_top5"]
+            model_predictions[-1]["baselines"][name] = {
+                "winner_hit_at_1": baseline_result["winner_hit_at_1"],
+                "winner_hit_at_3": baseline_result["winner_hit_at_3"],
+                "top3_coverage_by_top3": baseline_result["top3_coverage_by_top3"],
+                "top3_coverage_by_top5": baseline_result["top3_coverage_by_top5"],
+            }
 
     count = len(model_predictions)
     coverage3 = sum(item["top3_coverage_by_top3"] for item in model_predictions)
@@ -148,6 +228,8 @@ def run_fixed_period_backtest(rows: list[dict[str, Any]]) -> dict[str, Any]:
         for name, totals in baseline_totals.items()
     }
     report["calibration"] = calibration
+    report["segment_diagnostics"] = summarize_holdout_segments(model_predictions)
+    report["segment_minimum_races"] = 10
     report["race_results"] = model_predictions
     report["interpretation"] = (
         "Research-only fixed holdout. Model is trained exclusively on 2024-2025 rows and evaluated on 2026 onward. "
