@@ -39,7 +39,7 @@ def _bootstrap_mean(values,seed=17,iterations=1000):
     means.sort()
     return {"mean":round(sum(values)/n,6),"lower":round(means[int(0.025*iterations)],6),"upper":round(means[int(0.975*iterations)-1],6)}
 
-def run(rows:list[dict[str,Any]],min_train_races:int=100,refit_every_days:int=365,max_train_rows:int=25000,epochs:int=20,max_eval_races:int=3000)->dict[str,Any]:
+def run(rows:list[dict[str,Any]],min_train_races:int=100,refit_every_days:int=365,max_train_rows:int=25000,epochs:int=20,max_eval_races:int=3000,feature_names:list[str]|None=None)->dict[str,Any]:
     rows=_valid_rows(rows)
     history_rows = load_program_history(exclude_on_or_after=str(max((r.get("date") or "") for r in rows))[:10]) if rows else []
     profiled = rows if rows and "history_starts" in rows[0] else build_walk_forward_profiles(history_rows + rows)
@@ -65,10 +65,10 @@ def run(rows:list[dict[str,Any]],min_train_races:int=100,refit_every_days:int=36
                 train = train[-max_train_rows:]
             models={}
             try:
-                models["winner"]=fit_v3_model(train,target_field="won",epochs=epochs)
-                models["top3"]=fit_v3_model(train,target_field="top3",epochs=epochs)
+                models["winner"]=fit_v3_model(train,target_field="won",epochs=epochs,feature_names=feature_names)
+                models["top3"]=fit_v3_model(train,target_field="top3",epochs=epochs,feature_names=feature_names)
                 try:
-                    models["top5"]=fit_v3_model(train,target_field="top5",epochs=epochs)
+                    models["top5"]=fit_v3_model(train,target_field="top5",epochs=epochs,feature_names=feature_names)
                 except ValueError:
                     # LONAB often publishes only top-3 arrivals; reuse top3 head.
                     models["top5"]=fit_v3_model(train,target_field="top3",epochs=epochs)
@@ -138,6 +138,7 @@ def run(rows:list[dict[str,Any]],min_train_races:int=100,refit_every_days:int=36
 
     report={
         "method":"walk_forward_v4_race_relative_no_press",
+        "feature_names": list(feature_names) if feature_names is not None else None,
         "refit_every_days":refit_every_days,
         "dataset_races":len(keys),
         "evaluated_races":n,
