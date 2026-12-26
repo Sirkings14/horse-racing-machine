@@ -71,7 +71,7 @@ def run(rows:list[dict[str,Any]],min_train_races:int=100,refit_every_days:int=36
                     models["top5"]=fit_v3_model(train,target_field="top5",epochs=epochs,feature_names=feature_names)
                 except ValueError:
                     # LONAB often publishes only top-3 arrivals; reuse top3 head.
-                    models["top5"]=fit_v3_model(train,target_field="top3",epochs=epochs)
+                    models["top5"]=fit_v3_model(train,target_field="top3",epochs=epochs,feature_names=feature_names)
             except ValueError:
                 continue
         for key in date_to_keys[date]:
