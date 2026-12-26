@@ -12,6 +12,7 @@ from src.model.backtest import (
     evaluate_race,
     rank_rows,
 )
+from src.model.feature_engineering import FEATURE_NAMES
 from src.model.logistic_model import fit_top3_model, known_binary_targets
 
 BASE_DIR = Path(__file__).resolve().parents[2]
@@ -138,6 +139,45 @@ def summarize_holdout_segments(race_results: list[dict[str, Any]], min_races: in
     return summary
 
 
+
+def _score_model_on_holdout(
+    model: Any,
+    eligible_eval: list[tuple[str, list[dict[str, Any]]]],
+) -> tuple[dict[str, float], list[dict[str, Any]]]:
+    """Score a model on the exact same complete holdout races."""
+    probabilities_all: list[float] = []
+    labels_all: list[int] = []
+    results: list[dict[str, Any]] = []
+    for race_key, race_rows in eligible_eval:
+        ranked = rank_rows(race_rows, model.predict_proba(race_rows))
+        result = evaluate_race(ranked)
+        results.append({
+            "race_key": race_key,
+            "winner_hit_at_1": int(result["winner_hit_at_1"]),
+            "winner_hit_at_3": int(result["winner_hit_at_3"]),
+            "top3_coverage_by_top3": float(result["top3_coverage_by_top3"]),
+            "top3_coverage_by_top5": float(result["top3_coverage_by_top5"]),
+        })
+        probabilities_all.extend(float(row["predicted_probability"]) for row in ranked)
+        labels_all.extend(int(row["top3"]) for row in ranked)
+    count = len(results)
+    calibration = binary_calibration_metrics(probabilities_all, labels_all)
+    metrics = {
+        "winner_hit_rate_at_1": round(sum(r["winner_hit_at_1"] for r in results) / count, 4),
+        "winner_hit_rate_at_3": round(sum(r["winner_hit_at_3"] for r in results) / count, 4),
+        "average_actual_top3_covered_by_predicted_top3": round(
+            sum(r["top3_coverage_by_top3"] for r in results) / count, 4
+        ),
+        "average_actual_top3_covered_by_predicted_top5": round(
+            sum(r["top3_coverage_by_top5"] for r in results) / count, 4
+        ),
+        "brier_score_top3": calibration["brier_score"],
+        "log_loss_top3": calibration["log_loss"],
+        "expected_calibration_error_top3": calibration["ece"],
+    }
+    return metrics, results
+
+
 def run_fixed_period_backtest(rows: list[dict[str, Any]]) -> dict[str, Any]:
     train_groups, eval_groups = partition_rows(rows)
     train_rows = [row for group in train_groups.values() for row in group]
@@ -248,6 +288,44 @@ def run_fixed_period_backtest(rows: list[dict[str, Any]]) -> dict[str, Any]:
         for name, totals in baseline_totals.items()
     }
     report["calibration"] = calibration
+
+    # Paired feature ablation: same 2024-2025 training period, same eligible
+    # 2026+ holdout races, and identical labels. Only favorites_score is removed.
+    independent_features = [name for name in FEATURE_NAMES if name != "favorites_score"]
+    without_favorites_model = fit_top3_model(train_rows, feature_names=independent_features)
+    without_favorites_metrics, without_favorites_results = _score_model_on_holdout(
+        without_favorites_model, eligible_eval
+    )
+    ablation_metric_keys = (
+        "winner_hit_rate_at_1",
+        "winner_hit_rate_at_3",
+        "average_actual_top3_covered_by_predicted_top3",
+        "average_actual_top3_covered_by_predicted_top5",
+        "brier_score_top3",
+        "log_loss_top3",
+        "expected_calibration_error_top3",
+    )
+    report["feature_ablation"] = {
+        "status": "scored",
+        "training_period": "2024-01-01_to_2025-12-31",
+        "evaluation_period": "2026-01-01_onward",
+        "holdout_races": len(eligible_eval),
+        "removed_features": ["favorites_score"],
+        "all_features": report["metrics"],
+        "without_market_favorites_feature": without_favorites_metrics,
+        "delta_without_market_favorites_minus_all_features": {
+            key: round(without_favorites_metrics[key] - report["metrics"][key], 4)
+            for key in ablation_metric_keys
+        },
+        "favorites_rank_baseline": report["baseline_metrics"]["favorites"],
+        "paired_race_keys_match": [r["race_key"] for r in model_predictions]
+            == [r["race_key"] for r in without_favorites_results],
+        "interpretation": (
+            "Research-only ablation. Positive ranking-metric deltas favour the no-favorites model; "
+            "negative Brier/log-loss/ECE deltas favour it. This measures incremental predictive "
+            "contribution, not betting profitability or market edge."
+        ),
+    }
     report["segment_diagnostics"] = summarize_holdout_segments(model_predictions)
     report["segment_minimum_races"] = 10
     report["race_results"] = model_predictions
