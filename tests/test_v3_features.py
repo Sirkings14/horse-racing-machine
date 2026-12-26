@@ -81,3 +81,31 @@ def test_program_history_loader_excludes_cutoff_and_has_no_targets(tmp_path, mon
     assert all(r["_program_only_history"] is True for r in rows)
     assert all("won" not in r and "finish_position" not in r for r in rows)
     assert program_history.load_program_history("2026-01-01")==[]
+
+
+
+def test_v3_feature_subset_preserves_requested_order_and_model_schema():
+    from src.model.v3_model import fit_v3_model
+
+    rows = [
+        {"horse_name": "A", "history_win_rate": 0.8, "history_top3_rate": 0.8, "won": 1, "top3": 1},
+        {"horse_name": "B", "history_win_rate": 0.2, "history_top3_rate": 0.2, "won": 0, "top3": 0},
+        {"horse_name": "C", "history_win_rate": 0.5, "history_top3_rate": 0.5, "won": 0, "top3": 1},
+        {"horse_name": "D", "history_win_rate": 0.1, "history_top3_rate": 0.1, "won": 0, "top3": 0},
+    ]
+    selected = ["trainer_top3_relative", "history_win_rate", "jockey_top3_rate"]
+    matrix = build_v3_matrix(rows, selected)
+    assert matrix.shape == (4, 3)
+    model = fit_v3_model(rows, target_field="won", epochs=2, feature_names=selected)
+    assert model.feature_names == selected
+    assert model.predict_proba(rows).shape == (4,)
+
+
+def test_v3_feature_subset_rejects_unknown_and_duplicate_names():
+    import pytest
+
+    rows = [{"horse_name": "A"}]
+    with pytest.raises(ValueError, match="Unknown V3 features"):
+        build_v3_matrix(rows, ["not_a_real_feature"])
+    with pytest.raises(ValueError, match="unique"):
+        build_v3_matrix(rows, ["history_win_rate", "history_win_rate"])
