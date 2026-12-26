@@ -24,7 +24,11 @@ class LogisticModel:
     l2: float = 1.0
 
     def predict_weighted_proba(self, rows: Sequence[Dict[str, Any]]) -> np.ndarray:
-        matrix = build_matrix(rows, self.feature_names)
+        # Older serialized/test models may omit feature_names while still
+        # carrying the original full nine-feature statistics. Preserve that
+        # legacy behavior; newly trained models always persist their schema.
+        selected_features = self.feature_names or FEATURE_NAMES
+        matrix = build_matrix(rows, selected_features)
         if len(matrix) == 0:
             return np.empty(0, dtype=float)
         x = standardize_apply(
