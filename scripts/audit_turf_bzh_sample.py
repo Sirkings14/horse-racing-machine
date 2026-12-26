@@ -40,7 +40,7 @@ ALIASES = {
     "operator": ("operateur", "operator", "source_cote"),
     "mass": ("masse", "pool", "origine_masse"),
     "final": ("finale", "is_final", "cote_finale"),
-    "off_time": ("heure_depart", "depart", "heure_off", "off_time", "horaire_depart"),
+    "off_time": ("heure_depart", "depart", "heure_off", "off_time", "horaire_depart", "heure"),
     "discipline": ("discipline", "gait", "specialite"),
     "reduction": ("reduction_s", "reduction", "km_time_seconds"),
     "total_time": ("temps_s", "temps", "finish_time_s"),
@@ -228,7 +228,8 @@ def audit_sample_zip(
 
     partant_fields_ok = all(pcols.get(key) for key in ("date", "course", "track", "runner"))
     chrono_fields_ok = all(ccols.get(key) for key in ("date", "course", "track", "runner", "discipline"))
-    odds_fields_ok = all(ocols.get(key) for key in ("date", "course", "track", "runner", "timestamp", "odds"))
+    odds_core_fields_ok = all(ocols.get(key) for key in ("date", "course", "runner", "timestamp", "odds"))
+    odds_track_column_present = bool(ocols.get("track"))
 
     declared_fields: dict[tuple[str, str, str], set[str]] = defaultdict(set)
     scheduled_off: dict[tuple[str, str, str], datetime] = {}
@@ -245,6 +246,18 @@ def audit_sample_zip(
             off_time = _parse_local_datetime(_row_value(row, pcols, "off_time"), race_date)
             if off_time is not None:
                 scheduled_off[race_key] = off_time
+
+    tracks_by_day_course: dict[tuple[str, str], set[str]] = defaultdict(set)
+    for race_date, course, track in partant_races:
+        tracks_by_day_course[(race_date, course)].add(track)
+    ambiguous_odds_race_keys = {
+        key for key, tracks in tracks_by_day_course.items() if len(tracks) != 1
+    }
+    odds_fields_ok = odds_core_fields_ok and (
+        odds_track_column_present or bool(tracks_by_day_course)
+    )
+    odds_track_resolved_rows = 0
+    odds_track_unresolved_rows = 0
 
     chrono_gaits: Counter[str] = Counter()
     chrono_incidents: Counter[str] = Counter()
@@ -296,6 +309,15 @@ def audit_sample_zip(
             race_date = _race_date(row, ocols, odds_member)
             course = _row_value(row, ocols, "course").upper()
             track = _row_value(row, ocols, "track").upper()
+            if not track and race_date and course:
+                candidate_tracks = tracks_by_day_course.get((race_date, course), set())
+                if len(candidate_tracks) == 1:
+                    track = next(iter(candidate_tracks))
+                    odds_track_resolved_rows += 1
+                else:
+                    odds_track_unresolved_rows += 1
+            elif track:
+                odds_track_resolved_rows += 1
             runner = _row_value(row, ocols, "runner")
             raw_time = _row_value(row, ocols, "timestamp")
             timestamp = _parse_local_datetime(raw_time, race_date)
@@ -419,6 +441,13 @@ def audit_sample_zip(
             "malformed_reduction_rows": chrono_malformed,
             "runner_key_match_to_partants_pct": chrono_runner_match_rate,
         },
+        "odds_track_resolution": {
+            "track_column_present_in_combined_odds_csv": odds_track_column_present,
+            "rows_with_resolved_track": odds_track_resolved_rows,
+            "rows_with_unresolved_track": odds_track_unresolved_rows,
+            "ambiguous_date_course_keys": len(ambiguous_odds_race_keys),
+            "resolution_rule": "Use the unique declared partants hippodrome for the same date and course code; leave ambiguous keys unresolved.",
+        },
         "timestamped_odds": {
             "rows": len(odds_rows),
             "valid_race_runner_timestamp_rows": odds_timestamp_valid,
@@ -450,6 +479,7 @@ def audit_sample_zip(
             "The sample spans seven days and is not a multi-year backtest.",
             "The chronos are post-race trot results, not intermediate sectional splits or in-running positions.",
             "The documented sample is for personal evaluation only; commercial use and redistribution are prohibited.",
+            "The combined cotes_historique.csv may omit hippodrome; track is resolved only when date plus course code maps to exactly one declared partants venue. Ambiguous keys are excluded from joins.",
             "Odds observations have variable collection intervals; use their timestamps rather than assuming a fixed five-minute cadence.",
             "The sample's final-price flags and scheduled off times must be validated before labeling any quote pre-off or final.",
         ],
