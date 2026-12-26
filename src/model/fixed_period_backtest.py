@@ -1,0 +1,178 @@
+from __future__ import annotations
+
+import json
+from collections import defaultdict
+from datetime import date
+from pathlib import Path
+from typing import Any
+
+from src.model.backtest import (
+    baseline_rank,
+    binary_calibration_metrics,
+    evaluate_race,
+    rank_rows,
+)
+from src.model.logistic_model import fit_top3_model, known_binary_targets
+
+BASE_DIR = Path(__file__).resolve().parents[2]
+DATASET_FILE = BASE_DIR / "data" / "dataset" / "training_dataset_clean.json"
+OUTPUT_FILE = BASE_DIR / "data" / "model" / "fixed_2024_2025_train_2026_eval_report.json"
+TRAIN_START = date(2024, 1, 1)
+TRAIN_END = date(2025, 12, 31)
+EVAL_START = date(2026, 1, 1)
+MIN_TRAIN_RACES = 20
+
+
+def _race_date(race_key: str) -> date | None:
+    try:
+        return date.fromisoformat(race_key.split("|", 1)[0])
+    except (ValueError, IndexError):
+        return None
+
+
+def partition_rows(rows: list[dict[str, Any]]) -> tuple[dict[str, list[dict[str, Any]]], dict[str, list[dict[str, Any]]]]:
+    """Create a strict fixed-period split; no evaluation race can enter training."""
+    train: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    evaluation: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for row in rows:
+        race_key = str(row.get("race_key") or "")
+        race_day = _race_date(race_key)
+        if race_day is None:
+            continue
+        if TRAIN_START <= race_day <= TRAIN_END:
+            train[race_key].append(row)
+        elif race_day >= EVAL_START:
+            evaluation[race_key].append(row)
+    return dict(train), dict(evaluation)
+
+
+def run_fixed_period_backtest(rows: list[dict[str, Any]]) -> dict[str, Any]:
+    train_groups, eval_groups = partition_rows(rows)
+    train_rows = [row for group in train_groups.values() for row in group]
+    known_train_indices, known_train_labels = known_binary_targets(train_rows, "top3")
+    train_dates = sorted(_race_date(key) for key in train_groups if _race_date(key))
+    eval_dates = sorted(_race_date(key) for key in eval_groups if _race_date(key))
+
+    eligible_eval: list[tuple[str, list[dict[str, Any]]]] = []
+    excluded_incomplete = 0
+    for race_key in sorted(eval_groups):
+        race_rows = eval_groups[race_key]
+        _, labels = known_binary_targets(race_rows, "top3")
+        winners = sum(1 for row in race_rows if row.get("won") in (1, True, 1.0, "1"))
+        if len(labels) != len(race_rows) or winners != 1:
+            excluded_incomplete += 1
+            continue
+        eligible_eval.append((race_key, race_rows))
+
+    report: dict[str, Any] = {
+        "method": "fixed_2024_2025_train_2026_onward_holdout",
+        "train_period": {"start": TRAIN_START.isoformat(), "end": TRAIN_END.isoformat()},
+        "evaluation_period": {"start": EVAL_START.isoformat(), "end": None},
+        "training_races": len(train_groups),
+        "training_rows": len(train_rows),
+        "training_rows_with_known_top3_labels": len(known_train_indices),
+        "training_positive_top3_labels": sum(known_train_labels),
+        "evaluation_races_available": len(eval_groups),
+        "evaluation_races_scored": len(eligible_eval),
+        "evaluation_races_excluded_incomplete_labels": excluded_incomplete,
+        "training_date_range": [train_dates[0].isoformat(), train_dates[-1].isoformat()] if train_dates else None,
+        "evaluation_date_range": [eval_dates[0].isoformat(), eval_dates[-1].isoformat()] if eval_dates else None,
+        "leakage_checks": {
+            "training_max_date_at_or_before_2025_12_31": bool(train_dates) and max(train_dates) <= TRAIN_END,
+            "evaluation_min_date_on_or_after_2026_01_01": bool(eval_dates) and min(eval_dates) >= EVAL_START,
+            "race_keys_disjoint": not (set(train_groups) & set(eval_groups)),
+        },
+        "status": "insufficient_data",
+        "metrics": None,
+        "baseline_metrics": None,
+    }
+
+    if (
+        len(train_groups) < MIN_TRAIN_RACES
+        or len(known_train_indices) == 0
+        or len(eligible_eval) == 0
+        or not all(report["leakage_checks"].values())
+    ):
+        report["reason"] = "Need at least 20 training races in 2024-2025 and complete, later evaluation races; otherwise this split is not scored."
+        return report
+
+    try:
+        model = fit_top3_model(train_rows)
+    except ValueError as exc:
+        report["reason"] = f"Training refused: {exc}"
+        return report
+
+    model_predictions: list[dict[str, Any]] = []
+    model_probabilities: list[float] = []
+    calibration_labels: list[int] = []
+    baseline_totals = {
+        name: {"winner_hit_at_1": 0, "winner_hit_at_3": 0, "top3_coverage_by_top3": 0, "top3_coverage_by_top5": 0}
+        for name in ("favorites", "form")
+    }
+
+    for race_key, race_rows in eligible_eval:
+        probabilities = model.predict_proba(race_rows)
+        ranked = rank_rows(race_rows, probabilities)
+        result = evaluate_race(ranked)
+        result["race_key"] = race_key
+        model_predictions.append(result)
+        model_probabilities.extend(float(row["predicted_probability"]) for row in ranked)
+        calibration_labels.extend(int(row["top3"]) for row in ranked)
+
+        for field, name in (("favorites_rank", "favorites"), ("form_rank", "form")):
+            baseline_result = evaluate_race(baseline_rank(race_rows, field))
+            baseline_totals[name]["winner_hit_at_1"] += int(baseline_result["winner_hit_at_1"])
+            baseline_totals[name]["winner_hit_at_3"] += int(baseline_result["winner_hit_at_3"])
+            baseline_totals[name]["top3_coverage_by_top3"] += baseline_result["top3_coverage_by_top3"]
+            baseline_totals[name]["top3_coverage_by_top5"] += baseline_result["top3_coverage_by_top5"]
+
+    count = len(model_predictions)
+    coverage3 = sum(item["top3_coverage_by_top3"] for item in model_predictions)
+    coverage5 = sum(item["top3_coverage_by_top5"] for item in model_predictions)
+    winner1 = sum(item["winner_hit_at_1"] for item in model_predictions)
+    winner3 = sum(item["winner_hit_at_3"] for item in model_predictions)
+    calibration = binary_calibration_metrics(model_probabilities, calibration_labels)
+
+    report["status"] = "scored"
+    report["metrics"] = {
+        "winner_hit_rate_at_1": round(winner1 / count, 4),
+        "winner_hit_rate_at_3": round(winner3 / count, 4),
+        "average_actual_top3_covered_by_predicted_top3": round(coverage3 / count, 4),
+        "average_actual_top3_covered_by_predicted_top5": round(coverage5 / count, 4),
+        "brier_score_top3": calibration["brier_score"],
+        "log_loss_top3": calibration["log_loss"],
+        "expected_calibration_error_top3": calibration["ece"],
+    }
+    report["baseline_metrics"] = {
+        name: {key: round(value / count, 4) for key, value in totals.items()}
+        for name, totals in baseline_totals.items()
+    }
+    report["calibration"] = calibration
+    report["race_results"] = model_predictions
+    report["interpretation"] = (
+        "Research-only fixed holdout. Model is trained exclusively on 2024-2025 rows and evaluated on 2026 onward. "
+        "This does not establish market edge or profitability; market prices and payouts require separate verified evidence."
+    )
+    return report
+
+
+def main() -> None:
+    rows = json.loads(DATASET_FILE.read_text(encoding="utf-8"))
+    if not isinstance(rows, list):
+        raise ValueError("Clean training dataset must be a JSON list.")
+    report = run_fixed_period_backtest(rows)
+    OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT_FILE.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"Fixed-period backtest status: {report['status']}")
+    print(f"2024-2025 training races: {report['training_races']}")
+    print(f"2026+ evaluation races scored: {report['evaluation_races_scored']}")
+    if report["metrics"]:
+        for key, value in report["metrics"].items():
+            print(f"{key}: {value}")
+    else:
+        print(f"Reason: {report.get('reason')}")
+    print(f"Saved report: {OUTPUT_FILE}")
+
+
+if __name__ == "__main__":
+    main()
