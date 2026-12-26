@@ -73,13 +73,33 @@ def _segment_labels(race_key: str, race_rows: list[dict[str, Any]]) -> dict[str,
     else:
         field_band = "large_>12"
 
-    race_type = str(first.get("race_type") or "unknown").strip().upper()
-    if not race_type:
-        race_type = "unknown"
+    def top_three(field: str) -> set[int]:
+        ranked: list[tuple[int, int]] = []
+        for row in race_rows:
+            try:
+                rank = int(row.get(field))
+                horse_number = int(row.get("horse_number"))
+            except (TypeError, ValueError):
+                continue
+            if rank > 0:
+                ranked.append((rank, horse_number))
+        ranked.sort()
+        return {horse_number for _, horse_number in ranked[:3]}
+
+    favorite_top_three = top_three("favorites_rank")
+    form_top_three = top_three("form_rank")
+    if len(favorite_top_three) < 3 or len(form_top_three) < 3:
+        agreement_band = "unknown"
+    else:
+        overlap = len(favorite_top_three & form_top_three)
+        agreement_band = "high_2_or_3_shared" if overlap >= 2 else (
+            "partial_1_shared" if overlap == 1 else "none_shared"
+        )
+
     return {
         "field_size": field_band,
         "distance": distance_band,
-        "race_type": race_type,
+        "favorites_form_agreement": agreement_band,
     }
 
 
