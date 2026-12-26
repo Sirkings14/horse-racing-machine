@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T15:40:59.197538+00:00",
+  "updated_at": "2026-12-26T17:47:31.572593+00:00",
   "races": [
     {
       "race_key": "2026-09-13|PARISLONGCHAMP|3",
@@ -2115,10 +2115,10 @@
       "structured_file": "structured/2026-12-26_PARIS -VINCENNES_4.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-26T15:40:59.196993+00:00",
+      "discovered_at": "2026-12-26T17:47:31.572068+00:00",
       "result_status": "pending",
       "created_at": "2026-12-24T16:26:47.613134+00:00",
-      "updated_at": "2026-12-26T15:40:59.197512+00:00"
+      "updated_at": "2026-12-26T17:47:31.572570+00:00"
     },
     {
       "race_key": "2026-12-27|PARIS -VINCENNES|4",
@@ -2135,10 +2135,30 @@
       "structured_file": "structured/2026-12-27_PARIS -VINCENNES_4.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-26T15:40:59.053342+00:00",
+      "discovered_at": "2026-12-26T17:47:31.419490+00:00",
       "result_status": "pending",
       "created_at": "2026-12-25T17:58:56.846077+00:00",
-      "updated_at": "2026-12-26T15:40:59.053870+00:00"
+      "updated_at": "2026-12-26T17:47:31.419924+00:00"
+    },
+    {
+      "race_key": "2026-12-28|PAU|5",
+      "date": "2026-12-28",
+      "track": "PAU",
+      "race_number": 5,
+      "race_name": "PRIX TEKIDE",
+      "race_type": "STEEPLE-CHASE",
+      "distance": 3500,
+      "runners_count": 18,
+      "horse_count": 18,
+      "source_url": "https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_28-12-2026.pdf",
+      "source_file": "live_program_JH_PMUB_DU_28-12-2026_5e5c259731.pdf",
+      "structured_file": "structured/2026-12-28_PAU_5.json",
+      "status": "validated",
+      "prediction_status": "pending",
+      "discovered_at": "2026-12-26T17:47:31.233333+00:00",
+      "result_status": "pending",
+      "created_at": "2026-12-26T17:47:28.306577+00:00",
+      "updated_at": "2026-12-26T17:47:31.233808+00:00"
     }
   ]
 }

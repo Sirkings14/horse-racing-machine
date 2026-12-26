@@ -1487,6 +1487,25 @@
       "prediction_id": "2026-12-27|PARIS -VINCENNES|4|2026-12-25T17:59:29.158119+00:00",
       "model_version": "v4-evidence-no-press",
       "telegram_message_id": 307
+    },
+    "2026-12-28|PAU|5": {
+      "signature": {
+        "decision": "NO_BET",
+        "candidates_in_order": [
+          2,
+          9,
+          1,
+          3,
+          4
+        ],
+        "gate_reasons": [
+          "economic_validation_unavailable"
+        ]
+      },
+      "sent_at": "2026-12-26T17:47:35.310633+00:00",
+      "prediction_id": "2026-12-28|PAU|5|2026-12-26T17:47:34.890835+00:00",
+      "model_version": "v4-evidence-no-press",
+      "telegram_message_id": 308
     }
   }
 }
