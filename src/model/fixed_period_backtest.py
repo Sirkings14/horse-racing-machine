@@ -169,8 +169,15 @@ def main() -> None:
     if report["metrics"]:
         for key, value in report["metrics"].items():
             print(f"{key}: {value}")
+        print("Baseline comparison:")
+        for baseline_name, baseline_metrics in report["baseline_metrics"].items():
+            print(f"  {baseline_name}:")
+            for key, value in baseline_metrics.items():
+                print(f"    {key}: {value}")
+        print(f"Leakage checks: {report['leakage_checks']}")
     else:
         print(f"Reason: {report.get('reason')}")
+        print(f"Leakage checks: {report['leakage_checks']}")
     print(f"Saved report: {OUTPUT_FILE}")
 
 
