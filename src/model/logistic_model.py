@@ -24,7 +24,11 @@ class LogisticModel:
     l2: float = 1.0
 
     def predict_weighted_proba(self, rows: Sequence[Dict[str, Any]]) -> np.ndarray:
-        matrix = build_matrix(rows)
+        # Older serialized/test models may omit feature_names while still
+        # carrying the original full nine-feature statistics. Preserve that
+        # legacy behavior; newly trained models always persist their schema.
+        selected_features = self.feature_names or FEATURE_NAMES
+        matrix = build_matrix(rows, selected_features)
         if len(matrix) == 0:
             return np.empty(0, dtype=float)
         x = standardize_apply(
@@ -104,6 +108,7 @@ def fit_top3_model(
     epochs: int = 1200,
     learning_rate: float = 0.04,
     l2: float = 1.0,
+    feature_names: Sequence[str] | None = None,
 ) -> LogisticModel:
     if not rows:
         raise ValueError("Cannot train a model with no rows.")
@@ -115,7 +120,8 @@ def fit_top3_model(
     # Compute the feature statistics only on rows whose target is known.
     # Partial arrivals deliberately leave some Top-4/Top-5 labels unknown;
     # treating those None values as negatives would corrupt the model.
-    matrix = build_matrix(rows)[known_indices]
+    selected_features = list(FEATURE_NAMES if feature_names is None else feature_names)
+    matrix = build_matrix(rows, selected_features)[known_indices]
     target = np.asarray(known_labels, dtype=float)
 
     positive = float(target.sum())
@@ -144,7 +150,7 @@ def fit_top3_model(
         coefficients -= learning_rate * grad_coefficients
 
     return LogisticModel(
-        feature_names=list(FEATURE_NAMES),
+        feature_names=selected_features,
         mean=mean.tolist(),
         std=std.tolist(),
         intercept=intercept,
