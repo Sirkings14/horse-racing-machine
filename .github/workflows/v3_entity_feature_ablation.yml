@@ -2,6 +2,14 @@ name: V3 entity feature ablation
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/v3_entity_feature_ablation.yml"
+      - "scripts/run_v3_entity_feature_ablation.py"
+      - "src/model/v3_features.py"
+      - "src/model/v3_model.py"
+      - "src/model/v3_backtest.py"
 
 permissions:
   contents: read
