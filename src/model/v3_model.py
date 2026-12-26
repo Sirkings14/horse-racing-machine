@@ -49,22 +49,10 @@ class V3LogisticModel:
     calibration: dict | None = None
 
     def predict_proba(self, rows: Sequence[dict[str, Any]]) -> np.ndarray:
-        x = build_v3_matrix(rows)
+        x = build_v3_matrix(rows, self.feature_names)
         if len(x) == 0:
             return np.empty(0, dtype=float)
-        # Align matrix columns to this artifact's feature_names so an older
-        # production model (e.g. 36 features) still works after the feature
-        # vector is extended for challenger training.
-        from src.model.v3_features import FEATURE_NAMES as CURRENT_FEATURE_NAMES
-        if list(self.feature_names) != list(CURRENT_FEATURE_NAMES):
-            index = {name: i for i, name in enumerate(CURRENT_FEATURE_NAMES)}
-            cols = []
-            for name in self.feature_names:
-                if name in index:
-                    cols.append(x[:, index[name]])
-                else:
-                    cols.append(np.zeros(len(x), dtype=float))
-            x = np.column_stack(cols) if cols else np.zeros((len(x), 0), dtype=float)
+        # build_v3_matrix already returns columns in the artifact's exact schema.
         mean = np.asarray(self.mean, dtype=float)
         std = np.where(np.asarray(self.std, dtype=float) < 1e-9, 1.0, np.asarray(self.std, dtype=float))
         z = (x - mean) / std
@@ -109,9 +97,10 @@ def evaluation_labels_complete(rows: Sequence[dict[str, Any]], required_targets:
     return all(len(known_binary_targets(rows, target)[0]) == len(rows) for target in required_targets)
 
 
-def fit_v3_model(rows: Sequence[dict[str, Any]], target_field: str="top3", epochs: int=900, learning_rate: float=0.03, l2: float=1.5) -> V3LogisticModel:
+def fit_v3_model(rows: Sequence[dict[str, Any]], target_field: str="top3", epochs: int=900, learning_rate: float=0.03, l2: float=1.5, feature_names: Sequence[str] | None = None) -> V3LogisticModel:
     if not rows: raise ValueError("Cannot train V3 on empty rows.")
-    x_all=build_v3_matrix(rows)
+    selected_features = list(FEATURE_NAMES if feature_names is None else feature_names)
+    x_all=build_v3_matrix(rows, selected_features)
     known_indices, known_labels = known_binary_targets(rows, target_field)
     if not known_indices:
         raise ValueError(f"No known binary labels available for target {target_field}.")
@@ -127,4 +116,4 @@ def fit_v3_model(rows: Sequence[dict[str, Any]], target_field: str="top3", epoch
         error=(p-y)*weights
         intercept-=learning_rate*float(error.mean())
         coefficients-=learning_rate*((z.T@error)/len(y)+l2*coefficients/len(y))
-    return V3LogisticModel(list(FEATURE_NAMES),mean.tolist(),std.tolist(),intercept,coefficients.tolist(),negative/positive)
+    return V3LogisticModel(selected_features,mean.tolist(),std.tolist(),intercept,coefficients.tolist(),negative/positive)

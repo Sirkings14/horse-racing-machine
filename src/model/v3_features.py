@@ -124,9 +124,17 @@ def row_to_v3_features(row: dict[str, Any]) -> list[float]:
     return base + [0.0] * 12
 
 
-def build_v3_matrix(rows: Sequence[dict[str, Any]]) -> np.ndarray:
+def build_v3_matrix(rows: Sequence[dict[str, Any]], feature_names: Sequence[str] | None = None) -> np.ndarray:
+    names = list(FEATURE_NAMES if feature_names is None else feature_names)
+    if len(names) != len(set(names)):
+        raise ValueError("V3 feature names must be unique.")
+    unknown = sorted(set(names) - set(FEATURE_NAMES))
+    if unknown:
+        raise ValueError(f"Unknown V3 features: {unknown}")
     if not rows:
-        return np.empty((0, len(FEATURE_NAMES)), dtype=float)
+        return np.empty((0, len(names)), dtype=float)
     base = np.asarray([_base_features(r) for r in rows], dtype=float)
     rel = _relative(rows)
-    return np.concatenate([base, rel], axis=1)
+    matrix = np.concatenate([base, rel], axis=1)
+    indices = [FEATURE_NAMES.index(name) for name in names]
+    return matrix[:, indices]
