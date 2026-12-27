@@ -5,23 +5,23 @@
     "economic_validation_unavailable"
   ],
   "recent_verified_predictions": 50,
-  "recent_winner_hit_rate": 0.1,
-  "recent_winner_in_top3_rate": 0.24,
+  "recent_winner_hit_rate": 0.12,
+  "recent_winner_in_top3_rate": 0.26,
   "recent_order_engine_winner_hit_rate": 0.0,
   "recent_exact_top3_order_rate": 0.0,
   "recent_exact_top5_order_rate": 0.0,
   "recent_recommended_hit_average": 0.0,
   "engine_attribution": {
     "strength": {
-      "winner_hit_rate": 0.1,
-      "winner_in_top3_rate": 0.24,
-      "winner_in_top5_rate": 0.38,
-      "avg_actual_top3_covered_by_top3": 0.66,
-      "avg_actual_top3_covered_by_top5": 1.02,
-      "avg_actual_top5_covered_by_top5": 1.02,
+      "winner_hit_rate": 0.12,
+      "winner_in_top3_rate": 0.26,
+      "winner_in_top5_rate": 0.4,
+      "avg_actual_top3_covered_by_top3": 0.7,
+      "avg_actual_top3_covered_by_top5": 1.04,
+      "avg_actual_top5_covered_by_top5": 1.04,
       "exact_top3_order_rate": 0.0,
       "exact_top5_order_rate": 0.0,
-      "avg_top5_position_hits": 0.14
+      "avg_top5_position_hits": 0.18
     },
     "order": {
       "winner_hit_rate": 0.0,
@@ -35,15 +35,15 @@
       "avg_top5_position_hits": 0.0
     },
     "fused": {
-      "winner_hit_rate": 0.1,
-      "winner_in_top3_rate": 0.24,
-      "winner_in_top5_rate": 0.38,
-      "avg_actual_top3_covered_by_top3": 0.66,
-      "avg_actual_top3_covered_by_top5": 1.02,
-      "avg_actual_top5_covered_by_top5": 1.02,
+      "winner_hit_rate": 0.12,
+      "winner_in_top3_rate": 0.26,
+      "winner_in_top5_rate": 0.4,
+      "avg_actual_top3_covered_by_top3": 0.7,
+      "avg_actual_top3_covered_by_top5": 1.04,
+      "avg_actual_top5_covered_by_top5": 1.04,
       "exact_top3_order_rate": 0.0,
       "exact_top5_order_rate": 0.0,
-      "avg_top5_position_hits": 0.14
+      "avg_top5_position_hits": 0.18
     }
   },
   "order_walk_forward_pairwise_accuracy": 0.6013,
