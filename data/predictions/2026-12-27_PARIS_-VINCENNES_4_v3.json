@@ -1,8 +1,8 @@
 {
-  "prediction_id": "2026-12-27|PARIS -VINCENNES|4|2026-12-26T20:16:04.502394+00:00",
-  "generated_at": "2026-12-26T20:16:04.502406+00:00",
+  "prediction_id": "2026-12-27|PARIS -VINCENNES|4|2026-12-27T10:14:15.153239+00:00",
+  "generated_at": "2026-12-27T10:14:15.153250+00:00",
   "model_version": "v4-evidence-no-press",
-  "model_fingerprint": "4810c57ddfd311228583e095cae779d3baa6bb0ad9d5199987d1dcb054e7f38f",
+  "model_fingerprint": "88f73aea7e942fe6e21ddef165fcd06ca39485c9ae2619cf9844733c01fa5f6e",
   "source_program_fingerprint": "b08e14ab7db7e459128dead961d09f97f4b9db81472d03171199789c99a65123",
   "mode": "v5_market_opportunity_layer",
   "race_key": "2026-12-27|PARIS -VINCENNES|4",
@@ -323,10 +323,51 @@
   "race_opportunity": {
     "tier": "C",
     "model_quality_score": 44.43,
-    "market_edge_available": false,
-    "market_evidence_source": null,
-    "market_evidence_captured_at": null,
-    "value_candidates": [],
+    "market_edge_available": true,
+    "market_evidence_source": "PMU public live JSON (undocumented)",
+    "market_evidence_captured_at": "2026-12-27T10:03:54.251996+00:00",
+    "value_candidates": [
+      {
+        "horse_number": 16,
+        "observed_decimal_odds": 22.0,
+        "probability_winner": 0.1359,
+        "raw_model_probability_winner": 0.152805,
+        "implied_probability": 0.045455,
+        "edge": 0.090446
+      },
+      {
+        "horse_number": 7,
+        "observed_decimal_odds": 16.0,
+        "probability_winner": 0.136309,
+        "raw_model_probability_winner": 0.153266,
+        "implied_probability": 0.0625,
+        "edge": 0.073809
+      },
+      {
+        "horse_number": 15,
+        "observed_decimal_odds": 14.0,
+        "probability_winner": 0.145024,
+        "raw_model_probability_winner": 0.163064,
+        "implied_probability": 0.071429,
+        "edge": 0.073596
+      },
+      {
+        "horse_number": 4,
+        "observed_decimal_odds": 9.5,
+        "probability_winner": 0.142235,
+        "raw_model_probability_winner": 0.159929,
+        "implied_probability": 0.105263,
+        "edge": 0.036972
+      },
+      {
+        "horse_number": 5,
+        "observed_decimal_odds": 30.0,
+        "probability_winner": 0.032558,
+        "raw_model_probability_winner": 0.036608,
+        "implied_probability": 0.033333,
+        "edge": -0.000775
+      }
+    ],
     "top_candidate_margin": 0.004798,
     "top5_mean_top3_probability": 0.288321,
     "top5_mean_top5_probability": 0.458468,
@@ -335,7 +376,9 @@
     "reasons": [
       "tight_top_candidates",
       "elevated_model_disagreement",
-      "complete_pre_race_data"
+      "complete_pre_race_data",
+      "observed_market_prices_available",
+      "positive_model_market_edges_present"
     ],
     "policy": {
       "race_quality_is_not_profitability": true,
@@ -380,7 +423,7 @@
     ],
     "recent_verified_predictions": 50,
     "recent_winner_hit_rate": 0.1,
-    "recent_winner_in_top3_rate": 0.26,
+    "recent_winner_in_top3_rate": 0.24,
     "recent_order_engine_winner_hit_rate": 0.0,
     "recent_exact_top3_order_rate": 0.0,
     "recent_exact_top5_order_rate": 0.0,
@@ -388,11 +431,11 @@
     "engine_attribution": {
       "strength": {
         "winner_hit_rate": 0.1,
-        "winner_in_top3_rate": 0.26,
+        "winner_in_top3_rate": 0.24,
         "winner_in_top5_rate": 0.38,
         "avg_actual_top3_covered_by_top3": 0.66,
-        "avg_actual_top3_covered_by_top5": 1.0,
-        "avg_actual_top5_covered_by_top5": 1.0,
+        "avg_actual_top3_covered_by_top5": 1.02,
+        "avg_actual_top5_covered_by_top5": 1.02,
         "exact_top3_order_rate": 0.0,
         "exact_top5_order_rate": 0.0,
         "avg_top5_position_hits": 0.14
@@ -410,11 +453,11 @@
       },
       "fused": {
         "winner_hit_rate": 0.1,
-        "winner_in_top3_rate": 0.26,
+        "winner_in_top3_rate": 0.24,
         "winner_in_top5_rate": 0.38,
         "avg_actual_top3_covered_by_top3": 0.66,
-        "avg_actual_top3_covered_by_top5": 1.0,
-        "avg_actual_top5_covered_by_top5": 1.0,
+        "avg_actual_top3_covered_by_top5": 1.02,
+        "avg_actual_top5_covered_by_top5": 1.02,
         "exact_top3_order_rate": 0.0,
         "exact_top5_order_rate": 0.0,
         "avg_top5_position_hits": 0.14
