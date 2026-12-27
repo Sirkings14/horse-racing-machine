@@ -9,7 +9,8 @@ on:
       - "scripts/run_v3_entity_feature_ablation.py"
       - "src/model/v3_features.py"
       - "src/model/v3_model.py"
-      - "src/model/v3_backtest.py"\n      - "tests/test_v3_entity_feature_ablation.py"
+      - "src/model/v3_backtest.py"
+      - "tests/test_v3_entity_feature_ablation.py"
 
 permissions:
   contents: read
@@ -31,6 +32,7 @@ jobs:
             requirements.txt
             scripts
             src
+            tests
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -40,7 +42,9 @@ jobs:
           pip install -r requirements.txt
       - name: Build verified historical dataset
         run: python scripts/build_historical_dataset.py
-      - name: Run controlled entity feature ablation
+      - name: Run ablation regression tests
+        run: python -m unittest discover -s tests -p 'test_v3_entity_feature_ablation.py' -v
+      - name: Run controlled grouped feature ablation
         run: python scripts/run_v3_entity_feature_ablation.py
       - name: Upload ablation report
         uses: actions/upload-artifact@v4
