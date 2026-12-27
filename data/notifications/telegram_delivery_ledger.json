@@ -1492,8 +1492,8 @@
         "decision": "NO_BET",
         "candidates_in_order": [
           2,
-          9,
-          1,
+          16,
+          7,
           3,
           4
         ],
@@ -1501,10 +1501,10 @@
           "economic_validation_unavailable"
         ]
       },
-      "sent_at": "2026-12-26T17:47:35.310633+00:00",
-      "prediction_id": "2026-12-28|PAU|5|2026-12-26T17:47:34.890835+00:00",
+      "sent_at": "2026-12-27T14:43:34.995225+00:00",
+      "prediction_id": "2026-12-28|PAU|5|2026-12-27T14:43:34.494935+00:00",
       "model_version": "v4-evidence-no-press",
-      "telegram_message_id": 308
+      "telegram_message_id": 310
     }
   }
 }
