@@ -1,12 +1,16 @@
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parents[1]
+if str(BASE_DIR) not in sys.path:
+    sys.path.insert(0, str(BASE_DIR))
 
 from src.model.v3_features import FEATURE_NAMES
 from src.model.v3_backtest import run
 
-BASE_DIR = Path(__file__).resolve().parents[1]
 DATASET = BASE_DIR / "data" / "dataset" / "training_dataset_clean.json"
 OUTPUT = BASE_DIR / "data" / "evaluation" / "v3_entity_feature_ablation.json"
 
@@ -27,7 +31,7 @@ def main() -> None:
     trainer = {name for name in FEATURE_NAMES if name.startswith("trainer_")}
     horse_history = {
         name for name in FEATURE_NAMES
-        if name.startswith(("history_", "course_", "distance_"))
+        if name.startswith(("history_", "course_", "distance_", "recent_"))
         or name in {"days_since_last_run_norm", "experience_relative"}
     }
 
