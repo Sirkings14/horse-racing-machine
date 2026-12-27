@@ -142,16 +142,14 @@ def run(rows: Sequence[dict[str, Any]], max_train_rows: int = 25000,
     split = max(100, int(len(ordered) * 0.8))
     train_keys, holdout_keys = ordered[:split], ordered[split:]
     train_groups = [groups[k] for k in train_keys]
-    train: list[dict[str, Any]] = []
+    selected_train_groups: list[list[dict[str, Any]]] = []
+    selected_train_rows = 0
     for group in reversed(train_groups):
-        if train and len(train) >= max_train_rows:
+        if selected_train_groups and selected_train_rows + len(group) > max_train_rows:
             break
-        train[0:0] = group
-    train = train[-max_train_rows:]
-    # Retain complete chronological races after applying the row cap.
-    if train:
-        first_key = str(train[0].get("race_key"))
-        train = [r for r in train if str(r.get("race_key")) != first_key] if len(train) > max_train_rows else train
+        selected_train_groups.append(group)
+        selected_train_rows += len(group)
+    train = [row for group in reversed(selected_train_groups) for row in group]
     eval_keys = holdout_keys[-max_eval_races:]
     eval_groups = []
     for key in eval_keys:
