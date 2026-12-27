@@ -3,17 +3,21 @@ from __future__ import annotations
 import json
 import math
 import random
+import sys
 from collections import defaultdict
 from pathlib import Path
 from typing import Any, Sequence
 
 import numpy as np
 
+BASE_DIR = Path(__file__).resolve().parents[1]
+if str(BASE_DIR) not in sys.path:
+    sys.path.insert(0, str(BASE_DIR))
+
 from src.model.v3_features import FEATURE_NAMES, build_v3_matrix
 from src.model.v3_model import fit_v3_model
 from src.model.calibration import apply_sigmoid_calibrator
 
-BASE_DIR = Path(__file__).resolve().parents[1]
 DATASET = BASE_DIR / "data" / "dataset" / "training_dataset_clean.json"
 OUTPUT = BASE_DIR / "data" / "evaluation" / "v3_entity_signal_audit.json"
 ENTITY_FEATURES = {
