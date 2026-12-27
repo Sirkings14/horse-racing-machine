@@ -58,6 +58,14 @@ jobs:
           assert report["holdout_races"] > 0
           assert report["production_artifacts_modified"] is False
           assert report["betting_gate_modified"] is False
+          assert report["source_identity_coverage"]["jockey"]["present_rows"] > 0
+          assert report["source_identity_coverage"]["trainer"]["present_rows"] > 0
+          for entity in ("jockey", "trainer"):
+              assert any(
+                  report["feature_distribution_sample"][name]["unique_rounded_values"] > 1
+                  for name in report["permutation_importance"]["features"]
+                  if name.startswith(entity + "_")
+              ), f"No varying {entity} features reached the model matrix"
           assert set(report["permutation_importance"]["features"]) == {
               "jockey_starts_norm", "jockey_win_rate", "jockey_top3_rate",
               "jockey_recent_top3_rate", "trainer_starts_norm", "trainer_win_rate",
