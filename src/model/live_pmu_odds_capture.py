@@ -532,7 +532,11 @@ def build_snapshot(
         if quote is None:
             continue
         price, quote_time = quote
-        if quote_time and (quote_time > captured or quote_time > off_at):
+        # A response-capture timestamp alone cannot prove when an individual
+        # runner's quote became valid. Require the provider's own quote time.
+        if quote_time is None:
+            continue
+        if quote_time > captured or quote_time > off_at:
             # Ignore a quote whose explicit timestamp is after observation
             # or after scheduled off-time.
             continue
