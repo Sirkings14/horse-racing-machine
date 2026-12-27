@@ -1,0 +1,84 @@
+name: V3 entity signal audit
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/v3_entity_signal_audit.yml"
+      - "scripts/run_v3_entity_signal_audit.py"
+      - "tests/test_v3_entity_signal_audit.py"
+      - "src/model/v3_features.py"
+      - "src/model/v3_model.py"
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .github
+            data/matched
+            data/processed/programs
+            data/structured/programs
+            data/structured/results
+            data/rosters
+            requirements.txt
+            scripts
+            src
+            tests
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Build verified historical dataset
+        run: python scripts/build_historical_dataset.py
+      - name: Syntax check
+        run: python -m compileall -q src scripts
+      - name: Regression tests
+        run: python -m unittest tests.test_v3_entity_signal_audit -v
+      - name: Run chronological entity signal audit
+        run: python scripts/run_v3_entity_signal_audit.py
+      - name: Validate report safety and completeness
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          report = json.loads(Path("data/evaluation/v3_entity_signal_audit.json").read_text())
+          assert report["holdout_races"] > 0
+          assert report["production_artifacts_modified"] is False
+          assert report["betting_gate_modified"] is False
+          assert report["source_identity_coverage"]["jockey"]["present_rows"] > 0
+          assert report["source_identity_coverage"]["trainer"]["present_rows"] > 0
+          for entity in ("jockey", "trainer"):
+              assert any(
+                  report["feature_distribution_sample"][name]["unique_rounded_values"] > 1
+                  for name in report["permutation_importance"]["features"]
+                  if name.startswith(entity + "_")
+              ), f"No varying {entity} features reached the model matrix"
+          assert set(report["permutation_importance"]["features"]) == {
+              "jockey_starts_norm", "jockey_win_rate", "jockey_top3_rate",
+              "jockey_recent_top3_rate", "trainer_starts_norm", "trainer_win_rate",
+              "trainer_top3_rate", "trainer_recent_top3_rate",
+              "jockey_top3_relative", "trainer_top3_relative",
+          }
+          print("Entity audit report validated; production and betting gates untouched.")
+          PY
+      - name: Upload entity audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v3-entity-signal-audit
+          path: data/evaluation/v3_entity_signal_audit.json
+          if-no-files-found: warn
+          retention-days: 90
