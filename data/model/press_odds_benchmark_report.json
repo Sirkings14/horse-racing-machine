@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:14:08.832309+00:00",
+  "generated_at": "2026-12-27T13:34:00.586094+00:00",
   "status": "benchmark_available",
   "method": "out_of_sample_v4_scoring_on_stored_lonab_programs_vs_published_press_prices",
   "training_history_end_date": "2026-05-05",
@@ -27,7 +27,7 @@
         "total_return": 16.0,
         "profit": 11.0,
         "roi": 2.2,
-        "average_probability_edge": 0.0863,
+        "average_probability_edge": -0.0151,
         "maximum_drawdown_units": 0.0,
         "chronological": [
           {
@@ -36,31 +36,28 @@
               9,
               7,
               15,
-              8,
-              13
+              13,
+              8
             ],
             "profit": 11.0
           }
         ]
       },
       "value_filtered_accounting": {
-        "bets": 2,
-        "wins": 1,
-        "win_rate": 0.5,
-        "total_stake": 2.0,
-        "total_return": 16.0,
-        "profit": 14.0,
-        "roi": 7.0,
-        "average_probability_edge": 0.1122,
+        "bets": 0,
+        "wins": 0,
+        "win_rate": null,
+        "total_stake": 0.0,
+        "total_return": 0.0,
+        "profit": 0.0,
+        "roi": null,
+        "average_probability_edge": null,
         "maximum_drawdown_units": 0.0,
         "chronological": [
           {
             "race_key": "2026-11-15|AUTEUIL|6",
-            "selected": [
-              9,
-              7
-            ],
-            "profit": 14.0
+            "selected": [],
+            "profit": 0.0
           }
         ]
       }
@@ -71,13 +68,13 @@
       "priced_race_coverage": 1.0,
       "all_top5_accounting": {
         "bets": 215,
-        "wins": 25,
-        "win_rate": 0.1163,
+        "wins": 24,
+        "win_rate": 0.1116,
         "total_stake": 215.0,
-        "total_return": 566.0,
-        "profit": 351.0,
-        "roi": 1.6326,
-        "average_probability_edge": 0.055,
+        "total_return": 550.0,
+        "profit": 335.0,
+        "roi": 1.5581,
+        "average_probability_edge": -0.034,
         "maximum_drawdown_units": 20.0,
         "chronological": [
           {
@@ -96,8 +93,8 @@
             "selected": [
               14,
               11,
-              10,
               7,
+              10,
               9
             ],
             "profit": 73.0
@@ -131,7 +128,7 @@
               8,
               14,
               10,
-              12
+              4
             ],
             "profit": 22.0
           },
@@ -173,9 +170,9 @@
             "selected": [
               1,
               3,
-              16,
               11,
-              12
+              16,
+              4
             ],
             "profit": -5.0
           },
@@ -206,8 +203,8 @@
             "selected": [
               1,
               4,
-              8,
               7,
+              8,
               9
             ],
             "profit": -5.0
@@ -227,8 +224,8 @@
             "race_key": "2026-07-19|CHANTILLY|3",
             "selected": [
               7,
-              11,
               9,
+              11,
               2,
               5
             ],
@@ -251,8 +248,8 @@
               8,
               6,
               5,
-              10,
-              12
+              12,
+              3
             ],
             "profit": 2.0
           },
@@ -263,7 +260,7 @@
               8,
               13,
               6,
-              12
+              5
             ],
             "profit": 7.0
           },
@@ -271,20 +268,20 @@
             "race_key": "2026-08-31|SAINT-CLOUD|1",
             "selected": [
               2,
-              5,
               3,
+              5,
               4,
-              1
+              14
             ],
-            "profit": 11.0
+            "profit": -5.0
           },
           {
             "race_key": "2026-09-16|FEURS|1",
             "selected": [
               15,
+              4,
               5,
               14,
-              4,
               1
             ],
             "profit": -5.0
@@ -325,8 +322,8 @@
           {
             "race_key": "2026-10-07|ENGHIEN|1",
             "selected": [
-              4,
               5,
+              4,
               12,
               15,
               18
@@ -340,7 +337,7 @@
               2,
               9,
               6,
-              3
+              8
             ],
             "profit": -5.0
           },
@@ -362,7 +359,7 @@
               8,
               18,
               10,
-              1
+              3
             ],
             "profit": -5.0
           },
@@ -371,8 +368,8 @@
             "selected": [
               11,
               9,
-              2,
               3,
+              2,
               15
             ],
             "profit": 8.0
@@ -392,8 +389,8 @@
             "race_key": "2026-10-21|TOULOUSE|1",
             "selected": [
               3,
-              1,
               6,
+              1,
               4,
               13
             ],
@@ -405,8 +402,8 @@
               1,
               13,
               10,
-              4,
-              9
+              9,
+              4
             ],
             "profit": -5.0
           },
@@ -427,8 +424,8 @@
               4,
               3,
               5,
-              12,
-              8
+              8,
+              12
             ],
             "profit": -5.0
           },
@@ -447,8 +444,8 @@
             "race_key": "2026-11-03|PARIS-VINCENNES|1",
             "selected": [
               11,
-              5,
               14,
+              5,
               4,
               15
             ],
@@ -460,8 +457,8 @@
               9,
               7,
               15,
-              8,
-              13
+              13,
+              8
             ],
             "profit": 8.0
           },
@@ -505,7 +502,7 @@
               3,
               13,
               1,
-              17
+              11
             ],
             "profit": -5.0
           },
@@ -525,8 +522,8 @@
             "selected": [
               14,
               18,
-              12,
               2,
+              12,
               10
             ],
             "profit": 2.0
@@ -556,30 +553,25 @@
         ]
       },
       "value_filtered_accounting": {
-        "bets": 76,
-        "wins": 6,
-        "win_rate": 0.0789,
-        "total_stake": 76.0,
-        "total_return": 246.0,
-        "profit": 170.0,
-        "roi": 2.2368,
-        "average_probability_edge": 0.1062,
-        "maximum_drawdown_units": 22.0,
+        "bets": 0,
+        "wins": 0,
+        "win_rate": null,
+        "total_stake": 0.0,
+        "total_return": 0.0,
+        "profit": 0.0,
+        "roi": null,
+        "average_probability_edge": null,
+        "maximum_drawdown_units": 0.0,
         "chronological": [
           {
             "race_key": "2026-05-13|PARIS-VINCENNES|1",
-            "selected": [
-              12,
-              14
-            ],
-            "profit": 62.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-05-15|PARIS-VINCENNES NOCTURNE|4",
-            "selected": [
-              14
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-05-18|MARSEILLE-BORELY|4",
@@ -588,86 +580,53 @@
           },
           {
             "race_key": "2026-05-19|CHANTILLY|1",
-            "selected": [
-              4,
-              6,
-              12
-            ],
-            "profit": -3.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-05-29|PARIS-VINCENNES NOCTURNE|4",
-            "selected": [
-              9,
-              8
-            ],
-            "profit": 25.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-06-06|PARIS-VINCENNES|4",
-            "selected": [
-              4,
-              13,
-              12
-            ],
-            "profit": -3.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-06-07|PARISLONGCHAMP|3",
-            "selected": [
-              8
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-06-08|ANGERS EVENTARD|8",
-            "selected": [
-              10,
-              16
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-06-09|COMPIEGNE|8",
-            "selected": [
-              1,
-              16
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-06-14|CHANTILLY|4",
-            "selected": [
-              10,
-              11
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-06-27|ENGHIEN|2",
-            "selected": [
-              13,
-              12,
-              8,
-              15
-            ],
-            "profit": 96.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-06-28|SAINT-CLOUD|3",
-            "selected": [
-              4,
-              8
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-06-30|VICHY|5",
-            "selected": [
-              13,
-              10
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-07-19|CHANTILLY|3",
@@ -676,49 +635,33 @@
           },
           {
             "race_key": "2026-07-20|VICHY|8",
-            "selected": [
-              5
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-08-05|SAINT MALO|5",
-            "selected": [
-              8,
-              6
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-08-29|PARIS-VINCENNES|4",
-            "selected": [
-              9,
-              8,
-              13
-            ],
-            "profit": -3.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-08-31|SAINT-CLOUD|1",
-            "selected": [
-              2
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-09-16|FEURS|1",
-            "selected": [
-              15,
-              5
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-09-19|CHANTILLY|4",
-            "selected": [
-              5
-            ],
-            "profit": 21.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-09-20|PARIS-VINCENNES|4",
@@ -727,90 +670,58 @@
           },
           {
             "race_key": "2026-09-21|LA CAPELLE|1",
-            "selected": [
-              16
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-10-07|ENGHIEN|1",
-            "selected": [
-              4,
-              5
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-10-08|SAINT-CLOUD|1",
-            "selected": [
-              2
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-10-09|PARIS-VINCENNES NOCTURNE|4",
-            "selected": [
-              6
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-10-10|CAEN|4",
-            "selected": [
-              15
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-10-12|MARSEILLE-BORELY|4",
-            "selected": [
-              11
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-10-13|PARISLONGCHAMP|1",
-            "selected": [
-              7,
-              14,
-              4
-            ],
-            "profit": -3.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-10-21|TOULOUSE|1",
-            "selected": [
-              3,
-              6
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-10-29|PARIS-VINCENNES|1",
-            "selected": [
-              1,
-              13,
-              10
-            ],
-            "profit": -3.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-10-30|PARIS-VINCENNES NOCTURNE|5",
-            "selected": [
-              10,
-              6
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-10-31|DEAUVILLE-LA TOUQUES|3",
-            "selected": [
-              4,
-              3,
-              5,
-              12
-            ],
-            "profit": -4.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-11-02|FONTAINEBLEAU|3",
@@ -819,82 +730,53 @@
           },
           {
             "race_key": "2026-11-03|PARIS-VINCENNES|1",
-            "selected": [
-              14
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-11-15|AUTEUIL|6",
-            "selected": [
-              9,
-              7
-            ],
-            "profit": 11.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-11-19|SAINT-CLOUD|6",
-            "selected": [
-              12
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-11-20|PARIS-VINCENNES NOCTURNE|4",
-            "selected": [
-              9
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-11-22|PARIS-VINCENNES|4",
-            "selected": [
-              10,
-              9,
-              6
-            ],
-            "profit": -3.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-11-23|PARIS-VINCENNES|1",
-            "selected": [
-              14,
-              1
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-12-12|PARIS-VINCENNES|4",
-            "selected": [
-              5,
-              15,
-              4,
-              14
-            ],
-            "profit": 16.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-12-13|PARIS-VINCENNES|4",
-            "selected": [
-              14,
-              2
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-12-14|CHANTILLY|5",
-            "selected": [
-              6,
-              5
-            ],
-            "profit": -2.0
+            "selected": [],
+            "profit": 0.0
           },
           {
             "race_key": "2026-12-23|DEAUVILLE-LA TOUQUES|1",
-            "selected": [
-              10
-            ],
-            "profit": -1.0
+            "selected": [],
+            "profit": 0.0
           }
         ]
       }
@@ -981,42 +863,42 @@
         {
           "horse_number": 12,
           "horse_name": "LORD DELO",
-          "probability_winner": 0.141933,
-          "probability_top3": 0.302012,
-          "probability_top5": 0.473966,
-          "ensemble_score": 0.280078
+          "probability_winner": 0.036438,
+          "probability_top3": 0.155336,
+          "probability_top5": 0.30874,
+          "ensemble_score": 0.14354
         },
         {
           "horse_number": 14,
           "horse_name": "LUNELLA LEMAN",
-          "probability_winner": 0.120674,
-          "probability_top3": 0.284359,
-          "probability_top5": 0.458791,
-          "ensemble_score": 0.261687
+          "probability_winner": 0.032527,
+          "probability_top3": 0.148361,
+          "probability_top5": 0.300712,
+          "ensemble_score": 0.137376
         },
         {
           "horse_number": 11,
           "horse_name": "KEY OF LOVE",
-          "probability_winner": 0.118251,
-          "probability_top3": 0.28239,
-          "probability_top5": 0.456269,
-          "ensemble_score": 0.259474
+          "probability_winner": 0.032349,
+          "probability_top3": 0.148131,
+          "probability_top5": 0.29977,
+          "ensemble_score": 0.137038
         },
         {
           "horse_number": 8,
           "horse_name": "LUDIVINE",
-          "probability_winner": 0.101149,
-          "probability_top3": 0.262793,
-          "probability_top5": 0.436019,
-          "ensemble_score": 0.240573
+          "probability_winner": 0.028217,
+          "probability_top3": 0.137361,
+          "probability_top5": 0.284192,
+          "ensemble_score": 0.127584
         },
         {
           "horse_number": 6,
           "horse_name": "KEVIN PRINCE",
-          "probability_winner": 0.091481,
-          "probability_top3": 0.252636,
-          "probability_top5": 0.421278,
-          "ensemble_score": 0.229773
+          "probability_winner": 0.025596,
+          "probability_top3": 0.131695,
+          "probability_top5": 0.272729,
+          "ensemble_score": 0.121894
         }
       ]
     },
@@ -1092,42 +974,42 @@
         {
           "horse_number": 14,
           "horse_name": "COMES WITH AGE",
-          "probability_winner": 0.189853,
-          "probability_top3": 0.362002,
-          "probability_top5": 0.549957,
-          "ensemble_score": 0.338946
+          "probability_winner": 0.050802,
+          "probability_top3": 0.194447,
+          "probability_top5": 0.377732,
+          "ensemble_score": 0.179837
         },
         {
           "horse_number": 11,
           "horse_name": "INVICTUS DE NILREM",
-          "probability_winner": 0.095209,
-          "probability_top3": 0.259323,
-          "probability_top5": 0.431161,
-          "ensemble_score": 0.236058
-        },
-        {
-          "horse_number": 10,
-          "horse_name": "JAMAIS",
-          "probability_winner": 0.093173,
-          "probability_top3": 0.256233,
-          "probability_top5": 0.425036,
-          "ensemble_score": 0.232779
+          "probability_winner": 0.027642,
+          "probability_top3": 0.138707,
+          "probability_top5": 0.285094,
+          "ensemble_score": 0.128229
         },
         {
           "horse_number": 7,
           "horse_name": "HASHTAG SIMONI",
-          "probability_winner": 0.088028,
-          "probability_top3": 0.253292,
-          "probability_top5": 0.428391,
-          "ensemble_score": 0.230223
+          "probability_winner": 0.026158,
+          "probability_top3": 0.136244,
+          "probability_top5": 0.284289,
+          "ensemble_score": 0.126374
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "JAMAIS",
+          "probability_winner": 0.026975,
+          "probability_top3": 0.136695,
+          "probability_top5": 0.279864,
+          "ensemble_score": 0.12609
         },
         {
           "horse_number": 9,
           "horse_name": "MAX OCCAGNES",
-          "probability_winner": 0.088355,
-          "probability_top3": 0.253354,
-          "probability_top5": 0.422861,
-          "ensemble_score": 0.229393
+          "probability_winner": 0.025634,
+          "probability_top3": 0.134171,
+          "probability_top5": 0.276891,
+          "ensemble_score": 0.123873
         }
       ]
     },
@@ -1211,42 +1093,42 @@
         {
           "horse_number": 3,
           "horse_name": "STARNBERG",
-          "probability_winner": 0.140853,
-          "probability_top3": 0.306968,
-          "probability_top5": 0.481544,
-          "ensemble_score": 0.283531
+          "probability_winner": 0.03892,
+          "probability_top3": 0.164538,
+          "probability_top5": 0.322647,
+          "ensemble_score": 0.151382
         },
         {
           "horse_number": 1,
           "horse_name": "KOURPLUVIX",
-          "probability_winner": 0.127015,
-          "probability_top3": 0.296935,
-          "probability_top5": 0.471794,
-          "ensemble_score": 0.272311
+          "probability_winner": 0.035418,
+          "probability_top3": 0.158366,
+          "probability_top5": 0.314345,
+          "ensemble_score": 0.145704
         },
         {
           "horse_number": 15,
           "horse_name": "GO LOVE",
-          "probability_winner": 0.111397,
-          "probability_top3": 0.276926,
-          "probability_top5": 0.448614,
-          "ensemble_score": 0.253174
+          "probability_winner": 0.033231,
+          "probability_top3": 0.151555,
+          "probability_top5": 0.301706,
+          "ensemble_score": 0.139376
         },
         {
           "horse_number": 10,
           "horse_name": "MARCHEMALO",
-          "probability_winner": 0.089477,
-          "probability_top3": 0.254098,
-          "probability_top5": 0.422742,
-          "ensemble_score": 0.230109
+          "probability_winner": 0.027305,
+          "probability_top3": 0.138037,
+          "probability_top5": 0.280753,
+          "ensemble_score": 0.127024
         },
         {
           "horse_number": 2,
           "horse_name": "CAROMB",
-          "probability_winner": 0.081933,
-          "probability_top3": 0.25275,
-          "probability_top5": 0.431339,
-          "ensemble_score": 0.228488
+          "probability_winner": 0.025067,
+          "probability_top3": 0.136493,
+          "probability_top5": 0.286935,
+          "ensemble_score": 0.126607
         }
       ]
     },
@@ -1330,42 +1212,42 @@
         {
           "horse_number": 4,
           "horse_name": "BOTICELLI",
-          "probability_winner": 0.169101,
-          "probability_top3": 0.328978,
-          "probability_top5": 0.505338,
-          "ensemble_score": 0.307881
+          "probability_winner": 0.046009,
+          "probability_top3": 0.176334,
+          "probability_top5": 0.340886,
+          "ensemble_score": 0.162775
         },
         {
           "horse_number": 1,
           "horse_name": "ZELZARI",
-          "probability_winner": 0.143175,
-          "probability_top3": 0.312052,
-          "probability_top5": 0.490783,
-          "ensemble_score": 0.288445
+          "probability_winner": 0.039586,
+          "probability_top3": 0.167935,
+          "probability_top5": 0.331169,
+          "ensemble_score": 0.154787
         },
         {
           "horse_number": 6,
           "horse_name": "AL MAX",
-          "probability_winner": 0.133463,
-          "probability_top3": 0.303078,
-          "probability_top5": 0.481107,
-          "ensemble_score": 0.279108
+          "probability_winner": 0.03666,
+          "probability_top3": 0.160689,
+          "probability_top5": 0.320354,
+          "ensemble_score": 0.148321
         },
         {
           "horse_number": 12,
           "horse_name": "HUMAN EVOLUTION",
-          "probability_winner": 0.121051,
-          "probability_top3": 0.288113,
-          "probability_top5": 0.465886,
-          "ensemble_score": 0.264928
+          "probability_winner": 0.034933,
+          "probability_top3": 0.156445,
+          "probability_top5": 0.314032,
+          "ensemble_score": 0.144531
         },
         {
           "horse_number": 7,
           "horse_name": "SAUCEPOT",
-          "probability_winner": 0.116827,
-          "probability_top3": 0.285292,
-          "probability_top5": 0.45914,
-          "ensemble_score": 0.260965
+          "probability_winner": 0.031981,
+          "probability_top3": 0.148819,
+          "probability_top5": 0.300365,
+          "ensemble_score": 0.137367
         }
       ]
     },
@@ -1449,42 +1331,42 @@
         {
           "horse_number": 9,
           "horse_name": "IENISSE DE BARBRAY",
-          "probability_winner": 0.118393,
-          "probability_top3": 0.279465,
-          "probability_top5": 0.449188,
-          "ensemble_score": 0.256818
+          "probability_winner": 0.032677,
+          "probability_top3": 0.147043,
+          "probability_top5": 0.294563,
+          "ensemble_score": 0.13569
         },
         {
           "horse_number": 8,
           "horse_name": "IROISE DE MADKER",
-          "probability_winner": 0.117249,
-          "probability_top3": 0.279535,
-          "probability_top5": 0.449521,
-          "ensemble_score": 0.256539
+          "probability_winner": 0.032052,
+          "probability_top3": 0.146829,
+          "probability_top5": 0.294742,
+          "ensemble_score": 0.135411
         },
         {
           "horse_number": 14,
           "horse_name": "ILTON DE BELLANDE",
-          "probability_winner": 0.090227,
-          "probability_top3": 0.250377,
-          "probability_top5": 0.420204,
-          "ensemble_score": 0.228048
+          "probability_winner": 0.026299,
+          "probability_top3": 0.132967,
+          "probability_top5": 0.275371,
+          "ensemble_score": 0.123221
         },
         {
           "horse_number": 10,
           "horse_name": "IDOLE ELDE",
-          "probability_winner": 0.088651,
-          "probability_top3": 0.246809,
-          "probability_top5": 0.410874,
-          "ensemble_score": 0.224119
+          "probability_winner": 0.025454,
+          "probability_top3": 0.130041,
+          "probability_top5": 0.266789,
+          "ensemble_score": 0.119981
         },
         {
-          "horse_number": 12,
-          "horse_name": "GITANO JACK",
-          "probability_winner": 0.086204,
-          "probability_top3": 0.244688,
-          "probability_top5": 0.407151,
-          "ensemble_score": 0.221612
+          "horse_number": 4,
+          "horse_name": "ICARE DUNGY",
+          "probability_winner": 0.024756,
+          "probability_top3": 0.128882,
+          "probability_top5": 0.267145,
+          "ensemble_score": 0.119237
         }
       ]
     },
@@ -1560,42 +1442,42 @@
         {
           "horse_number": 4,
           "horse_name": "MANASLU",
-          "probability_winner": 0.165578,
-          "probability_top3": 0.332072,
-          "probability_top5": 0.515729,
-          "ensemble_score": 0.310101
+          "probability_winner": 0.042126,
+          "probability_top3": 0.171507,
+          "probability_top5": 0.342062,
+          "ensemble_score": 0.159305
         },
         {
           "horse_number": 13,
           "horse_name": "MAITRE JACQUES",
-          "probability_winner": 0.144568,
-          "probability_top3": 0.306687,
-          "probability_top5": 0.483869,
-          "ensemble_score": 0.285005
+          "probability_winner": 0.037394,
+          "probability_top3": 0.158319,
+          "probability_top5": 0.317481,
+          "ensemble_score": 0.146872
         },
         {
           "horse_number": 11,
           "horse_name": "MAGIC MAN",
-          "probability_winner": 0.130572,
-          "probability_top3": 0.299807,
-          "probability_top5": 0.480731,
-          "ensemble_score": 0.276467
+          "probability_winner": 0.034086,
+          "probability_top3": 0.154997,
+          "probability_top5": 0.315931,
+          "ensemble_score": 0.143864
         },
         {
           "horse_number": 12,
           "horse_name": "MAESTRO VRIE",
-          "probability_winner": 0.123554,
-          "probability_top3": 0.288436,
-          "probability_top5": 0.463717,
-          "ensemble_score": 0.265523
+          "probability_winner": 0.032496,
+          "probability_top3": 0.148735,
+          "probability_top5": 0.302223,
+          "ensemble_score": 0.137818
         },
         {
           "horse_number": 9,
           "horse_name": "MOUSTIK LA GOVELLE",
-          "probability_winner": 0.114094,
-          "probability_top3": 0.2828,
-          "probability_top5": 0.462306,
-          "ensemble_score": 0.259384
+          "probability_winner": 0.031201,
+          "probability_top3": 0.147958,
+          "probability_top5": 0.304293,
+          "ensemble_score": 0.137371
         }
       ]
     },
@@ -1679,42 +1561,42 @@
         {
           "horse_number": 8,
           "horse_name": "INTERACTIV",
-          "probability_winner": 0.172383,
-          "probability_top3": 0.345213,
-          "probability_top5": 0.531053,
-          "ensemble_score": 0.321566
+          "probability_winner": 0.047181,
+          "probability_top3": 0.185704,
+          "probability_top5": 0.362314,
+          "ensemble_score": 0.171591
         },
         {
           "horse_number": 2,
           "horse_name": "ALEM",
-          "probability_winner": 0.149041,
-          "probability_top3": 0.315847,
-          "probability_top5": 0.49373,
-          "ensemble_score": 0.292764
+          "probability_winner": 0.040945,
+          "probability_top3": 0.169648,
+          "probability_top5": 0.332828,
+          "ensemble_score": 0.156376
         },
         {
           "horse_number": 1,
           "horse_name": "TORTISAMBERT",
-          "probability_winner": 0.103313,
-          "probability_top3": 0.264994,
-          "probability_top5": 0.435975,
-          "ensemble_score": 0.242369
+          "probability_winner": 0.030261,
+          "probability_top3": 0.14325,
+          "probability_top5": 0.290237,
+          "ensemble_score": 0.132251
         },
         {
           "horse_number": 6,
           "horse_name": "TEN HORNS",
-          "probability_winner": 0.101963,
-          "probability_top3": 0.263676,
-          "probability_top5": 0.43381,
-          "ensemble_score": 0.240893
+          "probability_winner": 0.029708,
+          "probability_top3": 0.141851,
+          "probability_top5": 0.287613,
+          "ensemble_score": 0.130913
         },
         {
           "horse_number": 9,
           "horse_name": "TALENTUOSO",
-          "probability_winner": 0.092782,
-          "probability_top3": 0.25354,
-          "probability_top5": 0.421678,
-          "ensemble_score": 0.230718
+          "probability_winner": 0.027969,
+          "probability_top3": 0.137581,
+          "probability_top5": 0.280012,
+          "ensemble_score": 0.126883
         }
       ]
     },
@@ -1798,42 +1680,42 @@
         {
           "horse_number": 10,
           "horse_name": "BRITANIA",
-          "probability_winner": 0.172429,
-          "probability_top3": 0.331664,
-          "probability_top5": 0.507897,
-          "ensemble_score": 0.310753
+          "probability_winner": 0.045672,
+          "probability_top3": 0.175521,
+          "probability_top5": 0.340127,
+          "ensemble_score": 0.162126
         },
         {
           "horse_number": 6,
           "horse_name": "DARK SECRET",
-          "probability_winner": 0.141849,
-          "probability_top3": 0.311605,
-          "probability_top5": 0.491985,
-          "ensemble_score": 0.288001
+          "probability_winner": 0.038819,
+          "probability_top3": 0.165713,
+          "probability_top5": 0.329583,
+          "ensemble_score": 0.15315
         },
         {
           "horse_number": 16,
           "horse_name": "MR TEE",
-          "probability_winner": 0.136545,
-          "probability_top3": 0.299268,
-          "probability_top5": 0.466165,
-          "ensemble_score": 0.27559
+          "probability_winner": 0.035795,
+          "probability_top3": 0.154535,
+          "probability_top5": 0.302861,
+          "ensemble_score": 0.141901
         },
         {
           "horse_number": 9,
           "horse_name": "KING TREZY",
-          "probability_winner": 0.113697,
-          "probability_top3": 0.279258,
-          "probability_top5": 0.452162,
-          "ensemble_score": 0.255709
+          "probability_winner": 0.032358,
+          "probability_top3": 0.149418,
+          "probability_top5": 0.300244,
+          "ensemble_score": 0.137768
         },
         {
           "horse_number": 8,
           "horse_name": "MISTERWINNER",
-          "probability_winner": 0.112356,
-          "probability_top3": 0.276874,
-          "probability_top5": 0.447984,
-          "ensemble_score": 0.25335
+          "probability_winner": 0.031892,
+          "probability_top3": 0.147544,
+          "probability_top5": 0.296177,
+          "ensemble_score": 0.135968
         }
       ]
     },
@@ -1917,42 +1799,42 @@
         {
           "horse_number": 1,
           "horse_name": "BON VIVEUR",
-          "probability_winner": 0.191024,
-          "probability_top3": 0.351908,
-          "probability_top5": 0.530912,
-          "ensemble_score": 0.330946
+          "probability_winner": 0.051964,
+          "probability_top3": 0.190477,
+          "probability_top5": 0.362999,
+          "ensemble_score": 0.175652
         },
         {
           "horse_number": 3,
           "horse_name": "DEUX PONTS",
-          "probability_winner": 0.137491,
-          "probability_top3": 0.311521,
-          "probability_top5": 0.494462,
-          "ensemble_score": 0.286976
-        },
-        {
-          "horse_number": 16,
-          "horse_name": "HEY JO",
-          "probability_winner": 0.116641,
-          "probability_top3": 0.282382,
-          "probability_top5": 0.452793,
-          "ensemble_score": 0.258338
+          "probability_winner": 0.039234,
+          "probability_top3": 0.168761,
+          "probability_top5": 0.335216,
+          "ensemble_score": 0.155794
         },
         {
           "horse_number": 11,
           "horse_name": "FAOLIO",
-          "probability_winner": 0.109547,
-          "probability_top3": 0.280811,
-          "probability_top5": 0.456079,
-          "ensemble_score": 0.255822
+          "probability_winner": 0.031933,
+          "probability_top3": 0.151715,
+          "probability_top5": 0.305041,
+          "ensemble_score": 0.139618
         },
         {
-          "horse_number": 12,
-          "horse_name": "EGYPTIAN GLORY",
-          "probability_winner": 0.098367,
-          "probability_top3": 0.261566,
-          "probability_top5": 0.426497,
-          "ensemble_score": 0.237389
+          "horse_number": 16,
+          "horse_name": "HEY JO",
+          "probability_winner": 0.033074,
+          "probability_top3": 0.150058,
+          "probability_top5": 0.29876,
+          "ensemble_score": 0.138061
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ZARLAND",
+          "probability_winner": 0.02795,
+          "probability_top3": 0.141432,
+          "probability_top5": 0.289868,
+          "ensemble_score": 0.130527
         }
       ]
     },
@@ -2044,42 +1926,42 @@
         {
           "horse_number": 10,
           "horse_name": "AL MAX",
-          "probability_winner": 0.138235,
-          "probability_top3": 0.304786,
-          "probability_top5": 0.480056,
-          "ensemble_score": 0.281329
+          "probability_winner": 0.038365,
+          "probability_top3": 0.16316,
+          "probability_top5": 0.321037,
+          "ensemble_score": 0.15023
         },
         {
           "horse_number": 11,
           "horse_name": "SAUCEPOT",
-          "probability_winner": 0.12818,
-          "probability_top3": 0.296388,
-          "probability_top5": 0.469759,
-          "ensemble_score": 0.27206
+          "probability_winner": 0.035119,
+          "probability_top3": 0.156032,
+          "probability_top5": 0.309658,
+          "ensemble_score": 0.14362
         },
         {
           "horse_number": 1,
           "horse_name": "MANEKI",
-          "probability_winner": 0.115726,
-          "probability_top3": 0.279203,
-          "probability_top5": 0.44693,
-          "ensemble_score": 0.255425
+          "probability_winner": 0.031631,
+          "probability_top3": 0.145412,
+          "probability_top5": 0.290396,
+          "ensemble_score": 0.133805
         },
         {
           "horse_number": 9,
           "horse_name": "SIYOUKING",
-          "probability_winner": 0.099039,
-          "probability_top3": 0.258499,
-          "probability_top5": 0.424273,
-          "ensemble_score": 0.235685
+          "probability_winner": 0.02924,
+          "probability_top3": 0.139382,
+          "probability_top5": 0.28039,
+          "ensemble_score": 0.128262
         },
         {
           "horse_number": 16,
           "horse_name": "FEARLESS CHEETAH",
-          "probability_winner": 0.092569,
-          "probability_top3": 0.247734,
-          "probability_top5": 0.409917,
-          "ensemble_score": 0.225687
+          "probability_winner": 0.027347,
+          "probability_top3": 0.132907,
+          "probability_top5": 0.268785,
+          "ensemble_score": 0.122379
         }
       ]
     },
@@ -2163,42 +2045,42 @@
         {
           "horse_number": 14,
           "horse_name": "IDEAL DE CASTELLE",
-          "probability_winner": 0.129092,
-          "probability_top3": 0.289263,
-          "probability_top5": 0.462273,
-          "ensemble_score": 0.267484
+          "probability_winner": 0.035189,
+          "probability_top3": 0.152294,
+          "probability_top5": 0.304807,
+          "ensemble_score": 0.140924
         },
         {
           "horse_number": 13,
           "horse_name": "GERONIMO MATICA",
-          "probability_winner": 0.130025,
-          "probability_top3": 0.287392,
-          "probability_top5": 0.453993,
-          "ensemble_score": 0.265403
+          "probability_winner": 0.034157,
+          "probability_top3": 0.148607,
+          "probability_top5": 0.294667,
+          "ensemble_score": 0.136971
         },
         {
           "horse_number": 12,
           "horse_name": "INDIC",
-          "probability_winner": 0.118909,
-          "probability_top3": 0.279315,
-          "probability_top5": 0.448817,
-          "ensemble_score": 0.256846
+          "probability_winner": 0.032581,
+          "probability_top3": 0.146931,
+          "probability_top5": 0.294367,
+          "ensemble_score": 0.135568
         },
         {
           "horse_number": 8,
           "horse_name": "IALKO JENILAT",
-          "probability_winner": 0.104751,
-          "probability_top3": 0.267647,
-          "probability_top5": 0.440544,
-          "ensemble_score": 0.244963
+          "probability_winner": 0.029332,
+          "probability_top3": 0.141043,
+          "probability_top5": 0.288998,
+          "ensemble_score": 0.130629
         },
         {
           "horse_number": 15,
           "horse_name": "IXELLE BLEUE",
-          "probability_winner": 0.099606,
-          "probability_top3": 0.259115,
-          "probability_top5": 0.427393,
-          "ensemble_score": 0.236724
+          "probability_winner": 0.02842,
+          "probability_top3": 0.137001,
+          "probability_top5": 0.279524,
+          "ensemble_score": 0.126654
         }
       ]
     },
@@ -2282,42 +2164,42 @@
         {
           "horse_number": 1,
           "horse_name": "QUIET KING",
-          "probability_winner": 0.149994,
-          "probability_top3": 0.313141,
-          "probability_top5": 0.488149,
-          "ensemble_score": 0.290745
+          "probability_winner": 0.040896,
+          "probability_top3": 0.166899,
+          "probability_top5": 0.326567,
+          "ensemble_score": 0.15389
         },
         {
           "horse_number": 4,
           "horse_name": "SHRIHARA",
-          "probability_winner": 0.145158,
-          "probability_top3": 0.311417,
-          "probability_top5": 0.489025,
-          "ensemble_score": 0.288464
-        },
-        {
-          "horse_number": 8,
-          "horse_name": "TALGAT",
-          "probability_winner": 0.136361,
-          "probability_top3": 0.304698,
-          "probability_top5": 0.479416,
-          "ensemble_score": 0.280564
+          "probability_winner": 0.038907,
+          "probability_top3": 0.164276,
+          "probability_top5": 0.325465,
+          "ensemble_score": 0.151739
         },
         {
           "horse_number": 7,
           "horse_name": "MARINALEDA",
-          "probability_winner": 0.130973,
-          "probability_top3": 0.302275,
-          "probability_top5": 0.479917,
-          "ensemble_score": 0.277689
+          "probability_winner": 0.036359,
+          "probability_top3": 0.161638,
+          "probability_top5": 0.3213,
+          "ensemble_score": 0.148863
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "TALGAT",
+          "probability_winner": 0.037087,
+          "probability_top3": 0.16093,
+          "probability_top5": 0.317947,
+          "ensemble_score": 0.148159
         },
         {
           "horse_number": 9,
           "horse_name": "MISS TARKEN",
-          "probability_winner": 0.086121,
-          "probability_top3": 0.251627,
-          "probability_top5": 0.426239,
-          "ensemble_score": 0.228395
+          "probability_winner": 0.025433,
+          "probability_top3": 0.133869,
+          "probability_top5": 0.280325,
+          "ensemble_score": 0.124257
         }
       ]
     },
@@ -2389,42 +2271,42 @@
         {
           "horse_number": 13,
           "horse_name": "INO DU LUPIN",
-          "probability_winner": 0.186059,
-          "probability_top3": 0.340842,
-          "probability_top5": 0.519896,
-          "ensemble_score": 0.321872
+          "probability_winner": 0.045895,
+          "probability_top3": 0.175303,
+          "probability_top5": 0.344396,
+          "ensemble_score": 0.162837
         },
         {
           "horse_number": 10,
           "horse_name": "ISTER MAN",
-          "probability_winner": 0.130449,
-          "probability_top3": 0.296293,
-          "probability_top5": 0.476348,
-          "ensemble_score": 0.273903
+          "probability_winner": 0.034704,
+          "probability_top3": 0.154692,
+          "probability_top5": 0.314703,
+          "ensemble_score": 0.143698
         },
         {
           "horse_number": 2,
           "horse_name": "IMPLORA MAUZUN",
-          "probability_winner": 0.114014,
-          "probability_top3": 0.278068,
-          "probability_top5": 0.453659,
-          "ensemble_score": 0.255479
+          "probability_winner": 0.030217,
+          "probability_top3": 0.143656,
+          "probability_top5": 0.295562,
+          "ensemble_score": 0.133372
         },
         {
           "horse_number": 1,
           "horse_name": "JOLIE STAR",
-          "probability_winner": 0.087833,
-          "probability_top3": 0.24931,
-          "probability_top5": 0.420043,
-          "ensemble_score": 0.226708
+          "probability_winner": 0.024649,
+          "probability_top3": 0.12962,
+          "probability_top5": 0.271802,
+          "ensemble_score": 0.120386
         },
         {
           "horse_number": 3,
           "horse_name": "JEANNETTE PRIORY",
-          "probability_winner": 0.084896,
-          "probability_top3": 0.24649,
-          "probability_top5": 0.417579,
-          "ensemble_score": 0.223913
+          "probability_winner": 0.023748,
+          "probability_top3": 0.128014,
+          "probability_top5": 0.269998,
+          "ensemble_score": 0.118975
         }
       ]
     },
@@ -2508,42 +2390,42 @@
         {
           "horse_number": 7,
           "horse_name": "HIGHARA",
-          "probability_winner": 0.137334,
-          "probability_top3": 0.301667,
-          "probability_top5": 0.477696,
-          "ensemble_score": 0.279064
-        },
-        {
-          "horse_number": 11,
-          "horse_name": "ANOTHER LIGHT",
-          "probability_winner": 0.125419,
-          "probability_top3": 0.293708,
-          "probability_top5": 0.471622,
-          "ensemble_score": 0.270149
+          "probability_winner": 0.037507,
+          "probability_top3": 0.159497,
+          "probability_top5": 0.317102,
+          "ensemble_score": 0.147431
         },
         {
           "horse_number": 9,
           "horse_name": "MARINALEDA",
-          "probability_winner": 0.118189,
-          "probability_top3": 0.290629,
-          "probability_top5": 0.468367,
-          "ensemble_score": 0.26569
+          "probability_winner": 0.033242,
+          "probability_top3": 0.155307,
+          "probability_top5": 0.312474,
+          "ensemble_score": 0.14314
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "ANOTHER LIGHT",
+          "probability_winner": 0.034062,
+          "probability_top3": 0.153441,
+          "probability_top5": 0.310483,
+          "ensemble_score": 0.142125
         },
         {
           "horse_number": 2,
           "horse_name": "HASAPIKO",
-          "probability_winner": 0.110907,
-          "probability_top3": 0.271777,
-          "probability_top5": 0.438999,
-          "ensemble_score": 0.248758
+          "probability_winner": 0.03119,
+          "probability_top3": 0.14384,
+          "probability_top5": 0.287923,
+          "ensemble_score": 0.132443
         },
         {
           "horse_number": 5,
           "horse_name": "PRETTY QUEEN",
-          "probability_winner": 0.100804,
-          "probability_top3": 0.266938,
-          "probability_top5": 0.438511,
-          "ensemble_score": 0.24297
+          "probability_winner": 0.028179,
+          "probability_top3": 0.139724,
+          "probability_top5": 0.285923,
+          "ensemble_score": 0.129056
         }
       ]
     },
@@ -2627,42 +2509,42 @@
         {
           "horse_number": 5,
           "horse_name": "TESTIFY",
-          "probability_winner": 0.146727,
-          "probability_top3": 0.312406,
-          "probability_top5": 0.484614,
-          "ensemble_score": 0.288697
+          "probability_winner": 0.039249,
+          "probability_top3": 0.163948,
+          "probability_top5": 0.32004,
+          "ensemble_score": 0.150737
         },
         {
           "horse_number": 1,
           "horse_name": "TEN HORNS",
-          "probability_winner": 0.109034,
-          "probability_top3": 0.272487,
-          "probability_top5": 0.442921,
-          "ensemble_score": 0.24919
+          "probability_winner": 0.031503,
+          "probability_top3": 0.146722,
+          "probability_top5": 0.294418,
+          "ensemble_score": 0.135123
         },
         {
           "horse_number": 4,
           "horse_name": "RIASSOU",
-          "probability_winner": 0.110688,
-          "probability_top3": 0.270497,
-          "probability_top5": 0.437986,
-          "ensemble_score": 0.247869
+          "probability_winner": 0.031405,
+          "probability_top3": 0.144077,
+          "probability_top5": 0.288499,
+          "ensemble_score": 0.132733
         },
         {
           "horse_number": 8,
           "horse_name": "SASKATOON",
-          "probability_winner": 0.089141,
-          "probability_top3": 0.243193,
-          "probability_top5": 0.405132,
-          "ensemble_score": 0.221465
+          "probability_winner": 0.026567,
+          "probability_top3": 0.130566,
+          "probability_top5": 0.265668,
+          "ensemble_score": 0.120409
         },
         {
           "horse_number": 13,
           "horse_name": "THE DOCTOR",
-          "probability_winner": 0.074224,
-          "probability_top3": 0.227951,
-          "probability_top5": 0.389242,
-          "ensemble_score": 0.206215
+          "probability_winner": 0.022909,
+          "probability_top3": 0.122817,
+          "probability_top5": 0.254667,
+          "ensemble_score": 0.11342
         }
       ]
     },
@@ -2738,42 +2620,42 @@
         {
           "horse_number": 8,
           "horse_name": "HOMARD LAND",
-          "probability_winner": 0.126772,
-          "probability_top3": 0.292745,
-          "probability_top5": 0.471931,
-          "ensemble_score": 0.270161
+          "probability_winner": 0.034754,
+          "probability_top3": 0.154728,
+          "probability_top5": 0.313539,
+          "ensemble_score": 0.143528
         },
         {
           "horse_number": 6,
           "horse_name": "LORD DELO",
-          "probability_winner": 0.120125,
-          "probability_top3": 0.287985,
-          "probability_top5": 0.465457,
-          "ensemble_score": 0.264488
+          "probability_winner": 0.031504,
+          "probability_top3": 0.147381,
+          "probability_top5": 0.302109,
+          "ensemble_score": 0.136798
         },
         {
           "horse_number": 5,
           "horse_name": "KATCHI QUICK",
-          "probability_winner": 0.125298,
-          "probability_top3": 0.28524,
-          "probability_top5": 0.454695,
-          "ensemble_score": 0.262914
-        },
-        {
-          "horse_number": 10,
-          "horse_name": "L'AS DESBOIS",
-          "probability_winner": 0.11012,
-          "probability_top3": 0.272851,
-          "probability_top5": 0.446568,
-          "ensemble_score": 0.250364
+          "probability_winner": 0.032635,
+          "probability_top3": 0.146439,
+          "probability_top5": 0.294266,
+          "ensemble_score": 0.135323
         },
         {
           "horse_number": 12,
           "horse_name": "IALTO D'HERTALS",
-          "probability_winner": 0.108534,
-          "probability_top3": 0.272633,
-          "probability_top5": 0.448473,
-          "ensemble_score": 0.250073
+          "probability_winner": 0.030044,
+          "probability_top3": 0.142703,
+          "probability_top5": 0.293878,
+          "ensemble_score": 0.132544
+        },
+        {
+          "horse_number": 3,
+          "horse_name": "LASKO DES BROUSSES",
+          "probability_winner": 0.029576,
+          "probability_top3": 0.141303,
+          "probability_top5": 0.292194,
+          "ensemble_score": 0.131397
         }
       ]
     },
@@ -2845,42 +2727,42 @@
         {
           "horse_number": 9,
           "horse_name": "MILA DES COUPERIES",
-          "probability_winner": 0.196236,
-          "probability_top3": 0.357394,
-          "probability_top5": 0.539854,
-          "ensemble_score": 0.336948
+          "probability_winner": 0.048335,
+          "probability_top3": 0.183956,
+          "probability_top5": 0.359904,
+          "ensemble_score": 0.17067
         },
         {
           "horse_number": 8,
           "horse_name": "MARINELLA VRIE",
-          "probability_winner": 0.155272,
-          "probability_top3": 0.323622,
-          "probability_top5": 0.506396,
-          "ensemble_score": 0.300894
+          "probability_winner": 0.039318,
+          "probability_top3": 0.166295,
+          "probability_top5": 0.334083,
+          "ensemble_score": 0.15439
         },
         {
           "horse_number": 13,
           "horse_name": "MAGIC NIGHT",
-          "probability_winner": 0.159713,
-          "probability_top3": 0.320157,
-          "probability_top5": 0.498121,
-          "ensemble_score": 0.299156
+          "probability_winner": 0.040437,
+          "probability_top3": 0.165303,
+          "probability_top5": 0.328498,
+          "ensemble_score": 0.153281
         },
         {
           "horse_number": 6,
           "horse_name": "MOLLY MADRIK",
-          "probability_winner": 0.1085,
-          "probability_top3": 0.275593,
-          "probability_top5": 0.454946,
-          "ensemble_score": 0.252674
+          "probability_winner": 0.029737,
+          "probability_top3": 0.143624,
+          "probability_top5": 0.298252,
+          "ensemble_score": 0.133671
         },
         {
-          "horse_number": 12,
-          "horse_name": "MADRID HAUFOR",
-          "probability_winner": 0.09464,
-          "probability_top3": 0.257581,
-          "probability_top5": 0.433125,
-          "ensemble_score": 0.235345
+          "horse_number": 5,
+          "horse_name": "MYSTERY QUEEN",
+          "probability_winner": 0.026332,
+          "probability_top3": 0.134444,
+          "probability_top5": 0.282319,
+          "ensemble_score": 0.125186
         }
       ]
     },
@@ -2964,42 +2846,42 @@
         {
           "horse_number": 2,
           "horse_name": "NITY GALESTE",
-          "probability_winner": 0.180535,
-          "probability_top3": 0.3355,
-          "probability_top5": 0.507412,
-          "ensemble_score": 0.315221
-        },
-        {
-          "horse_number": 5,
-          "horse_name": "LOHENGREEN",
-          "probability_winner": 0.122194,
-          "probability_top3": 0.289175,
-          "probability_top5": 0.463826,
-          "ensemble_score": 0.26547
+          "probability_winner": 0.045379,
+          "probability_top3": 0.172461,
+          "probability_top5": 0.333299,
+          "ensemble_score": 0.159306
         },
         {
           "horse_number": 3,
           "horse_name": "SORANO",
-          "probability_winner": 0.122271,
-          "probability_top3": 0.288329,
-          "probability_top5": 0.462719,
-          "ensemble_score": 0.264878
+          "probability_winner": 0.035062,
+          "probability_top3": 0.155204,
+          "probability_top5": 0.309236,
+          "ensemble_score": 0.143114
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "LOHENGREEN",
+          "probability_winner": 0.033706,
+          "probability_top3": 0.15221,
+          "probability_top5": 0.305648,
+          "ensemble_score": 0.140548
         },
         {
           "horse_number": 4,
           "horse_name": "BASQUIAT",
-          "probability_winner": 0.114167,
-          "probability_top3": 0.27663,
-          "probability_top5": 0.447297,
-          "ensemble_score": 0.253696
+          "probability_winner": 0.032041,
+          "probability_top3": 0.146557,
+          "probability_top5": 0.294592,
+          "ensemble_score": 0.135245
         },
         {
-          "horse_number": 1,
-          "horse_name": "COSY BEAR",
-          "probability_winner": 0.097751,
-          "probability_top3": 0.260149,
-          "probability_top5": 0.432701,
-          "ensemble_score": 0.237566
+          "horse_number": 14,
+          "horse_name": "EXELMANS",
+          "probability_winner": 0.026602,
+          "probability_top3": 0.137532,
+          "probability_top5": 0.288593,
+          "ensemble_score": 0.127915
         }
       ]
     },
@@ -3079,42 +2961,42 @@
         {
           "horse_number": 15,
           "horse_name": "IL VIENT DU LUDE",
-          "probability_winner": 0.127676,
-          "probability_top3": 0.290702,
-          "probability_top5": 0.465199,
-          "ensemble_score": 0.268255
-        },
-        {
-          "horse_number": 5,
-          "horse_name": "ISIS DE POULINE",
-          "probability_winner": 0.112535,
-          "probability_top3": 0.273706,
-          "probability_top5": 0.4465,
-          "ensemble_score": 0.251564
-        },
-        {
-          "horse_number": 14,
-          "horse_name": "INSTINCT SAINT BAR",
-          "probability_winner": 0.111619,
-          "probability_top3": 0.273806,
-          "probability_top5": 0.44289,
-          "ensemble_score": 0.250685
+          "probability_winner": 0.035367,
+          "probability_top3": 0.155066,
+          "probability_top5": 0.309812,
+          "ensemble_score": 0.143244
         },
         {
           "horse_number": 4,
           "horse_name": "JONQUILLE DE MEAT",
-          "probability_winner": 0.108148,
-          "probability_top3": 0.273547,
-          "probability_top5": 0.448149,
-          "ensemble_score": 0.250348
+          "probability_winner": 0.031468,
+          "probability_top3": 0.147558,
+          "probability_top5": 0.299199,
+          "ensemble_score": 0.136366
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "ISIS DE POULINE",
+          "probability_winner": 0.03208,
+          "probability_top3": 0.146297,
+          "probability_top5": 0.296193,
+          "ensemble_score": 0.135408
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "INSTINCT SAINT BAR",
+          "probability_winner": 0.03099,
+          "probability_top3": 0.144334,
+          "probability_top5": 0.290481,
+          "ensemble_score": 0.133073
         },
         {
           "horse_number": 1,
           "horse_name": "IVAN DE L'ERDRE",
-          "probability_winner": 0.100614,
-          "probability_top3": 0.264018,
-          "probability_top5": 0.43573,
-          "ensemble_score": 0.240961
+          "probability_winner": 0.029413,
+          "probability_top3": 0.141631,
+          "probability_top5": 0.288611,
+          "ensemble_score": 0.130882
         }
       ]
     },
@@ -3198,42 +3080,42 @@
         {
           "horse_number": 5,
           "horse_name": "INTERACTIV",
-          "probability_winner": 0.208698,
-          "probability_top3": 0.369071,
-          "probability_top5": 0.551273,
-          "ensemble_score": 0.348835
+          "probability_winner": 0.056896,
+          "probability_top3": 0.200534,
+          "probability_top5": 0.38009,
+          "ensemble_score": 0.185274
         },
         {
           "horse_number": 2,
           "horse_name": "PROFUMO DI IENA",
-          "probability_winner": 0.117262,
-          "probability_top3": 0.276406,
-          "probability_top5": 0.442703,
-          "ensemble_score": 0.253786
+          "probability_winner": 0.032825,
+          "probability_top3": 0.14658,
+          "probability_top5": 0.290937,
+          "ensemble_score": 0.134872
         },
         {
           "horse_number": 13,
           "horse_name": "HEROISTE",
-          "probability_winner": 0.0908,
-          "probability_top3": 0.258737,
-          "probability_top5": 0.436995,
-          "ensemble_score": 0.235353
+          "probability_winner": 0.02721,
+          "probability_top3": 0.138255,
+          "probability_top5": 0.288898,
+          "ensemble_score": 0.128528
         },
         {
           "horse_number": 1,
           "horse_name": "LESSLEPASSER",
-          "probability_winner": 0.088729,
-          "probability_top3": 0.243229,
-          "probability_top5": 0.407376,
-          "ensemble_score": 0.221742
+          "probability_winner": 0.026134,
+          "probability_top3": 0.130051,
+          "probability_top5": 0.266811,
+          "ensemble_score": 0.120211
         },
         {
           "horse_number": 9,
           "horse_name": "CIAO PA'",
-          "probability_winner": 0.078798,
-          "probability_top3": 0.23146,
-          "probability_top5": 0.392789,
-          "ensemble_score": 0.210078
+          "probability_winner": 0.023846,
+          "probability_top3": 0.124425,
+          "probability_top5": 0.257055,
+          "ensemble_score": 0.114947
         }
       ]
     },
@@ -3305,42 +3187,42 @@
         {
           "horse_number": 1,
           "horse_name": "TOSCANA SOUTHWIND",
-          "probability_winner": 0.118472,
-          "probability_top3": 0.29687,
-          "probability_top5": 0.484776,
-          "ensemble_score": 0.271775
+          "probability_winner": 0.033114,
+          "probability_top3": 0.15737,
+          "probability_top5": 0.32437,
+          "ensemble_score": 0.146212
         },
         {
           "horse_number": 11,
           "horse_name": "IDOLE JALLERIE",
-          "probability_winner": 0.120095,
-          "probability_top3": 0.286008,
-          "probability_top5": 0.463146,
-          "ensemble_score": 0.263086
+          "probability_winner": 0.033782,
+          "probability_top3": 0.152387,
+          "probability_top5": 0.308333,
+          "ensemble_score": 0.141131
         },
         {
           "horse_number": 12,
           "horse_name": "JITANE VALLEE",
-          "probability_winner": 0.119963,
-          "probability_top3": 0.284532,
-          "probability_top5": 0.459502,
-          "ensemble_score": 0.261667
+          "probability_winner": 0.033188,
+          "probability_top3": 0.150475,
+          "probability_top5": 0.304006,
+          "ensemble_score": 0.139225
         },
         {
           "horse_number": 8,
           "horse_name": "JANE CASH",
-          "probability_winner": 0.105342,
-          "probability_top3": 0.266957,
-          "probability_top5": 0.435708,
-          "ensemble_score": 0.243963
+          "probability_winner": 0.029192,
+          "probability_top3": 0.140036,
+          "probability_top5": 0.284531,
+          "ensemble_score": 0.129298
         },
         {
           "horse_number": 7,
           "horse_name": "JUNON DE LOU",
-          "probability_winner": 0.095267,
-          "probability_top3": 0.258409,
-          "probability_top5": 0.431238,
-          "ensemble_score": 0.235633
+          "probability_winner": 0.027686,
+          "probability_top3": 0.137644,
+          "probability_top5": 0.28435,
+          "ensemble_score": 0.127581
         }
       ]
     },
@@ -3424,42 +3306,42 @@
         {
           "horse_number": 13,
           "horse_name": "INDIEN DE FONTAINE",
-          "probability_winner": 0.11958,
-          "probability_top3": 0.280846,
-          "probability_top5": 0.451772,
-          "ensemble_score": 0.258346
+          "probability_winner": 0.03399,
+          "probability_top3": 0.150629,
+          "probability_top5": 0.30038,
+          "ensemble_score": 0.138928
         },
         {
           "horse_number": 16,
           "horse_name": "I STILL LOVING YOU",
-          "probability_winner": 0.120924,
-          "probability_top3": 0.280657,
-          "probability_top5": 0.448244,
-          "ensemble_score": 0.258072
+          "probability_winner": 0.033532,
+          "probability_top3": 0.148473,
+          "probability_top5": 0.294797,
+          "ensemble_score": 0.136724
         },
         {
           "horse_number": 4,
           "horse_name": "IMAKER",
-          "probability_winner": 0.116544,
-          "probability_top3": 0.275521,
-          "probability_top5": 0.442846,
-          "ensemble_score": 0.253135
+          "probability_winner": 0.032332,
+          "probability_top3": 0.145742,
+          "probability_top5": 0.290863,
+          "ensemble_score": 0.13428
         },
         {
           "horse_number": 3,
           "horse_name": "HEAVEN D'ECAJEUL",
-          "probability_winner": 0.100632,
-          "probability_top3": 0.258856,
-          "probability_top5": 0.428506,
-          "ensemble_score": 0.237122
+          "probability_winner": 0.028911,
+          "probability_top3": 0.137863,
+          "probability_top5": 0.282042,
+          "ensemble_score": 0.127685
         },
         {
           "horse_number": 9,
           "horse_name": "JAPAROV LIRE",
-          "probability_winner": 0.095194,
-          "probability_top3": 0.25511,
-          "probability_top5": 0.420758,
-          "ensemble_score": 0.232126
+          "probability_winner": 0.027999,
+          "probability_top3": 0.136819,
+          "probability_top5": 0.27703,
+          "ensemble_score": 0.125989
         }
       ]
     },
@@ -3549,44 +3431,44 @@
       },
       "top5": [
         {
-          "horse_number": 4,
-          "horse_name": "JAHIA DU TRIO",
-          "probability_winner": 0.150166,
-          "probability_top3": 0.307254,
-          "probability_top5": 0.477747,
-          "ensemble_score": 0.286036
-        },
-        {
           "horse_number": 5,
           "horse_name": "JEUNE ORANGE COTON",
-          "probability_winner": 0.149621,
-          "probability_top3": 0.307038,
-          "probability_top5": 0.478008,
-          "ensemble_score": 0.285797
+          "probability_winner": 0.040464,
+          "probability_top3": 0.162493,
+          "probability_top5": 0.316901,
+          "ensemble_score": 0.149855
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "JAHIA DU TRIO",
+          "probability_winner": 0.03892,
+          "probability_top3": 0.159602,
+          "probability_top5": 0.313122,
+          "ensemble_score": 0.147246
         },
         {
           "horse_number": 12,
           "horse_name": "JUNON DE LOU",
-          "probability_winner": 0.095027,
-          "probability_top3": 0.252487,
-          "probability_top5": 0.419484,
-          "ensemble_score": 0.230537
+          "probability_winner": 0.027296,
+          "probability_top3": 0.133789,
+          "probability_top5": 0.274138,
+          "ensemble_score": 0.12374
         },
         {
           "horse_number": 15,
           "horse_name": "IXELLE BLEUE",
-          "probability_winner": 0.094674,
-          "probability_top3": 0.249587,
-          "probability_top5": 0.412149,
-          "ensemble_score": 0.227689
+          "probability_winner": 0.026995,
+          "probability_top3": 0.131203,
+          "probability_top5": 0.266861,
+          "ensemble_score": 0.121075
         },
         {
           "horse_number": 18,
           "horse_name": "JOIE DE LA COTE",
-          "probability_winner": 0.085398,
-          "probability_top3": 0.240008,
-          "probability_top5": 0.40366,
-          "ensemble_score": 0.218399
+          "probability_winner": 0.02511,
+          "probability_top3": 0.127141,
+          "probability_top5": 0.262265,
+          "ensemble_score": 0.117628
         }
       ]
     },
@@ -3670,42 +3552,42 @@
         {
           "horse_number": 12,
           "horse_name": "DERAWAR",
-          "probability_winner": 0.150217,
-          "probability_top3": 0.31866,
-          "probability_top5": 0.497018,
-          "ensemble_score": 0.295129
+          "probability_winner": 0.039752,
+          "probability_top3": 0.167276,
+          "probability_top5": 0.330501,
+          "ensemble_score": 0.154395
         },
         {
           "horse_number": 2,
           "horse_name": "CHILL Y FLAMA",
-          "probability_winner": 0.148681,
-          "probability_top3": 0.312184,
-          "probability_top5": 0.487019,
-          "ensemble_score": 0.289641
+          "probability_winner": 0.040387,
+          "probability_top3": 0.16555,
+          "probability_top5": 0.324561,
+          "ensemble_score": 0.152699
         },
         {
           "horse_number": 9,
           "horse_name": "FAOLIO",
-          "probability_winner": 0.099328,
-          "probability_top3": 0.263226,
-          "probability_top5": 0.435566,
-          "ensemble_score": 0.240118
+          "probability_winner": 0.028798,
+          "probability_top3": 0.139892,
+          "probability_top5": 0.286663,
+          "ensemble_score": 0.129471
         },
         {
           "horse_number": 6,
           "horse_name": "SAGARMATHA",
-          "probability_winner": 0.092865,
-          "probability_top3": 0.258895,
-          "probability_top5": 0.434019,
-          "ensemble_score": 0.235582
+          "probability_winner": 0.027434,
+          "probability_top3": 0.138062,
+          "probability_top5": 0.286323,
+          "ensemble_score": 0.128054
         },
         {
-          "horse_number": 3,
-          "horse_name": "LAPENTY",
-          "probability_winner": 0.092627,
-          "probability_top3": 0.256648,
-          "probability_top5": 0.426366,
-          "ensemble_score": 0.233042
+          "horse_number": 8,
+          "horse_name": "MISTER BLACK",
+          "probability_winner": 0.027244,
+          "probability_top3": 0.137257,
+          "probability_top5": 0.281931,
+          "ensemble_score": 0.126821
         }
       ]
     },
@@ -3785,42 +3667,42 @@
         {
           "horse_number": 13,
           "horse_name": "I STILL LOVING YOU",
-          "probability_winner": 0.12701,
-          "probability_top3": 0.290705,
-          "probability_top5": 0.462902,
-          "ensemble_score": 0.267639
+          "probability_winner": 0.034265,
+          "probability_top3": 0.15258,
+          "probability_top5": 0.304743,
+          "ensemble_score": 0.140756
         },
         {
           "horse_number": 6,
           "horse_name": "JANNIG D'EREVAN",
-          "probability_winner": 0.128085,
-          "probability_top3": 0.289038,
-          "probability_top5": 0.45984,
-          "ensemble_score": 0.266618
+          "probability_winner": 0.03433,
+          "probability_top3": 0.150728,
+          "probability_top5": 0.300891,
+          "ensemble_score": 0.139177
         },
         {
           "horse_number": 15,
           "horse_name": "ILEO PIERJI",
-          "probability_winner": 0.115073,
-          "probability_top3": 0.276618,
-          "probability_top5": 0.447919,
-          "ensemble_score": 0.254094
+          "probability_winner": 0.031493,
+          "probability_top3": 0.144752,
+          "probability_top5": 0.292961,
+          "ensemble_score": 0.133879
         },
         {
           "horse_number": 14,
           "horse_name": "INDIEN DE FONTAINE",
-          "probability_winner": 0.105782,
-          "probability_top3": 0.27131,
-          "probability_top5": 0.444776,
-          "ensemble_score": 0.24787
+          "probability_winner": 0.029819,
+          "probability_top3": 0.143726,
+          "probability_top5": 0.29326,
+          "ensemble_score": 0.132875
         },
         {
           "horse_number": 2,
           "horse_name": "HEAVEN D'ECAJEUL",
-          "probability_winner": 0.097144,
-          "probability_top3": 0.261624,
-          "probability_top5": 0.434777,
-          "ensemble_score": 0.23847
+          "probability_winner": 0.027609,
+          "probability_top3": 0.138352,
+          "probability_top5": 0.285665,
+          "ensemble_score": 0.12814
         }
       ]
     },
@@ -3912,42 +3794,42 @@
         {
           "horse_number": 15,
           "horse_name": "IGUANE DE CAPONET",
-          "probability_winner": 0.190472,
-          "probability_top3": 0.336146,
-          "probability_top5": 0.502393,
-          "ensemble_score": 0.317895
+          "probability_winner": 0.049446,
+          "probability_top3": 0.177642,
+          "probability_top5": 0.334526,
+          "ensemble_score": 0.163433
         },
         {
           "horse_number": 8,
           "horse_name": "ISIA DU CHENE",
-          "probability_winner": 0.141382,
-          "probability_top3": 0.2964,
-          "probability_top5": 0.461394,
-          "ensemble_score": 0.274893
+          "probability_winner": 0.038649,
+          "probability_top3": 0.157398,
+          "probability_top5": 0.304689,
+          "ensemble_score": 0.14458
         },
         {
           "horse_number": 18,
           "horse_name": "KAPTAIN DU LIAMONE",
-          "probability_winner": 0.097077,
-          "probability_top3": 0.254093,
-          "probability_top5": 0.416606,
-          "ensemble_score": 0.231503
+          "probability_winner": 0.027619,
+          "probability_top3": 0.133844,
+          "probability_top5": 0.270381,
+          "ensemble_score": 0.123215
         },
         {
           "horse_number": 10,
           "horse_name": "KASH DES CAILLONS",
-          "probability_winner": 0.090675,
-          "probability_top3": 0.247958,
-          "probability_top5": 0.410441,
-          "ensemble_score": 0.225275
+          "probability_winner": 0.027002,
+          "probability_top3": 0.133287,
+          "probability_top5": 0.269447,
+          "ensemble_score": 0.122572
         },
         {
-          "horse_number": 1,
-          "horse_name": "HORUS DE VAL",
-          "probability_winner": 0.092855,
-          "probability_top3": 0.246374,
-          "probability_top5": 0.403372,
-          "ensemble_score": 0.223955
+          "horse_number": 3,
+          "horse_name": "KORONA DELADOU",
+          "probability_winner": 0.026108,
+          "probability_top3": 0.129769,
+          "probability_top5": 0.264057,
+          "ensemble_score": 0.11958
         }
       ]
     },
@@ -4031,42 +3913,42 @@
         {
           "horse_number": 11,
           "horse_name": "LOHENGREEN",
-          "probability_winner": 0.132956,
-          "probability_top3": 0.305024,
-          "probability_top5": 0.482981,
-          "ensemble_score": 0.280245
+          "probability_winner": 0.037749,
+          "probability_top3": 0.164236,
+          "probability_top5": 0.324676,
+          "ensemble_score": 0.151205
         },
         {
           "horse_number": 9,
           "horse_name": "STARNBERG",
-          "probability_winner": 0.122518,
-          "probability_top3": 0.286186,
-          "probability_top5": 0.457538,
-          "ensemble_score": 0.262981
-        },
-        {
-          "horse_number": 2,
-          "horse_name": "WINDFLOWER",
-          "probability_winner": 0.10904,
-          "probability_top3": 0.272931,
-          "probability_top5": 0.442765,
-          "ensemble_score": 0.249387
+          "probability_winner": 0.034213,
+          "probability_top3": 0.152382,
+          "probability_top5": 0.303076,
+          "ensemble_score": 0.140349
         },
         {
           "horse_number": 3,
           "horse_name": "MORPHEWAN",
-          "probability_winner": 0.108113,
-          "probability_top3": 0.270209,
-          "probability_top5": 0.439807,
-          "ensemble_score": 0.247207
+          "probability_winner": 0.031467,
+          "probability_top3": 0.14564,
+          "probability_top5": 0.292154,
+          "ensemble_score": 0.134174
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "WINDFLOWER",
+          "probability_winner": 0.031197,
+          "probability_top3": 0.145282,
+          "probability_top5": 0.291923,
+          "ensemble_score": 0.133867
         },
         {
           "horse_number": 15,
           "horse_name": "NOUS Y SOMMES",
-          "probability_winner": 0.09941,
-          "probability_top3": 0.267253,
-          "probability_top5": 0.442068,
-          "ensemble_score": 0.243297
+          "probability_winner": 0.029415,
+          "probability_top3": 0.143529,
+          "probability_top5": 0.293305,
+          "ensemble_score": 0.132653
         }
       ]
     },
@@ -4150,42 +4032,42 @@
         {
           "horse_number": 7,
           "horse_name": "BOTICELLI",
-          "probability_winner": 0.172641,
-          "probability_top3": 0.333213,
-          "probability_top5": 0.508988,
-          "ensemble_score": 0.311788
+          "probability_winner": 0.048285,
+          "probability_top3": 0.181683,
+          "probability_top5": 0.347134,
+          "ensemble_score": 0.167283
         },
         {
           "horse_number": 14,
           "horse_name": "MUENCHEN",
-          "probability_winner": 0.159012,
-          "probability_top3": 0.328967,
-          "probability_top5": 0.509937,
-          "ensemble_score": 0.305401
+          "probability_winner": 0.043554,
+          "probability_top3": 0.176192,
+          "probability_top5": 0.344525,
+          "ensemble_score": 0.162543
         },
         {
           "horse_number": 4,
           "horse_name": "AQUITAIN",
-          "probability_winner": 0.129565,
-          "probability_top3": 0.29665,
-          "probability_top5": 0.470406,
-          "ensemble_score": 0.272755
+          "probability_winner": 0.036727,
+          "probability_top3": 0.159181,
+          "probability_top5": 0.314064,
+          "ensemble_score": 0.146488
         },
         {
           "horse_number": 12,
           "horse_name": "DUTY",
-          "probability_winner": 0.102046,
-          "probability_top3": 0.269071,
-          "probability_top5": 0.440739,
-          "ensemble_score": 0.24483
+          "probability_winner": 0.030121,
+          "probability_top3": 0.145286,
+          "probability_top5": 0.293194,
+          "ensemble_score": 0.133741
         },
         {
           "horse_number": 1,
           "horse_name": "FELIX AUX ORMES",
-          "probability_winner": 0.103997,
-          "probability_top3": 0.264877,
-          "probability_top5": 0.432908,
-          "ensemble_score": 0.241996
+          "probability_winner": 0.031052,
+          "probability_top3": 0.143906,
+          "probability_top5": 0.288314,
+          "ensemble_score": 0.1325
         }
       ]
     },
@@ -4257,42 +4139,42 @@
         {
           "horse_number": 3,
           "horse_name": "INVICTUS NAR",
-          "probability_winner": 0.121514,
-          "probability_top3": 0.292274,
-          "probability_top5": 0.474316,
-          "ensemble_score": 0.268635
-        },
-        {
-          "horse_number": 1,
-          "horse_name": "ENEA FONT",
-          "probability_winner": 0.106544,
-          "probability_top3": 0.278333,
-          "probability_top5": 0.452537,
-          "ensemble_score": 0.252987
+          "probability_winner": 0.034579,
+          "probability_top3": 0.157227,
+          "probability_top5": 0.319195,
+          "ensemble_score": 0.145711
         },
         {
           "horse_number": 6,
           "horse_name": "IRRATI DUEM",
-          "probability_winner": 0.10424,
-          "probability_top3": 0.270927,
-          "probability_top5": 0.447983,
-          "ensemble_score": 0.247739
+          "probability_winner": 0.029605,
+          "probability_top3": 0.144342,
+          "probability_top5": 0.297325,
+          "ensemble_score": 0.133825
+        },
+        {
+          "horse_number": 1,
+          "horse_name": "ENEA FONT",
+          "probability_winner": 0.029609,
+          "probability_top3": 0.144868,
+          "probability_top5": 0.295257,
+          "ensemble_score": 0.133727
         },
         {
           "horse_number": 4,
           "horse_name": "HARLEM DE L'ITON",
-          "probability_winner": 0.102264,
-          "probability_top3": 0.267481,
-          "probability_top5": 0.441461,
-          "ensemble_score": 0.244232
+          "probability_winner": 0.029724,
+          "probability_top3": 0.143487,
+          "probability_top5": 0.293325,
+          "ensemble_score": 0.132736
         },
         {
           "horse_number": 13,
           "horse_name": "ICARE DU BERYL",
-          "probability_winner": 0.079978,
-          "probability_top3": 0.240155,
-          "probability_top5": 0.408339,
-          "ensemble_score": 0.21753
+          "probability_winner": 0.02366,
+          "probability_top3": 0.127871,
+          "probability_top5": 0.267387,
+          "ensemble_score": 0.118418
         }
       ]
     },
@@ -4368,42 +4250,42 @@
         {
           "horse_number": 1,
           "horse_name": "KARAMBAR",
-          "probability_winner": 0.150359,
-          "probability_top3": 0.311261,
-          "probability_top5": 0.48579,
-          "ensemble_score": 0.28951
+          "probability_winner": 0.03835,
+          "probability_top3": 0.160238,
+          "probability_top5": 0.318096,
+          "ensemble_score": 0.148249
         },
         {
           "horse_number": 13,
           "horse_name": "IGUSKI SAUTONNE",
-          "probability_winner": 0.141145,
-          "probability_top3": 0.304861,
-          "probability_top5": 0.48328,
-          "ensemble_score": 0.282876
+          "probability_winner": 0.036643,
+          "probability_top3": 0.157748,
+          "probability_top5": 0.317747,
+          "ensemble_score": 0.146389
         },
         {
           "horse_number": 10,
           "horse_name": "HARLEY GEMA",
-          "probability_winner": 0.110484,
-          "probability_top3": 0.274714,
-          "probability_top5": 0.449436,
-          "ensemble_score": 0.251916
-        },
-        {
-          "horse_number": 4,
-          "horse_name": "HARMONY DU RABUTIN",
-          "probability_winner": 0.100241,
-          "probability_top3": 0.263462,
-          "probability_top5": 0.437167,
-          "ensemble_score": 0.240813
+          "probability_winner": 0.03012,
+          "probability_top3": 0.142873,
+          "probability_top5": 0.293279,
+          "ensemble_score": 0.13255
         },
         {
           "horse_number": 9,
           "horse_name": "KAPAULA DE L'EPINE",
-          "probability_winner": 0.094879,
-          "probability_top3": 0.259471,
-          "probability_top5": 0.436023,
-          "ensemble_score": 0.236875
+          "probability_winner": 0.026685,
+          "probability_top3": 0.1358,
+          "probability_top5": 0.284906,
+          "ensemble_score": 0.126431
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "HARMONY DU RABUTIN",
+          "probability_winner": 0.027168,
+          "probability_top3": 0.136003,
+          "probability_top5": 0.283053,
+          "ensemble_score": 0.126365
         }
       ]
     },
@@ -4491,42 +4373,42 @@
         {
           "horse_number": 10,
           "horse_name": "MELODICA BELLA",
-          "probability_winner": 0.220371,
-          "probability_top3": 0.36712,
-          "probability_top5": 0.537971,
-          "ensemble_score": 0.349325
+          "probability_winner": 0.055263,
+          "probability_top3": 0.191785,
+          "probability_top5": 0.359665,
+          "ensemble_score": 0.176794
         },
         {
           "horse_number": 6,
           "horse_name": "MAHIZ DE GUEZ",
-          "probability_winner": 0.124171,
-          "probability_top3": 0.286025,
-          "probability_top5": 0.45532,
-          "ensemble_score": 0.263049
+          "probability_winner": 0.034336,
+          "probability_top3": 0.150963,
+          "probability_top5": 0.29929,
+          "ensemble_score": 0.139016
         },
         {
           "horse_number": 7,
           "horse_name": "MI FA SOL",
-          "probability_winner": 0.113524,
-          "probability_top3": 0.274628,
-          "probability_top5": 0.44109,
-          "ensemble_score": 0.2514
+          "probability_winner": 0.03111,
+          "probability_top3": 0.14337,
+          "probability_top5": 0.286778,
+          "ensemble_score": 0.131982
         },
         {
           "horse_number": 13,
           "horse_name": "MOUSKIE DE GUEZ",
-          "probability_winner": 0.108199,
-          "probability_top3": 0.26612,
-          "probability_top5": 0.432713,
-          "ensemble_score": 0.24395
+          "probability_winner": 0.030606,
+          "probability_top3": 0.141317,
+          "probability_top5": 0.284059,
+          "ensemble_score": 0.130316
         },
         {
           "horse_number": 17,
           "horse_name": "MOUNTAIN",
-          "probability_winner": 0.104994,
-          "probability_top3": 0.264011,
-          "probability_top5": 0.427198,
-          "ensemble_score": 0.240888
+          "probability_winner": 0.029317,
+          "probability_top3": 0.13854,
+          "probability_top5": 0.277455,
+          "ensemble_score": 0.127353
         }
       ]
     },
@@ -4610,42 +4492,42 @@
         {
           "horse_number": 4,
           "horse_name": "BON VIVEUR",
-          "probability_winner": 0.182553,
-          "probability_top3": 0.344089,
-          "probability_top5": 0.52201,
-          "ensemble_score": 0.322726
+          "probability_winner": 0.049187,
+          "probability_top3": 0.184519,
+          "probability_top5": 0.353858,
+          "ensemble_score": 0.170171
         },
         {
           "horse_number": 3,
           "horse_name": "LOUIZA",
-          "probability_winner": 0.162927,
-          "probability_top3": 0.33455,
-          "probability_top5": 0.518374,
-          "ensemble_score": 0.310942
+          "probability_winner": 0.04516,
+          "probability_top3": 0.180123,
+          "probability_top5": 0.352307,
+          "ensemble_score": 0.166392
         },
         {
           "horse_number": 5,
           "horse_name": "CRACKON",
-          "probability_winner": 0.143989,
-          "probability_top3": 0.311703,
-          "probability_top5": 0.486541,
-          "ensemble_score": 0.287793
-        },
-        {
-          "horse_number": 12,
-          "horse_name": "INGEBORG",
-          "probability_winner": 0.12001,
-          "probability_top3": 0.291215,
-          "probability_top5": 0.469015,
-          "ensemble_score": 0.266688
+          "probability_winner": 0.039474,
+          "probability_top3": 0.165742,
+          "probability_top5": 0.324518,
+          "ensemble_score": 0.152491
         },
         {
           "horse_number": 8,
           "horse_name": "NATORSPEED ESSEF",
-          "probability_winner": 0.117331,
-          "probability_top3": 0.29061,
-          "probability_top5": 0.472516,
-          "ensemble_score": 0.266128
+          "probability_winner": 0.034015,
+          "probability_top3": 0.15645,
+          "probability_top5": 0.317132,
+          "ensemble_score": 0.144778
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "INGEBORG",
+          "probability_winner": 0.034558,
+          "probability_top3": 0.156581,
+          "probability_top5": 0.313747,
+          "ensemble_score": 0.144428
         }
       ]
     },
@@ -4729,42 +4611,42 @@
         {
           "horse_number": 15,
           "horse_name": "KIANDA",
-          "probability_winner": 0.227705,
-          "probability_top3": 0.37792,
-          "probability_top5": 0.553677,
-          "ensemble_score": 0.359857
+          "probability_winner": 0.058058,
+          "probability_top3": 0.199571,
+          "probability_top5": 0.374918,
+          "ensemble_score": 0.184265
         },
         {
           "horse_number": 1,
           "horse_name": "PURPLE LION",
-          "probability_winner": 0.149341,
-          "probability_top3": 0.310813,
-          "probability_top5": 0.483876,
-          "ensemble_score": 0.288621
+          "probability_winner": 0.041267,
+          "probability_top3": 0.16689,
+          "probability_top5": 0.324649,
+          "ensemble_score": 0.15367
         },
         {
           "horse_number": 13,
           "horse_name": "ARTISTIC MAN",
-          "probability_winner": 0.111259,
-          "probability_top3": 0.278076,
-          "probability_top5": 0.451556,
-          "ensemble_score": 0.25422
+          "probability_winner": 0.031987,
+          "probability_top3": 0.148693,
+          "probability_top5": 0.299337,
+          "ensemble_score": 0.137126
         },
         {
           "horse_number": 4,
           "horse_name": "FELIX AUX ORMES",
-          "probability_winner": 0.096216,
-          "probability_top3": 0.257772,
-          "probability_top5": 0.425226,
-          "ensemble_score": 0.234571
+          "probability_winner": 0.028562,
+          "probability_top3": 0.139123,
+          "probability_top5": 0.281595,
+          "ensemble_score": 0.128123
         },
         {
           "horse_number": 9,
           "horse_name": "GOOD BYE MANU",
-          "probability_winner": 0.082358,
-          "probability_top3": 0.245783,
-          "probability_top5": 0.416896,
-          "ensemble_score": 0.222615
+          "probability_winner": 0.02455,
+          "probability_top3": 0.130855,
+          "probability_top5": 0.273198,
+          "ensemble_score": 0.121216
         }
       ]
     },
@@ -4852,42 +4734,42 @@
         {
           "horse_number": 11,
           "horse_name": "KEJAIME DE HOUELLE",
-          "probability_winner": 0.131769,
-          "probability_top3": 0.289058,
-          "probability_top5": 0.455603,
-          "ensemble_score": 0.267085
-        },
-        {
-          "horse_number": 5,
-          "horse_name": "KANNABIS JELOCA",
-          "probability_winner": 0.120533,
-          "probability_top3": 0.284643,
-          "probability_top5": 0.455381,
-          "ensemble_score": 0.261187
+          "probability_winner": 0.035509,
+          "probability_top3": 0.151414,
+          "probability_top5": 0.298072,
+          "ensemble_score": 0.13941
         },
         {
           "horse_number": 14,
           "horse_name": "KOMEO DU DOME",
-          "probability_winner": 0.11779,
-          "probability_top3": 0.280296,
-          "probability_top5": 0.454392,
-          "ensemble_score": 0.257948
+          "probability_winner": 0.033239,
+          "probability_top3": 0.149226,
+          "probability_top5": 0.300994,
+          "ensemble_score": 0.13809
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "KANNABIS JELOCA",
+          "probability_winner": 0.032903,
+          "probability_top3": 0.148728,
+          "probability_top5": 0.297661,
+          "ensemble_score": 0.137148
         },
         {
           "horse_number": 4,
           "horse_name": "KANSAS QUESNOT",
-          "probability_winner": 0.112708,
-          "probability_top3": 0.272448,
-          "probability_top5": 0.439892,
-          "ensemble_score": 0.249835
+          "probability_winner": 0.031636,
+          "probability_top3": 0.144107,
+          "probability_top5": 0.288437,
+          "ensemble_score": 0.132812
         },
         {
           "horse_number": 15,
           "horse_name": "KANCALAIS",
-          "probability_winner": 0.09823,
-          "probability_top3": 0.255367,
-          "probability_top5": 0.419757,
-          "ensemble_score": 0.233066
+          "probability_winner": 0.027856,
+          "probability_top3": 0.1345,
+          "probability_top5": 0.273001,
+          "ensemble_score": 0.124079
         }
       ]
     },
@@ -5029,42 +4911,42 @@
         {
           "horse_number": 9,
           "horse_name": "KOLOKICO",
-          "probability_winner": 0.165348,
-          "probability_top3": 0.327826,
-          "probability_top5": 0.511397,
-          "ensemble_score": 0.307145
+          "probability_winner": 0.040851,
+          "probability_top3": 0.166834,
+          "probability_top5": 0.336027,
+          "ensemble_score": 0.155498
         },
         {
           "horse_number": 7,
           "horse_name": "KILOMETRE ILLIMITE",
-          "probability_winner": 0.159999,
-          "probability_top3": 0.325447,
-          "probability_top5": 0.509257,
-          "ensemble_score": 0.303843
+          "probability_winner": 0.039554,
+          "probability_top3": 0.164309,
+          "probability_top5": 0.332624,
+          "ensemble_score": 0.153219
         },
         {
           "horse_number": 15,
           "horse_name": "LACOKOKELDY",
-          "probability_winner": 0.125284,
-          "probability_top3": 0.293496,
-          "probability_top5": 0.476713,
-          "ensemble_score": 0.27089
-        },
-        {
-          "horse_number": 8,
-          "horse_name": "JUNTOS GANAMOS",
-          "probability_winner": 0.11687,
-          "probability_top3": 0.276439,
-          "probability_top5": 0.448956,
-          "ensemble_score": 0.25477
+          "probability_winner": 0.031825,
+          "probability_top3": 0.147472,
+          "probability_top5": 0.307518,
+          "ensemble_score": 0.137895
         },
         {
           "horse_number": 13,
           "horse_name": "KIVALA DU BERLAIS",
-          "probability_winner": 0.10891,
-          "probability_top3": 0.273661,
-          "probability_top5": 0.452619,
-          "ensemble_score": 0.251435
+          "probability_winner": 0.02807,
+          "probability_top3": 0.137065,
+          "probability_top5": 0.289049,
+          "ensemble_score": 0.128238
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "JUNTOS GANAMOS",
+          "probability_winner": 0.029116,
+          "probability_top3": 0.137615,
+          "probability_top5": 0.284969,
+          "ensemble_score": 0.12814
         }
       ]
     },
@@ -5148,42 +5030,42 @@
         {
           "horse_number": 12,
           "horse_name": "BON VIVEUR",
-          "probability_winner": 0.204121,
-          "probability_top3": 0.366829,
-          "probability_top5": 0.548006,
-          "ensemble_score": 0.345655
+          "probability_winner": 0.055027,
+          "probability_top3": 0.198943,
+          "probability_top5": 0.377247,
+          "ensemble_score": 0.183374
         },
         {
           "horse_number": 11,
           "horse_name": "PLATA D OCTOBRE",
-          "probability_winner": 0.107574,
-          "probability_top3": 0.276833,
-          "probability_top5": 0.451829,
-          "ensemble_score": 0.252448
+          "probability_winner": 0.03227,
+          "probability_top3": 0.151558,
+          "probability_top5": 0.304407,
+          "ensemble_score": 0.139538
         },
         {
           "horse_number": 14,
           "horse_name": "COMME QUOI",
-          "probability_winner": 0.104254,
-          "probability_top3": 0.269227,
-          "probability_top5": 0.439223,
-          "ensemble_score": 0.24536
+          "probability_winner": 0.030527,
+          "probability_top3": 0.145717,
+          "probability_top5": 0.292577,
+          "ensemble_score": 0.133981
         },
         {
           "horse_number": 6,
           "horse_name": "ZARAMIX",
-          "probability_winner": 0.090571,
-          "probability_top3": 0.25794,
-          "probability_top5": 0.430386,
-          "ensemble_score": 0.233723
+          "probability_winner": 0.027128,
+          "probability_top3": 0.138893,
+          "probability_top5": 0.285145,
+          "ensemble_score": 0.128164
         },
         {
           "horse_number": 16,
           "horse_name": "JUST JIM",
-          "probability_winner": 0.092925,
-          "probability_top3": 0.25743,
-          "probability_top5": 0.427312,
-          "ensemble_score": 0.233695
+          "probability_winner": 0.02744,
+          "probability_top3": 0.137751,
+          "probability_top5": 0.281474,
+          "ensemble_score": 0.127051
         }
       ]
     },
@@ -5263,42 +5145,42 @@
         {
           "horse_number": 9,
           "horse_name": "KANNABIS JELOCA",
-          "probability_winner": 0.1306,
-          "probability_top3": 0.298999,
-          "probability_top5": 0.475002,
-          "ensemble_score": 0.27507
+          "probability_winner": 0.035608,
+          "probability_top3": 0.157974,
+          "probability_top5": 0.31526,
+          "ensemble_score": 0.14573
         },
         {
           "horse_number": 14,
           "horse_name": "KANCALAIS",
-          "probability_winner": 0.109732,
-          "probability_top3": 0.274239,
-          "probability_top5": 0.446742,
-          "ensemble_score": 0.250962
+          "probability_winner": 0.030831,
+          "probability_top3": 0.145624,
+          "probability_top5": 0.295139,
+          "ensemble_score": 0.134481
         },
         {
           "horse_number": 6,
           "horse_name": "KETBERNY",
-          "probability_winner": 0.105379,
-          "probability_top3": 0.266572,
-          "probability_top5": 0.43725,
-          "ensemble_score": 0.244053
+          "probability_winner": 0.030106,
+          "probability_top3": 0.141612,
+          "probability_top5": 0.28791,
+          "ensemble_score": 0.130975
         },
         {
           "horse_number": 8,
           "horse_name": "JORLANDO",
-          "probability_winner": 0.095588,
-          "probability_top3": 0.254525,
-          "probability_top5": 0.420365,
-          "ensemble_score": 0.231893
+          "probability_winner": 0.02695,
+          "probability_top3": 0.133581,
+          "probability_top5": 0.273059,
+          "ensemble_score": 0.123335
         },
         {
           "horse_number": 5,
           "horse_name": "KELLER DE L'ITON",
-          "probability_winner": 0.083188,
-          "probability_top3": 0.240875,
-          "probability_top5": 0.406859,
-          "ensemble_score": 0.218674
+          "probability_winner": 0.024384,
+          "probability_top3": 0.127634,
+          "probability_top5": 0.265018,
+          "ensemble_score": 0.11812
         }
       ]
     },
@@ -5390,42 +5272,42 @@
         {
           "horse_number": 10,
           "horse_name": "FREE TIME JEPSON",
-          "probability_winner": 0.137785,
-          "probability_top3": 0.298594,
-          "probability_top5": 0.469037,
-          "ensemble_score": 0.276159
+          "probability_winner": 0.034861,
+          "probability_top3": 0.150793,
+          "probability_top5": 0.30086,
+          "ensemble_score": 0.139377
         },
         {
           "horse_number": 9,
           "horse_name": "LIONHEART",
-          "probability_winner": 0.144302,
-          "probability_top3": 0.29666,
-          "probability_top5": 0.462037,
-          "ensemble_score": 0.276084
+          "probability_winner": 0.036413,
+          "probability_top3": 0.150708,
+          "probability_top5": 0.296709,
+          "ensemble_score": 0.139112
         },
         {
           "horse_number": 12,
           "horse_name": "LOMBOK JIEL",
-          "probability_winner": 0.114669,
-          "probability_top3": 0.270818,
-          "probability_top5": 0.437631,
-          "ensemble_score": 0.249262
+          "probability_winner": 0.030265,
+          "probability_top3": 0.138637,
+          "probability_top5": 0.280764,
+          "ensemble_score": 0.128288
         },
         {
           "horse_number": 7,
           "horse_name": "HARLEY GEMA",
-          "probability_winner": 0.108894,
-          "probability_top3": 0.268011,
-          "probability_top5": 0.435513,
-          "ensemble_score": 0.245611
+          "probability_winner": 0.029545,
+          "probability_top3": 0.138833,
+          "probability_top5": 0.28149,
+          "ensemble_score": 0.12828
         },
         {
           "horse_number": 6,
           "horse_name": "HARMONY DU RABUTIN",
-          "probability_winner": 0.093435,
-          "probability_top3": 0.25089,
-          "probability_top5": 0.416621,
-          "ensemble_score": 0.22872
+          "probability_winner": 0.025448,
+          "probability_top3": 0.129123,
+          "probability_top5": 0.266863,
+          "ensemble_score": 0.119533
         }
       ]
     },
@@ -5513,42 +5395,42 @@
         {
           "horse_number": 14,
           "horse_name": "KARAMBAR",
-          "probability_winner": 0.131856,
-          "probability_top3": 0.292017,
-          "probability_top5": 0.461391,
-          "ensemble_score": 0.269605
+          "probability_winner": 0.034254,
+          "probability_top3": 0.150451,
+          "probability_top5": 0.299572,
+          "ensemble_score": 0.138783
         },
         {
           "horse_number": 3,
           "horse_name": "CHITCHAT",
-          "probability_winner": 0.129239,
-          "probability_top3": 0.287198,
-          "probability_top5": 0.45751,
-          "ensemble_score": 0.265666
+          "probability_winner": 0.034184,
+          "probability_top3": 0.14835,
+          "probability_top5": 0.297162,
+          "ensemble_score": 0.137288
         },
         {
           "horse_number": 13,
           "horse_name": "HOMARD LAND",
-          "probability_winner": 0.10974,
-          "probability_top3": 0.270393,
-          "probability_top5": 0.44253,
-          "ensemble_score": 0.248305
+          "probability_winner": 0.030208,
+          "probability_top3": 0.141079,
+          "probability_top5": 0.288354,
+          "ensemble_score": 0.130819
         },
         {
           "horse_number": 1,
           "horse_name": "KELMEC",
-          "probability_winner": 0.110128,
-          "probability_top3": 0.269138,
-          "probability_top5": 0.437687,
-          "ensemble_score": 0.246956
+          "probability_winner": 0.029959,
+          "probability_top3": 0.13959,
+          "probability_top5": 0.283384,
+          "ensemble_score": 0.129124
         },
         {
-          "horse_number": 17,
-          "horse_name": "IDYLLE EXPRESS",
-          "probability_winner": 0.108936,
-          "probability_top3": 0.267264,
-          "probability_top5": 0.435326,
-          "ensemble_score": 0.245218
+          "horse_number": 11,
+          "horse_name": "JET EXPRESS",
+          "probability_winner": 0.029281,
+          "probability_top3": 0.138104,
+          "probability_top5": 0.282667,
+          "ensemble_score": 0.128035
         }
       ]
     },
@@ -5632,42 +5514,42 @@
         {
           "horse_number": 5,
           "horse_name": "GOLDEN GIO",
-          "probability_winner": 0.20142,
-          "probability_top3": 0.352057,
-          "probability_top5": 0.525011,
-          "ensemble_score": 0.333367
+          "probability_winner": 0.048327,
+          "probability_top3": 0.178493,
+          "probability_top5": 0.343778,
+          "ensemble_score": 0.165114
         },
         {
           "horse_number": 15,
           "horse_name": "GUGLIELMO JET",
-          "probability_winner": 0.162277,
-          "probability_top3": 0.324721,
-          "probability_top5": 0.502999,
-          "ensemble_score": 0.303125
+          "probability_winner": 0.040947,
+          "probability_top3": 0.166334,
+          "probability_top5": 0.329851,
+          "ensemble_score": 0.154199
         },
         {
           "horse_number": 4,
           "horse_name": "MANHATTAN EMGE",
-          "probability_winner": 0.143744,
-          "probability_top3": 0.301461,
-          "probability_top5": 0.472906,
-          "ensemble_score": 0.280206
+          "probability_winner": 0.036545,
+          "probability_top3": 0.154097,
+          "probability_top5": 0.306669,
+          "ensemble_score": 0.142593
         },
         {
           "horse_number": 14,
           "horse_name": "MAITRE JACQUES",
-          "probability_winner": 0.139368,
-          "probability_top3": 0.296333,
-          "probability_top5": 0.467837,
-          "ensemble_score": 0.275333
+          "probability_winner": 0.035977,
+          "probability_top3": 0.152233,
+          "probability_top5": 0.303938,
+          "ensemble_score": 0.140998
         },
         {
           "horse_number": 12,
           "horse_name": "MAESTRO VRIE",
-          "probability_winner": 0.125206,
-          "probability_top3": 0.28311,
-          "probability_top5": 0.453078,
-          "ensemble_score": 0.261536
+          "probability_winner": 0.032595,
+          "probability_top3": 0.14494,
+          "probability_top5": 0.292387,
+          "ensemble_score": 0.134231
         }
       ]
     },
@@ -5759,42 +5641,42 @@
         {
           "horse_number": 14,
           "horse_name": "JUSHUA TREE",
-          "probability_winner": 0.18474,
-          "probability_top3": 0.329305,
-          "probability_top5": 0.495266,
-          "ensemble_score": 0.311364
+          "probability_winner": 0.044819,
+          "probability_top3": 0.16683,
+          "probability_top5": 0.320519,
+          "ensemble_score": 0.154072
         },
         {
           "horse_number": 18,
           "horse_name": "IDAO DE TILLARD",
-          "probability_winner": 0.127887,
-          "probability_top3": 0.279912,
-          "probability_top5": 0.440547,
-          "ensemble_score": 0.258615
-        },
-        {
-          "horse_number": 12,
-          "horse_name": "IGUSKI SAUTONNE",
-          "probability_winner": 0.112677,
-          "probability_top3": 0.270756,
-          "probability_top5": 0.438633,
-          "ensemble_score": 0.248759
+          "probability_winner": 0.032091,
+          "probability_top3": 0.140767,
+          "probability_top5": 0.279075,
+          "ensemble_score": 0.129651
         },
         {
           "horse_number": 2,
           "horse_name": "JET EXPRESS",
-          "probability_winner": 0.10656,
-          "probability_top3": 0.267081,
-          "probability_top5": 0.437278,
-          "ensemble_score": 0.244696
+          "probability_winner": 0.029384,
+          "probability_top3": 0.139096,
+          "probability_top5": 0.283937,
+          "ensemble_score": 0.128787
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "IGUSKI SAUTONNE",
+          "probability_winner": 0.029902,
+          "probability_top3": 0.13899,
+          "probability_top5": 0.282173,
+          "ensemble_score": 0.128594
         },
         {
           "horse_number": 10,
           "horse_name": "LOMBOK JIEL",
-          "probability_winner": 0.10387,
-          "probability_top3": 0.263055,
-          "probability_top5": 0.430492,
-          "ensemble_score": 0.240621
+          "probability_winner": 0.028039,
+          "probability_top3": 0.13568,
+          "probability_top5": 0.277185,
+          "ensemble_score": 0.12546
         }
       ]
     },
@@ -5878,42 +5760,42 @@
         {
           "horse_number": 6,
           "horse_name": "LIBECCIO WIND",
-          "probability_winner": 0.186613,
-          "probability_top3": 0.354071,
-          "probability_top5": 0.537308,
-          "ensemble_score": 0.331714
+          "probability_winner": 0.052059,
+          "probability_top3": 0.19347,
+          "probability_top5": 0.370353,
+          "ensemble_score": 0.178466
         },
         {
           "horse_number": 5,
           "horse_name": "DUBALAA",
-          "probability_winner": 0.128021,
-          "probability_top3": 0.295095,
-          "probability_top5": 0.468501,
-          "ensemble_score": 0.271142
+          "probability_winner": 0.036691,
+          "probability_top3": 0.159537,
+          "probability_top5": 0.314185,
+          "ensemble_score": 0.146675
         },
         {
           "horse_number": 9,
           "horse_name": "AZIMUTS",
-          "probability_winner": 0.118229,
-          "probability_top3": 0.289561,
-          "probability_top5": 0.47145,
-          "ensemble_score": 0.265709
+          "probability_winner": 0.034443,
+          "probability_top3": 0.155493,
+          "probability_top5": 0.315713,
+          "ensemble_score": 0.144191
         },
         {
           "horse_number": 2,
           "horse_name": "TESTIFY",
-          "probability_winner": 0.111518,
-          "probability_top3": 0.278019,
-          "probability_top5": 0.448285,
-          "ensemble_score": 0.253703
+          "probability_winner": 0.03177,
+          "probability_top3": 0.147747,
+          "probability_top5": 0.295452,
+          "ensemble_score": 0.135903
         },
         {
           "horse_number": 4,
           "horse_name": "TEN HORNS",
-          "probability_winner": 0.104991,
-          "probability_top3": 0.266033,
-          "probability_top5": 0.435013,
-          "ensemble_score": 0.243266
+          "probability_winner": 0.03111,
+          "probability_top3": 0.144537,
+          "probability_top5": 0.290057,
+          "ensemble_score": 0.133139
         }
       ]
     },
@@ -5997,42 +5879,42 @@
         {
           "horse_number": 1,
           "horse_name": "SWEET CHOP",
-          "probability_winner": 0.131682,
-          "probability_top3": 0.294726,
-          "probability_top5": 0.469437,
-          "ensemble_score": 0.272311
+          "probability_winner": 0.03714,
+          "probability_top3": 0.158374,
+          "probability_top5": 0.314022,
+          "ensemble_score": 0.146212
         },
         {
           "horse_number": 6,
           "horse_name": "SAINT SAENS",
-          "probability_winner": 0.120861,
-          "probability_top3": 0.29127,
-          "probability_top5": 0.469109,
-          "ensemble_score": 0.267009
+          "probability_winner": 0.034143,
+          "probability_top3": 0.155174,
+          "probability_top5": 0.31217,
+          "ensemble_score": 0.143313
         },
         {
           "horse_number": 16,
           "horse_name": "TIZIAN",
-          "probability_winner": 0.105239,
-          "probability_top3": 0.270148,
-          "probability_top5": 0.442817,
-          "ensemble_score": 0.246769
+          "probability_winner": 0.030628,
+          "probability_top3": 0.144919,
+          "probability_top5": 0.293644,
+          "ensemble_score": 0.133801
         },
         {
           "horse_number": 10,
           "horse_name": "ZAKOSHA",
-          "probability_winner": 0.104746,
-          "probability_top3": 0.266929,
-          "probability_top5": 0.435922,
-          "ensemble_score": 0.243793
+          "probability_winner": 0.029962,
+          "probability_top3": 0.141785,
+          "probability_top5": 0.286398,
+          "ensemble_score": 0.13075
         },
         {
           "horse_number": 4,
           "horse_name": "FELIX AUX ORMES",
-          "probability_winner": 0.101813,
-          "probability_top3": 0.262875,
-          "probability_top5": 0.42995,
-          "ensemble_score": 0.239768
+          "probability_winner": 0.029886,
+          "probability_top3": 0.141458,
+          "probability_top5": 0.284381,
+          "ensemble_score": 0.130209
         }
       ]
     }
