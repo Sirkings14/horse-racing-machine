@@ -1,8 +1,8 @@
 {
-  "prediction_id": "2026-12-27|PARIS -VINCENNES|4|2026-12-27T13:22:01.921929+00:00",
-  "generated_at": "2026-12-27T13:22:01.921939+00:00",
+  "prediction_id": "2026-12-27|PARIS -VINCENNES|4|2026-12-27T14:28:26.522442+00:00",
+  "generated_at": "2026-12-27T14:28:26.522452+00:00",
   "model_version": "v4-evidence-no-press",
-  "model_fingerprint": "ce0d533e1c063cb977e32dc021120e6ce0c7fc83381a14ab89a27cfb6ab80924",
+  "model_fingerprint": "3f6fb62d6d9b4df067a2009d55a75c2702769740f1eab4164dae01eb94f7115b",
   "source_program_fingerprint": "b08e14ab7db7e459128dead961d09f97f4b9db81472d03171199789c99a65123",
   "mode": "v5_market_opportunity_layer",
   "race_key": "2026-12-27|PARIS -VINCENNES|4",
@@ -325,31 +325,31 @@
     "model_quality_score": 66.82,
     "market_edge_available": true,
     "market_evidence_source": "PMU public live JSON (undocumented)",
-    "market_evidence_captured_at": "2026-12-27T13:20:29.078554+00:00",
+    "market_evidence_captured_at": "2026-12-27T13:38:57.885381+00:00",
     "value_candidates": [
       {
         "horse_number": 4,
-        "observed_decimal_odds": 12.0,
+        "observed_decimal_odds": 11.0,
         "probability_winner": 0.160994,
         "raw_model_probability_winner": 0.614433,
-        "implied_probability": 0.083333,
-        "edge": 0.077661
+        "implied_probability": 0.090909,
+        "edge": 0.070085
       },
       {
         "horse_number": 1,
-        "observed_decimal_odds": 63.0,
+        "observed_decimal_odds": 66.0,
         "probability_winner": 0.081659,
         "raw_model_probability_winner": 0.311652,
-        "implied_probability": 0.015873,
-        "edge": 0.065786
+        "implied_probability": 0.015152,
+        "edge": 0.066507
       },
       {
         "horse_number": 16,
-        "observed_decimal_odds": 21.0,
+        "observed_decimal_odds": 20.0,
         "probability_winner": 0.093196,
         "raw_model_probability_winner": 0.355683,
-        "implied_probability": 0.047619,
-        "edge": 0.045577
+        "implied_probability": 0.05,
+        "edge": 0.043196
       },
       {
         "horse_number": 7,
@@ -361,11 +361,11 @@
       },
       {
         "horse_number": 17,
-        "observed_decimal_odds": 4.8,
+        "observed_decimal_odds": 4.6,
         "probability_winner": 0.145261,
         "raw_model_probability_winner": 0.554387,
-        "implied_probability": 0.208333,
-        "edge": -0.063072
+        "implied_probability": 0.217391,
+        "edge": -0.07213
       }
     ],
     "top_candidate_margin": 0.05916,
