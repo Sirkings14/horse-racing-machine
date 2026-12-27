@@ -192,6 +192,15 @@ def run(rows: Sequence[dict[str, Any]], max_train_rows: int = 25000,
         "jockey": field_coverage(valid, ("jockey", "driver")),
         "trainer": field_coverage(valid, ("trainer", "entraineur")),
     }
+    # Fail closed: an all-zero audit is not evidence that entity signals do
+    # not matter; it means the upstream source fields/features are missing.
+    for entity, coverage in entity_sources.items():
+        if coverage["present_rows"] == 0:
+            raise ValueError(f"No {entity} identities reached the model dataset.")
+    feature_distribution = _feature_distribution(valid)
+    for entity, names in ENTITY_FEATURES.items():
+        if not any(feature_distribution.get(name, {}).get("unique_rounded_values", 0) > 1 for name in names):
+            raise ValueError(f"No varying {entity} features reached the model matrix.")
     return {
         "method": "chronological_holdout_entity_signal_audit",
         "dataset_rows": len(valid),
@@ -202,7 +211,7 @@ def run(rows: Sequence[dict[str, Any]], max_train_rows: int = 25000,
         "train_period": [min(str(r.get("date"))[:10] for r in groups[k]) for k in (train_keys[0], train_keys[-1])],
         "holdout_period": [min(str(r.get("date"))[:10] for r in groups[k]) for k in (eval_keys[0], eval_keys[-1])],
         "source_identity_coverage": entity_sources,
-        "feature_distribution_sample": _feature_distribution(valid),
+        "feature_distribution_sample": feature_distribution,
         "standardized_coefficients": coefficients,
         "permutation_importance": importance,
         "production_artifacts_modified": False,
