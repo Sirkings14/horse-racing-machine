@@ -1472,21 +1472,20 @@
       "signature": {
         "decision": "NO_BET",
         "candidates_in_order": [
-          15,
           4,
+          17,
           7,
           16,
-          5
+          1
         ],
         "gate_reasons": [
-          "economic_validation_unavailable",
-          "low_model_confidence"
+          "economic_validation_unavailable"
         ]
       },
-      "sent_at": "2026-12-25T17:59:31.270473+00:00",
-      "prediction_id": "2026-12-27|PARIS -VINCENNES|4|2026-12-25T17:59:29.158119+00:00",
+      "sent_at": "2026-12-27T13:22:02.420139+00:00",
+      "prediction_id": "2026-12-27|PARIS -VINCENNES|4|2026-12-27T13:22:01.921929+00:00",
       "model_version": "v4-evidence-no-press",
-      "telegram_message_id": 307
+      "telegram_message_id": 309
     },
     "2026-12-28|PAU|5": {
       "signature": {
