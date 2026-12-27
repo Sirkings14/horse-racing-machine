@@ -9,7 +9,7 @@ on:
       - "scripts/run_v3_entity_feature_ablation.py"
       - "src/model/v3_features.py"
       - "src/model/v3_model.py"
-      - "src/model/v3_backtest.py"
+      - "src/model/v3_backtest.py"\n      - "tests/test_v3_entity_feature_ablation.py"
 
 permissions:
   contents: read
