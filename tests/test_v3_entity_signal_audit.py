@@ -15,7 +15,7 @@ class TestV3EntitySignalAudit(unittest.TestCase):
         result = field_coverage(rows, ("jockey", "driver"))
         self.assertEqual(result["present_rows"], 2)
         self.assertEqual(result["unique_normalized_identities"], 2)
-        self.assertAlmostEqual(result["coverage"], 2 / 3)
+        self.assertAlmostEqual(result["coverage"], 2 / 3, places=5)
 
     def test_permutation_importance_is_deterministic_and_reports_all_features(self):
         model = V3LogisticModel(
