@@ -3,6 +3,7 @@ import numpy as np
 
 from scripts.run_v3_entity_signal_audit import field_coverage, permutation_importance
 from src.model.v3_model import V3LogisticModel
+from src.model.historical_profile import build_walk_forward_profiles
 
 
 class TestV3EntitySignalAudit(unittest.TestCase):
@@ -16,6 +17,25 @@ class TestV3EntitySignalAudit(unittest.TestCase):
         self.assertEqual(result["present_rows"], 2)
         self.assertEqual(result["unique_normalized_identities"], 2)
         self.assertAlmostEqual(result["coverage"], 2 / 3, places=5)
+
+    def test_jockey_and_trainer_profiles_use_prior_dates_only(self):
+        rows = [
+            {"race_key": "2024-01-01_A_1", "date": "2024-01-01", "horse_name": "Horse A",
+             "jockey": "Rider A", "trainer": "Trainer A", "finish_position": 1},
+            {"race_key": "2024-01-01_B_1", "date": "2024-01-01", "horse_name": "Horse B",
+             "jockey": "Rider A", "trainer": "Trainer A", "finish_position": 2},
+            {"race_key": "2024-01-02_A_1", "date": "2024-01-02", "horse_name": "Horse C",
+             "jockey": "Rider A", "trainer": "Trainer A", "finish_position": 4},
+        ]
+        profiled = build_walk_forward_profiles(rows)
+        # Both races on Jan 1 must see zero prior-day entity starts.
+        self.assertEqual(profiled[0]["jockey_starts"], 0)
+        self.assertEqual(profiled[1]["trainer_starts"], 0)
+        # Jan 2 sees both Jan 1 starts, but no same-day outcome leakage.
+        self.assertEqual(profiled[2]["jockey_starts"], 2)
+        self.assertEqual(profiled[2]["trainer_starts"], 2)
+        self.assertAlmostEqual(profiled[2]["jockey_win_rate"], 0.5)
+        self.assertAlmostEqual(profiled[2]["trainer_top3_rate"], 1.0)
 
     def test_permutation_importance_is_deterministic_and_reports_all_features(self):
         model = V3LogisticModel(
