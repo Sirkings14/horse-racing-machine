@@ -184,6 +184,33 @@ def test_build_snapshot_accepts_pmu_e_simple_gagnant_label_with_epoch_timestamp(
     assert snapshot["runner_price_timestamps"]["1"] == "2026-10-12T11:59:00+00:00"
 
 
+def test_build_snapshot_rejects_typed_quotes_without_provider_timestamps():
+    course = iter_pmu_courses(_daily_program())[0]
+    course["participants_url"] = _participants_url(date(2026, 10, 12), 3, 4)
+    payload = _participants()
+    for participant in payload["participants"]:
+        participant["cotes"][0].pop("dateCote", None)
+
+    now = datetime(2026, 10, 12, 12, 0, tzinfo=timezone.utc)
+    assert build_snapshot(
+        "2026-10-12|MARSEILLE-BORELY|4", _program(), course, payload, now
+    ) is None
+
+
+def test_build_snapshot_rejects_direct_cote_without_provider_timestamp():
+    course = iter_pmu_courses(_daily_program())[0]
+    course["participants_url"] = _participants_url(date(2026, 10, 12), 3, 4)
+    payload = _participants()
+    for index, participant in enumerate(payload["participants"], 1):
+        participant.pop("cotes", None)
+        participant["cote"] = float(index + 2)
+
+    now = datetime(2026, 10, 12, 12, 0, tzinfo=timezone.utc)
+    assert build_snapshot(
+        "2026-10-12|MARSEILLE-BORELY|4", _program(), course, payload, now
+    ) is None
+
+
 def test_untyped_generic_report_is_not_accepted_as_a_live_odds_quote():
     course = iter_pmu_courses(_daily_program())[0]
     course["participants_url"] = _participants_url(date(2026, 10, 12), 3, 4)
