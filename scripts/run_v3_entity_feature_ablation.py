@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import random
 import sys
 from pathlib import Path
 
@@ -15,11 +16,88 @@ DATASET = BASE_DIR / "data" / "dataset" / "training_dataset_clean.json"
 OUTPUT = BASE_DIR / "data" / "evaluation" / "v3_entity_feature_ablation.json"
 
 
-def _without(names: set[str]) -> list[str]:
-    selected = [name for name in FEATURE_NAMES if name not in names]
-    if not selected:
-        raise ValueError("An ablation cannot remove every feature.")
-    return selected
+def feature_groups() -> dict[str, set[str]]:
+    names = set(FEATURE_NAMES)
+    return {
+        "jockey": {n for n in names if n.startswith("jockey_")},
+        "trainer": {n for n in names if n.startswith("trainer_")},
+        "horse_form": {n for n in names if n.startswith(("history_", "recent_"))}
+        | {"days_since_last_run_norm", "experience_relative"},
+        "course": {n for n in names if n.startswith("course_")},
+        "distance": {n for n in names if n.startswith("distance_")}
+        | {"distance_norm", "distance_valid", "distance_top3_relative"},
+        "race_relative": {n for n in names if n.endswith("_relative")},
+    }
+
+
+def build_variants() -> dict[str, list[str]]:
+    groups = feature_groups()
+    removed = {
+        "without_jockey": groups["jockey"],
+        "without_trainer": groups["trainer"],
+        "without_jockey_and_trainer": groups["jockey"] | groups["trainer"],
+        "without_horse_form": groups["horse_form"],
+        "without_course": groups["course"],
+        "without_distance": groups["distance"],
+        "without_race_relative": groups["race_relative"],
+    }
+    variants = {"full": list(FEATURE_NAMES)}
+    for label, excluded in removed.items():
+        selected = [name for name in FEATURE_NAMES if name not in excluded]
+        if not selected:
+            raise ValueError(f"{label} removes every feature")
+        variants[label] = selected
+    return variants
+
+
+def paired_bootstrap_delta(values: list[float], seed: int = 29, iterations: int = 2000) -> dict:
+    if not values:
+        return {"mean_delta": None, "lower_95": None, "upper_95": None, "n": 0}
+    rng = random.Random(seed)
+    n = len(values)
+    means = sorted(sum(values[rng.randrange(n)] for _ in range(n)) / n for _ in range(iterations))
+    return {
+        "mean_delta": round(sum(values) / n, 6),
+        "lower_95": round(means[int(0.025 * iterations)], 6),
+        "upper_95": round(means[int(0.975 * iterations) - 1], 6),
+        "n": n,
+    }
+
+
+def paired_comparisons(reports: dict[str, dict]) -> dict:
+    baseline = reports["full"]
+    base_rows = {row["race_key"]: row for row in baseline["race_results"]}
+    comparisons = {}
+    for name, report in reports.items():
+        if name == "full":
+            continue
+        rows = {row["race_key"]: row for row in report["race_results"]}
+        if set(rows) != set(base_rows):
+            missing = sorted(set(base_rows) - set(rows))[:5]
+            extra = sorted(set(rows) - set(base_rows))[:5]
+            raise ValueError(
+                f"Unmatched evaluation races for {name}: "
+                f"missing={missing}, extra={extra}"
+            )
+        keys = sorted(base_rows)
+        comparisons[name] = {
+            "matched_evaluation_races": len(keys),
+            "delta_vs_full": {
+                "winner_hit_at_1": paired_bootstrap_delta([
+                    float(rows[k]["winner_hit_at_1"]) - float(base_rows[k]["winner_hit_at_1"])
+                    for k in keys
+                ]),
+                "winner_hit_at_3": paired_bootstrap_delta([
+                    float(rows[k]["winner_hit_at_3"]) - float(base_rows[k]["winner_hit_at_3"])
+                    for k in keys
+                ]),
+                "top3_coverage_by_top3": paired_bootstrap_delta([
+                    float(rows[k]["top3_coverage_by_top3"]) - float(base_rows[k]["top3_coverage_by_top3"])
+                    for k in keys
+                ]),
+            },
+        }
+    return comparisons
 
 
 def main() -> None:
@@ -27,25 +105,14 @@ def main() -> None:
     if not isinstance(rows, list) or not rows:
         raise ValueError("Verified historical dataset is empty.")
 
-    jockey = {name for name in FEATURE_NAMES if name.startswith("jockey_")}
-    trainer = {name for name in FEATURE_NAMES if name.startswith("trainer_")}
-    horse_history = {
-        name for name in FEATURE_NAMES
-        if name.startswith(("history_", "course_", "distance_", "recent_"))
-        or name in {"days_since_last_run_norm", "experience_relative"}
-    }
-
-    variants = {
-        "full": list(FEATURE_NAMES),
-        "without_jockey": _without(jockey),
-        "without_trainer": _without(trainer),
-        "without_jockey_and_trainer": _without(jockey | trainer),
-        "without_horse_history": _without(horse_history),
-    }
-
+    variants = build_variants()
     reports = {}
     for name, features in variants.items():
-        print(f"Running chronological walk-forward variant: {name} ({len(features)} features)", flush=True)
+        print(
+            f"Running chronological walk-forward variant: {name} "
+            f"({len(features)} features)",
+            flush=True,
+        )
         reports[name] = run(
             rows,
             min_train_races=100,
@@ -73,40 +140,28 @@ def main() -> None:
             "evaluated_races": report["evaluated_races"],
             "feature_count": len(variants[name]),
             "metrics": {key: metrics.get(key) for key in metric_keys},
-            "confidence_intervals": report.get("confidence_intervals", {}),
         }
 
-    baseline = summary["full"]["metrics"]
-    comparisons = {}
-    for name, result in summary.items():
-        if name == "full":
-            continue
-        comparisons[name] = {
-            key: (
-                round(float(result["metrics"][key]) - float(baseline[key]), 6)
-                if result["metrics"].get(key) is not None and baseline.get(key) is not None
-                else None
-            )
-            for key in metric_keys
-        }
-
+    comparisons = paired_comparisons(reports)
     output = {
-        "method": "paired_chronological_walk_forward_feature_ablation",
+        "method": "paired_chronological_walk_forward_grouped_feature_ablation_v2",
         "dataset_rows": len(rows),
         "evaluation_window": "latest 1000 eligible walk-forward races per variant",
         "same_race_order_and_training_policy": True,
+        "matched_race_keys_required": True,
+        "paired_bootstrap_iterations": 2000,
         "production_artifacts_modified": False,
         "variants": summary,
-        "delta_vs_full_model": comparisons,
+        "paired_comparisons": comparisons,
         "interpretation_policy": (
-            "A feature group is useful only if its removal consistently worsens "
-            "out-of-sample ranking and probability metrics on the same race window. "
-            "This experiment is predictive research, not ROI or betting-edge evidence."
+            "Feature-group value is assessed by paired out-of-sample deltas on identical "
+            "race keys. A confidence interval crossing zero is inconclusive. This is "
+            "predictive research, not ROI or betting-edge evidence."
         ),
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps(output, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(json.dumps({"output": str(OUTPUT), "summary": summary, "delta_vs_full_model": comparisons}, indent=2))
+    print(json.dumps({"output": str(OUTPUT), "summary": summary, "paired_comparisons": comparisons}, indent=2))
 
 
 if __name__ == "__main__":
