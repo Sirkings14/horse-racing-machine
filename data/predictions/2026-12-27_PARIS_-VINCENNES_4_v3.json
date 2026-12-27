@@ -1,8 +1,8 @@
 {
-  "prediction_id": "2026-12-27|PARIS -VINCENNES|4|2026-12-27T10:14:15.153239+00:00",
-  "generated_at": "2026-12-27T10:14:15.153250+00:00",
+  "prediction_id": "2026-12-27|PARIS -VINCENNES|4|2026-12-27T11:59:53.878979+00:00",
+  "generated_at": "2026-12-27T11:59:53.878991+00:00",
   "model_version": "v4-evidence-no-press",
-  "model_fingerprint": "88f73aea7e942fe6e21ddef165fcd06ca39485c9ae2619cf9844733c01fa5f6e",
+  "model_fingerprint": "a1812d814b5de73cdc537159baa67e2a3829fd17b41f34c0eb36be5cc31cc66f",
   "source_program_fingerprint": "b08e14ab7db7e459128dead961d09f97f4b9db81472d03171199789c99a65123",
   "mode": "v5_market_opportunity_layer",
   "race_key": "2026-12-27|PARIS -VINCENNES|4",
@@ -325,7 +325,7 @@
     "model_quality_score": 44.43,
     "market_edge_available": true,
     "market_evidence_source": "PMU public live JSON (undocumented)",
-    "market_evidence_captured_at": "2026-12-27T10:03:54.251996+00:00",
+    "market_evidence_captured_at": "2026-12-27T10:28:12.806446+00:00",
     "value_candidates": [
       {
         "horse_number": 16,
@@ -337,11 +337,11 @@
       },
       {
         "horse_number": 7,
-        "observed_decimal_odds": 16.0,
+        "observed_decimal_odds": 17.0,
         "probability_winner": 0.136309,
         "raw_model_probability_winner": 0.153266,
-        "implied_probability": 0.0625,
-        "edge": 0.073809
+        "implied_probability": 0.058824,
+        "edge": 0.077486
       },
       {
         "horse_number": 15,
@@ -353,19 +353,19 @@
       },
       {
         "horse_number": 4,
-        "observed_decimal_odds": 9.5,
+        "observed_decimal_odds": 9.8,
         "probability_winner": 0.142235,
         "raw_model_probability_winner": 0.159929,
-        "implied_probability": 0.105263,
-        "edge": 0.036972
+        "implied_probability": 0.102041,
+        "edge": 0.040194
       },
       {
         "horse_number": 5,
-        "observed_decimal_odds": 30.0,
+        "observed_decimal_odds": 31.0,
         "probability_winner": 0.032558,
         "raw_model_probability_winner": 0.036608,
-        "implied_probability": 0.033333,
-        "edge": -0.000775
+        "implied_probability": 0.032258,
+        "edge": 0.0003
       }
     ],
     "top_candidate_margin": 0.004798,
