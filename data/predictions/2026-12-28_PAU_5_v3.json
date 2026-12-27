@@ -1,8 +1,8 @@
 {
-  "prediction_id": "2026-12-28|PAU|5|2026-12-26T20:21:03.094128+00:00",
-  "generated_at": "2026-12-26T20:21:03.094143+00:00",
+  "prediction_id": "2026-12-28|PAU|5|2026-12-27T12:57:07.781077+00:00",
+  "generated_at": "2026-12-27T12:57:07.781090+00:00",
   "model_version": "v4-evidence-no-press",
-  "model_fingerprint": "4810c57ddfd311228583e095cae779d3baa6bb0ad9d5199987d1dcb054e7f38f",
+  "model_fingerprint": "a1812d814b5de73cdc537159baa67e2a3829fd17b41f34c0eb36be5cc31cc66f",
   "source_program_fingerprint": "d9bab846634151ace3d49a0bebad1ccb10a1211f98288eb3a5f257a0ccdad46a",
   "mode": "v5_market_opportunity_layer",
   "race_key": "2026-12-28|PAU|5",
@@ -378,7 +378,7 @@
     ],
     "recent_verified_predictions": 50,
     "recent_winner_hit_rate": 0.1,
-    "recent_winner_in_top3_rate": 0.26,
+    "recent_winner_in_top3_rate": 0.24,
     "recent_order_engine_winner_hit_rate": 0.0,
     "recent_exact_top3_order_rate": 0.0,
     "recent_exact_top5_order_rate": 0.0,
@@ -386,11 +386,11 @@
     "engine_attribution": {
       "strength": {
         "winner_hit_rate": 0.1,
-        "winner_in_top3_rate": 0.26,
+        "winner_in_top3_rate": 0.24,
         "winner_in_top5_rate": 0.38,
         "avg_actual_top3_covered_by_top3": 0.66,
-        "avg_actual_top3_covered_by_top5": 1.0,
-        "avg_actual_top5_covered_by_top5": 1.0,
+        "avg_actual_top3_covered_by_top5": 1.02,
+        "avg_actual_top5_covered_by_top5": 1.02,
         "exact_top3_order_rate": 0.0,
         "exact_top5_order_rate": 0.0,
         "avg_top5_position_hits": 0.14
@@ -408,11 +408,11 @@
       },
       "fused": {
         "winner_hit_rate": 0.1,
-        "winner_in_top3_rate": 0.26,
+        "winner_in_top3_rate": 0.24,
         "winner_in_top5_rate": 0.38,
         "avg_actual_top3_covered_by_top3": 0.66,
-        "avg_actual_top3_covered_by_top5": 1.0,
-        "avg_actual_top5_covered_by_top5": 1.0,
+        "avg_actual_top3_covered_by_top5": 1.02,
+        "avg_actual_top5_covered_by_top5": 1.02,
         "exact_top3_order_rate": 0.0,
         "exact_top5_order_rate": 0.0,
         "avg_top5_position_hits": 0.14
