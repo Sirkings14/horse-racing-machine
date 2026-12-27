@@ -23,7 +23,7 @@ def feature_groups() -> dict[str, set[str]]:
         "trainer": {n for n in names if n.startswith("trainer_")},
         "horse_form": {n for n in names if n.startswith(("history_", "recent_"))}
         | {"days_since_last_run_norm", "experience_relative"},
-        "course": {n for n in names if n.startswith("course_")},
+        "course": {n for n in names if n.startswith("course_")} | {"course_top3_relative"},
         "distance": {n for n in names if n.startswith("distance_")}
         | {"distance_norm", "distance_valid", "distance_top3_relative"},
         "race_relative": {n for n in names if n.endswith("_relative")},
