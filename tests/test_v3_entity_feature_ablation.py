@@ -17,6 +17,17 @@ class TestV3GroupedFeatureAblation(unittest.TestCase):
         self.assertTrue(groups["distance"])
         self.assertTrue(groups["race_relative"])
         variants = build_variants()
+        # Horse-form removal must also remove the relative-to-field encodings
+        # of horse history, not only the raw history columns.
+        for feature in (
+            "history_win_relative",
+            "history_top3_relative",
+            "history_top5_relative",
+            "recent_top3_relative",
+            "recent_top5_relative",
+            "recent_finish_relative",
+        ):
+            self.assertNotIn(feature, variants["without_horse_form"])
         for name in (
             "without_jockey",
             "without_trainer",

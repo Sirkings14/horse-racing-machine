@@ -119,7 +119,7 @@ def main() -> None:
             refit_every_days=365,
             max_train_rows=25000,
             epochs=20,
-            max_eval_races=1000,
+            max_eval_races=3000,
             feature_names=features,
         )
 
@@ -146,7 +146,7 @@ def main() -> None:
     output = {
         "method": "paired_chronological_walk_forward_grouped_feature_ablation_v2",
         "dataset_rows": len(rows),
-        "evaluation_window": "latest 1000 eligible walk-forward races per variant",
+        "evaluation_window": "latest 3000 eligible walk-forward races per variant",
         "same_race_order_and_training_policy": True,
         "matched_race_keys_required": True,
         "paired_bootstrap_iterations": 2000,
