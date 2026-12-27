@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T02:50:14.692926+00:00",
+  "generated_at": "2026-12-27T10:03:58.130924+00:00",
   "status": "descriptive_only",
-  "input_snapshot_count": 60,
-  "valid_unique_snapshot_count": 60,
+  "input_snapshot_count": 61,
+  "valid_unique_snapshot_count": 61,
   "races_with_comparable_movement": 12,
   "races_excluded": {
-    "fewer_than_two_snapshots": 19,
-    "runner_field_changed": 5
+    "fewer_than_two_snapshots": 18,
+    "runner_field_changed": 6
   },
   "snapshots_rejected": {},
   "movement_method": "Opening-to-latest observed pre-race decimal odds and margin-normalized implied market shares; only same-source snapshots with identical runner number sets are compared.",
