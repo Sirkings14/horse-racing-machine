@@ -1,9 +1,426 @@
 {
-  "prediction_id": null,
-  "generated_at": "2026-12-28T14:42:24.435030+00:00",
-  "model_version": null,
-  "mode": "v3_unavailable",
-  "reason": "no_unfinished_current_or_future_race",
+  "prediction_id": "2026-12-30|DEAUVILLE-LA TOUQUES|1|2026-12-28T18:00:09.698096+00:00",
+  "generated_at": "2026-12-28T18:00:09.698108+00:00",
+  "model_version": "v4-evidence-no-press",
+  "model_fingerprint": "3f6fb62d6d9b4df067a2009d55a75c2702769740f1eab4164dae01eb94f7115b",
+  "source_program_fingerprint": "13fef1e45ae4d7ccc90f50709f5ba50c0280feb33c537a5e2860cecdfb69ee4e",
+  "mode": "v5_market_opportunity_layer",
+  "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+  "race": {
+    "date": "2026-12-30",
+    "track": "DEAUVILLE-LA TOUQUES",
+    "race_number": 1,
+    "race_name": "PRIX DE GIVERNY",
+    "race_type": "PLAT",
+    "distance": 1900,
+    "runners_count": 16
+  },
+  "truth_gate": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "press_independent": true,
+    "post_race_data_excluded": true
+  },
+  "press_dependency": false,
+  "post_race_feature_policy": "hard_exclusion",
+  "feature_health": {
+    "runners": 16,
+    "history_coverage": 1.0,
+    "course_coverage": 0.625,
+    "distance_coverage": 0.875,
+    "complete_rows": 1.0,
+    "identity_sources": {
+      "normalized_name": 16
+    },
+    "history_starts_sorted": [
+      2,
+      3,
+      4,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      10,
+      12,
+      12,
+      14,
+      16,
+      19,
+      23
+    ],
+    "distance_starts_sorted": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      4,
+      5,
+      5,
+      6,
+      7,
+      7,
+      7,
+      9,
+      14,
+      19
+    ]
+  },
+  "confidence": "low",
+  "model_agreement": "medium",
   "recommended_numbers": [],
-  "ranked_horses": []
+  "final_five": [
+    11,
+    5,
+    3,
+    2,
+    7
+  ],
+  "ranked_horses": [
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 11,
+      "horse_name": "GUILLERETTE",
+      "probability_winner": 0.144894,
+      "raw_probability_winner": 0.552492,
+      "probability_top3": 0.58228,
+      "probability_top5": 0.72374,
+      "ensemble_score": 0.598993,
+      "model_disagreement": 0.074702,
+      "data_completeness": 1.0,
+      "predicted_rank": 1
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 5,
+      "horse_name": "FEVE",
+      "probability_winner": 0.141115,
+      "raw_probability_winner": 0.538084,
+      "probability_top3": 0.577844,
+      "probability_top5": 0.720717,
+      "ensemble_score": 0.591859,
+      "model_disagreement": 0.078421,
+      "data_completeness": 1.0,
+      "predicted_rank": 2
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 3,
+      "horse_name": "OLYMPIC GOAL",
+      "probability_winner": 0.125968,
+      "raw_probability_winner": 0.480326,
+      "probability_top3": 0.553317,
+      "probability_top5": 0.704629,
+      "ensemble_score": 0.558885,
+      "model_disagreement": 0.093414,
+      "data_completeness": 1.0,
+      "predicted_rank": 3
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 2,
+      "horse_name": "BOTICELLI",
+      "probability_winner": 0.099404,
+      "raw_probability_winner": 0.379035,
+      "probability_top3": 0.492668,
+      "probability_top5": 0.632891,
+      "ensemble_score": 0.483741,
+      "model_disagreement": 0.103826,
+      "data_completeness": 1.0,
+      "predicted_rank": 4
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 7,
+      "horse_name": "JUST JIM",
+      "probability_winner": 0.089083,
+      "raw_probability_winner": 0.339681,
+      "probability_top3": 0.475947,
+      "probability_top5": 0.650325,
+      "ensemble_score": 0.466404,
+      "model_disagreement": 0.127138,
+      "data_completeness": 1.0,
+      "predicted_rank": 5
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 4,
+      "horse_name": "FAST RAAJ",
+      "probability_winner": 0.073632,
+      "raw_probability_winner": 0.280766,
+      "probability_top3": 0.429568,
+      "probability_top5": 0.582117,
+      "ensemble_score": 0.41205,
+      "model_disagreement": 0.123029,
+      "data_completeness": 1.0,
+      "predicted_rank": 6
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 14,
+      "horse_name": "HERMES WOOD",
+      "probability_winner": 0.054837,
+      "raw_probability_winner": 0.2091,
+      "probability_top3": 0.37608,
+      "probability_top5": 0.541329,
+      "ensemble_score": 0.355302,
+      "model_disagreement": 0.135633,
+      "data_completeness": 1.0,
+      "predicted_rank": 7
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 8,
+      "horse_name": "LAVENDIN",
+      "probability_winner": 0.046813,
+      "raw_probability_winner": 0.178502,
+      "probability_top3": 0.352675,
+      "probability_top5": 0.519609,
+      "ensemble_score": 0.329976,
+      "model_disagreement": 0.139267,
+      "data_completeness": 1.0,
+      "predicted_rank": 8
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 16,
+      "horse_name": "ROCKY RUN",
+      "probability_winner": 0.044434,
+      "raw_probability_winner": 0.16943,
+      "probability_top3": 0.347185,
+      "probability_top5": 0.517219,
+      "ensemble_score": 0.323955,
+      "model_disagreement": 0.141996,
+      "data_completeness": 1.0,
+      "predicted_rank": 9
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 15,
+      "horse_name": "MEMPHIS TENNESSEE",
+      "probability_winner": 0.036436,
+      "raw_probability_winner": 0.138935,
+      "probability_top3": 0.301937,
+      "probability_top5": 0.477338,
+      "ensemble_score": 0.284309,
+      "model_disagreement": 0.138183,
+      "data_completeness": 1.0,
+      "predicted_rank": 10
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 1,
+      "horse_name": "STAR OF ARTABAN",
+      "probability_winner": 0.034448,
+      "raw_probability_winner": 0.131354,
+      "probability_top3": 0.301296,
+      "probability_top5": 0.474743,
+      "ensemble_score": 0.281144,
+      "model_disagreement": 0.140191,
+      "data_completeness": 1.0,
+      "predicted_rank": 11
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 12,
+      "horse_name": "HER CHRISTOPHER",
+      "probability_winner": 0.030838,
+      "raw_probability_winner": 0.117587,
+      "probability_top3": 0.289994,
+      "probability_top5": 0.461372,
+      "ensemble_score": 0.268684,
+      "model_disagreement": 0.14035,
+      "data_completeness": 1.0,
+      "predicted_rank": 12
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 13,
+      "horse_name": "ALMAROMY",
+      "probability_winner": 0.029803,
+      "raw_probability_winner": 0.113641,
+      "probability_top3": 0.287627,
+      "probability_top5": 0.459347,
+      "ensemble_score": 0.26589,
+      "model_disagreement": 0.141135,
+      "data_completeness": 1.0,
+      "predicted_rank": 13
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 6,
+      "horse_name": "TASHANKA",
+      "probability_winner": 0.02215,
+      "raw_probability_winner": 0.08446,
+      "probability_top3": 0.252353,
+      "probability_top5": 0.423454,
+      "ensemble_score": 0.232396,
+      "model_disagreement": 0.138396,
+      "data_completeness": 1.0,
+      "predicted_rank": 14
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 10,
+      "horse_name": "PIQUOISEAU",
+      "probability_winner": 0.017293,
+      "raw_probability_winner": 0.06594,
+      "probability_top3": 0.219312,
+      "probability_top5": 0.374419,
+      "ensemble_score": 0.200855,
+      "model_disagreement": 0.125937,
+      "data_completeness": 1.0,
+      "predicted_rank": 15
+    },
+    {
+      "race_key": "2026-12-30|DEAUVILLE-LA TOUQUES|1",
+      "horse_number": 9,
+      "horse_name": "ABIAT",
+      "probability_winner": 0.008852,
+      "raw_probability_winner": 0.033754,
+      "probability_top3": 0.157358,
+      "probability_top5": 0.302185,
+      "ensemble_score": 0.146209,
+      "model_disagreement": 0.109701,
+      "data_completeness": 1.0,
+      "predicted_rank": 16
+    }
+  ],
+  "race_opportunity": {
+    "tier": "B",
+    "model_quality_score": 59.82,
+    "market_edge_available": false,
+    "market_evidence_source": null,
+    "market_evidence_captured_at": null,
+    "value_candidates": [],
+    "top_candidate_margin": 0.007134,
+    "top5_mean_top3_probability": 0.536411,
+    "top5_mean_top5_probability": 0.68646,
+    "top5_mean_model_agreement": 0.9045,
+    "top5_mean_data_completeness": 1.0,
+    "reasons": [
+      "tight_top_candidates",
+      "complete_pre_race_data"
+    ],
+    "policy": {
+      "race_quality_is_not_profitability": true,
+      "market_prices_must_be_observed": true,
+      "probabilities_are_not_prices": true,
+      "winner_probabilities_are_race_normalized": true,
+      "normalization_does_not_prove_calibration": true,
+      "market_edge_does_not_authorize_betting": true
+    }
+  },
+  "selection_filter": {
+    "decision": "NO_BET",
+    "gate_reasons": [
+      "top_win_prob_low:0.145<0.18"
+    ],
+    "recommended_numbers": [],
+    "research_numbers": [
+      11,
+      5,
+      3
+    ],
+    "top_win_probability": 0.144894,
+    "edge_vs_uniform": 0.082394,
+    "score_separation": 0.275038,
+    "coverage": {
+      "history_coverage": 1.0,
+      "jockey_coverage": 1.0,
+      "trainer_coverage": 1.0,
+      "mean_history_starts": 9.875
+    },
+    "baseline_win_prob": 0.0625,
+    "history_requirement_relaxed": true,
+    "effective_min_mean_history_starts": 0.8
+  },
+  "selection_policy": "independent_evidence_ensemble_with_disagreement_penalty_plus_race_opportunity_and_strict_selection_filters",
+  "autopilot_guard": {
+    "health": "stable_observation",
+    "decision": "PASS",
+    "gate_reasons": [
+      "low_model_confidence",
+      "economic_validation_unavailable"
+    ],
+    "recent_verified_predictions": 50,
+    "recent_winner_hit_rate": 0.12,
+    "recent_winner_in_top3_rate": 0.26,
+    "recent_order_engine_winner_hit_rate": 0.0,
+    "recent_exact_top3_order_rate": 0.0,
+    "recent_exact_top5_order_rate": 0.0,
+    "recent_recommended_hit_average": 0.0,
+    "engine_attribution": {
+      "strength": {
+        "winner_hit_rate": 0.12,
+        "winner_in_top3_rate": 0.26,
+        "winner_in_top5_rate": 0.4,
+        "avg_actual_top3_covered_by_top3": 0.7,
+        "avg_actual_top3_covered_by_top5": 1.04,
+        "avg_actual_top5_covered_by_top5": 1.04,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.18
+      },
+      "order": {
+        "winner_hit_rate": 0.0,
+        "winner_in_top3_rate": 0.0,
+        "winner_in_top5_rate": 0.0,
+        "avg_actual_top3_covered_by_top3": 0.0,
+        "avg_actual_top3_covered_by_top5": 0.0,
+        "avg_actual_top5_covered_by_top5": 0.0,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.0
+      },
+      "fused": {
+        "winner_hit_rate": 0.12,
+        "winner_in_top3_rate": 0.26,
+        "winner_in_top5_rate": 0.4,
+        "avg_actual_top3_covered_by_top3": 0.7,
+        "avg_actual_top3_covered_by_top5": 1.04,
+        "avg_actual_top5_covered_by_top5": 1.04,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.18
+      }
+    },
+    "order_walk_forward_pairwise_accuracy": 0.6013,
+    "feature_drift_severity": "unrated",
+    "economic_validation_status": "awaiting_market_odds",
+    "economic_validation_roi": null,
+    "prediction_confidence": "low",
+    "confidence_reasons": [
+      "top candidates are tightly separated"
+    ],
+    "difficulty": {},
+    "gate_policy": {
+      "PASS_means_insufficient_or_unstable_evidence": true,
+      "PLAY_CANDIDATE_is_not_a_guarantee_of_outcome_or_profit": true,
+      "insufficient_verified_history_blocks": true,
+      "severe_feature_drift_blocks": true,
+      "low_confidence_blocks": true,
+      "engine_disagreement_blocks": false,
+      "high_difficulty_blocks": true,
+      "degraded_recent_winner_accuracy_blocks": true,
+      "order_engine_below_random_baseline_blocks": true,
+      "missing_or_negative_economic_validation_blocks": true
+    }
+  },
+  "research_numbers": [
+    11,
+    5,
+    3
+  ],
+  "live_decision": "NO_BET",
+  "mode_detail": "research_only",
+  "no_bet_reason": [
+    "low_model_confidence",
+    "economic_validation_unavailable",
+    "top_win_prob_low:0.145<0.18"
+  ]
 }

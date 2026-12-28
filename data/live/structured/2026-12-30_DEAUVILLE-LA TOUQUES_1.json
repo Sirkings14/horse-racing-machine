@@ -1,0 +1,372 @@
+{
+  "document_type": "program",
+  "source_file": "live_program_JH_PMUB_DU_30-12-2026_1c3119b598.pdf",
+  "parsed_at": "2026-12-28T18:00:01.166224Z",
+  "date": "2026-12-30",
+  "race": {
+    "race_name": "PRIX DE GIVERNY",
+    "track": "DEAUVILLE-LA TOUQUES",
+    "race_number": 1,
+    "race_type": "PLAT",
+    "runners_count": 16,
+    "distance": 1900,
+    "prize_euros": 50900
+  },
+  "horses": [
+    {
+      "number": 1,
+      "horse": "STAR OF ARTABAN",
+      "description": "",
+      "performance": "6.0.0.1.1",
+      "gains": 56641,
+      "sex": "H",
+      "age": 4,
+      "trainer": "JV.TOUX",
+      "jockey": "P.BAZIRE",
+      "driver": "P.BAZIRE",
+      "owner": "JV.TOUX",
+      "weight": 60.0,
+      "draw": 16
+    },
+    {
+      "number": 2,
+      "horse": "BOTICELLI",
+      "description": "",
+      "performance": "0.1.9.0.4",
+      "gains": 79184,
+      "sex": "H",
+      "age": 4,
+      "trainer": "M.RULEC",
+      "jockey": "M.FAVRIAUX",
+      "driver": "M.FAVRIAUX",
+      "owner": "S.MOLKS",
+      "weight": 59.0,
+      "draw": 14
+    },
+    {
+      "number": 3,
+      "horse": "OLYMPIC GOAL",
+      "description": "",
+      "performance": "7.6.0.0.1",
+      "gains": 94377,
+      "sex": "H",
+      "age": 6,
+      "trainer": "F.MONNIER",
+      "jockey": "J.MOUTARD",
+      "driver": "J.MOUTARD",
+      "owner": "HYPERION SARL",
+      "weight": 58.5,
+      "draw": 2
+    },
+    {
+      "number": 4,
+      "horse": "FAST RAAJ",
+      "description": "",
+      "performance": "6.8.6.0.0",
+      "gains": 383723,
+      "sex": "H",
+      "age": 8,
+      "trainer": "Y.BARBEROT",
+      "jockey": "D.PROVOST",
+      "driver": "D.PROVOST",
+      "owner": "A.JATHIERE",
+      "weight": 58.5,
+      "draw": 7
+    },
+    {
+      "number": 5,
+      "horse": "FEVE",
+      "description": "",
+      "performance": "1.5.0.0.4",
+      "gains": 100233,
+      "sex": "F",
+      "age": 4,
+      "trainer": "J.LEROY",
+      "jockey": "H.BOUTIN",
+      "driver": "H.BOUTIN",
+      "owner": "EC. MESSICA",
+      "weight": 58.0,
+      "draw": 13
+    },
+    {
+      "number": 6,
+      "horse": "TASHANKA",
+      "description": "",
+      "performance": "0.1.6.4.3",
+      "gains": 103191,
+      "sex": "M",
+      "age": 5,
+      "trainer": "A.FOUASSIER",
+      "jockey": "F.LEFEBVRE",
+      "driver": "F.LEFEBVRE",
+      "owner": "G.MARMORAT",
+      "weight": 58.0,
+      "draw": 9
+    },
+    {
+      "number": 7,
+      "horse": "JUST JIM",
+      "description": "",
+      "performance": "2.3.6.4.0",
+      "gains": 65298,
+      "sex": "H",
+      "age": 5,
+      "trainer": "A.COUETIL",
+      "jockey": "O.ANDIGNE",
+      "driver": "O.ANDIGNE",
+      "owner": "SC THIERRY PIGEON",
+      "weight": 58.0,
+      "draw": 4
+    },
+    {
+      "number": 8,
+      "horse": "LAVENDIN",
+      "description": "",
+      "performance": "2.1.0.7.7",
+      "gains": 106743,
+      "sex": "H",
+      "age": 5,
+      "trainer": "A.FOUASSIER",
+      "jockey": "A.CRASTUS",
+      "driver": "A.CRASTUS",
+      "owner": "EC. DU SUD",
+      "weight": 57.5,
+      "draw": 8
+    },
+    {
+      "number": 9,
+      "horse": "ABIAT",
+      "description": "",
+      "performance": "0.5.0.4.4",
+      "gains": 86708,
+      "sex": "F",
+      "age": 5,
+      "trainer": "M.RULEC",
+      "jockey": "H.LEBOUC",
+      "driver": "H.LEBOUC",
+      "owner": "L.SAROVA",
+      "weight": 57.0,
+      "draw": 10
+    },
+    {
+      "number": 10,
+      "horse": "PIQUOISEAU",
+      "description": "",
+      "performance": "2.8.6.0.0",
+      "gains": 48231,
+      "sex": "H",
+      "age": 4,
+      "trainer": "D.ARTU",
+      "jockey": "S.PASQUIER",
+      "driver": "S.PASQUIER",
+      "owner": "D.ARTU",
+      "weight": 57.0,
+      "draw": 12
+    },
+    {
+      "number": 11,
+      "horse": "GUILLERETTE",
+      "description": "",
+      "performance": "5.0.0.0.0",
+      "gains": 99828,
+      "sex": "F",
+      "age": 4,
+      "trainer": "C.BARANDE BARBE",
+      "jockey": "A.MOLINS",
+      "driver": "A.MOLINS",
+      "owner": "C.BARANDE BARBE",
+      "weight": 56.0,
+      "draw": 6
+    },
+    {
+      "number": 12,
+      "horse": "HER CHRISTOPHER",
+      "description": "",
+      "performance": "4.2.1.9.6",
+      "gains": 94254,
+      "sex": "H",
+      "age": 5,
+      "trainer": "M.CESANDRI",
+      "jockey": "L.PLOMMEE",
+      "driver": "L.PLOMMEE",
+      "owner": "T.RAVIER/EC.BONARDEL",
+      "weight": 56.0,
+      "draw": 11
+    },
+    {
+      "number": 13,
+      "horse": "ALMAROMY",
+      "description": "",
+      "performance": "5.5.3.8.1",
+      "gains": 77507,
+      "sex": "F",
+      "age": 4,
+      "trainer": "D.BONILLA",
+      "jockey": "E.HARDOUIN",
+      "driver": "E.HARDOUIN",
+      "owner": "M.LABEUR",
+      "weight": 56.0,
+      "draw": 15
+    },
+    {
+      "number": 14,
+      "horse": "HERMES WOOD",
+      "description": "",
+      "performance": "0.4.1.0.0",
+      "gains": 91390,
+      "sex": "H",
+      "age": 4,
+      "trainer": "C.FEY",
+      "jockey": "T.BACHELOT",
+      "driver": "T.BACHELOT",
+      "owner": "A.HEYNE",
+      "weight": 56.0,
+      "draw": 3
+    },
+    {
+      "number": 15,
+      "horse": "MEMPHIS TENNESSEE",
+      "description": "",
+      "performance": "3.1.7.9.0",
+      "gains": 90789,
+      "sex": "M",
+      "age": 5,
+      "trainer": "Y.BONNEFOY",
+      "jockey": "L.BOISSEAU",
+      "driver": "L.BOISSEAU",
+      "owner": "LUGDUNUM RACING 3",
+      "weight": 55.5,
+      "draw": 5
+    },
+    {
+      "number": 16,
+      "horse": "ROCKY RUN",
+      "description": "",
+      "performance": "1.9.0.2.0",
+      "gains": 38388,
+      "sex": "H",
+      "age": 4,
+      "trainer": "N.PERRET",
+      "jockey": "T.TRULLIER",
+      "driver": "T.TRULLIER",
+      "owner": "J.N..TEMAM",
+      "weight": 55.5,
+      "draw": 1
+    }
+  ],
+  "program_table_mapping_status": "mapped",
+  "rankings": {
+    "favorites": [
+      3,
+      12,
+      7,
+      15,
+      16,
+      10,
+      13
+    ],
+    "form": [
+      12,
+      15,
+      13,
+      7,
+      3
+    ],
+    "class": [
+      1,
+      8,
+      14,
+      16,
+      7
+    ],
+    "progress": [
+      12,
+      1,
+      8,
+      10,
+      6
+    ],
+    "regularity": [
+      8,
+      13,
+      12,
+      14,
+      3
+    ]
+  },
+  "press_odds": {
+    "tierce_magazine": {
+      "1": {
+        "fractional": "25/1",
+        "decimal": 26.0
+      },
+      "2": {
+        "fractional": "31/1",
+        "decimal": 32.0
+      },
+      "3": {
+        "fractional": "10/1",
+        "decimal": 11.0
+      },
+      "4": {
+        "fractional": "19/1",
+        "decimal": 20.0
+      },
+      "5": {
+        "fractional": "23/1",
+        "decimal": 24.0
+      },
+      "6": {
+        "fractional": "33/1",
+        "decimal": 34.0
+      },
+      "7": {
+        "fractional": "11/1",
+        "decimal": 12.0
+      },
+      "8": {
+        "fractional": "24/1",
+        "decimal": 25.0
+      },
+      "9": {
+        "fractional": "7/1",
+        "decimal": 8.0
+      },
+      "10": {
+        "fractional": "14/1",
+        "decimal": 15.0
+      },
+      "11": {
+        "fractional": "21/1",
+        "decimal": 22.0
+      },
+      "12": {
+        "fractional": "18/1",
+        "decimal": 19.0
+      },
+      "13": {
+        "fractional": "13/1",
+        "decimal": 14.0
+      },
+      "14": {
+        "fractional": "17/1",
+        "decimal": 18.0
+      },
+      "15": {
+        "fractional": "27/1",
+        "decimal": 28.0
+      },
+      "16": {
+        "fractional": "34/1",
+        "decimal": 35.0
+      }
+    }
+  },
+  "press_odds_status": "observed_in_program",
+  "published_arrival": [],
+  "source_url": "https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_30-12-2026.pdf",
+  "source_domain": "lonab.bf",
+  "source_sha256": "101e15a6ff79ea0bb64ea70ae2ffaea2fd6edbb63497222b1ac2782ba653eff6",
+  "validation_status": "validated",
+  "validation_reason": "validated"
+}
