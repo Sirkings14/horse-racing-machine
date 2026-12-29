@@ -1,9 +1,407 @@
 {
-  "prediction_id": null,
-  "generated_at": "2026-12-29T15:54:35.886661+00:00",
-  "model_version": null,
-  "mode": "v3_unavailable",
-  "reason": "no_unfinished_current_or_future_race",
+  "prediction_id": "2026-12-31|PARIS-VINCENNES|6|2026-12-29T20:15:46.485053+00:00",
+  "generated_at": "2026-12-29T20:15:46.485063+00:00",
+  "model_version": "v4-evidence-no-press",
+  "model_fingerprint": "3f6fb62d6d9b4df067a2009d55a75c2702769740f1eab4164dae01eb94f7115b",
+  "source_program_fingerprint": "81be14c368227dec12bfd268f175e32dca7e6eccf4cabc16f4be3f2288ff5eaa",
+  "mode": "v5_market_opportunity_layer",
+  "race_key": "2026-12-31|PARIS-VINCENNES|6",
+  "race": {
+    "date": "2026-12-31",
+    "track": "PARIS-VINCENNES",
+    "race_number": 6,
+    "race_name": "PRIX DE SALVANHAC",
+    "race_type": "ATTELE",
+    "distance": 2700,
+    "runners_count": 15
+  },
+  "truth_gate": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "press_independent": true,
+    "post_race_data_excluded": true
+  },
+  "press_dependency": false,
+  "post_race_feature_policy": "hard_exclusion",
+  "feature_health": {
+    "runners": 15,
+    "history_coverage": 0.8,
+    "course_coverage": 0.667,
+    "distance_coverage": 0.733,
+    "complete_rows": 1.0,
+    "identity_sources": {
+      "normalized_name": 15
+    },
+    "history_starts_sorted": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      4,
+      4,
+      6,
+      8,
+      8,
+      8,
+      9,
+      11,
+      14,
+      15
+    ],
+    "distance_starts_sorted": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      3,
+      3,
+      5,
+      5,
+      7,
+      8,
+      8,
+      9
+    ]
+  },
+  "confidence": "medium",
+  "model_agreement": "medium",
   "recommended_numbers": [],
-  "ranked_horses": []
+  "final_five": [
+    6,
+    4,
+    8,
+    5,
+    3
+  ],
+  "ranked_horses": [
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 6,
+      "horse_name": "JAFLOSA GIRL",
+      "probability_winner": 0.173178,
+      "raw_probability_winner": 0.58446,
+      "probability_top3": 0.610936,
+      "probability_top5": 0.748012,
+      "ensemble_score": 0.627834,
+      "model_disagreement": 0.071678,
+      "data_completeness": 1.0,
+      "predicted_rank": 1
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 4,
+      "horse_name": "KASSYA",
+      "probability_winner": 0.145614,
+      "raw_probability_winner": 0.491433,
+      "probability_top3": 0.564062,
+      "probability_top5": 0.717096,
+      "ensemble_score": 0.570055,
+      "model_disagreement": 0.094056,
+      "data_completeness": 1.0,
+      "predicted_rank": 2
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 8,
+      "horse_name": "KOUFRA IRIS'EYES",
+      "probability_winner": 0.140257,
+      "raw_probability_winner": 0.473353,
+      "probability_top3": 0.543377,
+      "probability_top5": 0.69793,
+      "ensemble_score": 0.550436,
+      "model_disagreement": 0.093823,
+      "data_completeness": 1.0,
+      "predicted_rank": 3
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 5,
+      "horse_name": "KEY LADY",
+      "probability_winner": 0.129325,
+      "raw_probability_winner": 0.43646,
+      "probability_top3": 0.531183,
+      "probability_top5": 0.692373,
+      "ensemble_score": 0.531953,
+      "model_disagreement": 0.105644,
+      "data_completeness": 1.0,
+      "predicted_rank": 4
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 3,
+      "horse_name": "DADA DEL RONCO",
+      "probability_winner": 0.101346,
+      "raw_probability_winner": 0.342034,
+      "probability_top3": 0.477221,
+      "probability_top5": 0.650783,
+      "ensemble_score": 0.467859,
+      "model_disagreement": 0.12637,
+      "data_completeness": 1.0,
+      "predicted_rank": 5
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 11,
+      "horse_name": "IENA D'ORGERES",
+      "probability_winner": 0.067344,
+      "raw_probability_winner": 0.227278,
+      "probability_top3": 0.399325,
+      "probability_top5": 0.592151,
+      "ensemble_score": 0.382164,
+      "model_disagreement": 0.149039,
+      "data_completeness": 1.0,
+      "predicted_rank": 6
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 14,
+      "horse_name": "KOUREAS D'ELA",
+      "probability_winner": 0.05148,
+      "raw_probability_winner": 0.17374,
+      "probability_top3": 0.349504,
+      "probability_top5": 0.52439,
+      "ensemble_score": 0.327812,
+      "model_disagreement": 0.143152,
+      "data_completeness": 1.0,
+      "predicted_rank": 7
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 12,
+      "horse_name": "ESPERIA FONT",
+      "probability_winner": 0.048972,
+      "raw_probability_winner": 0.165275,
+      "probability_top3": 0.341822,
+      "probability_top5": 0.51533,
+      "ensemble_score": 0.319625,
+      "model_disagreement": 0.142911,
+      "data_completeness": 1.0,
+      "predicted_rank": 8
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 9,
+      "horse_name": "JUST A LADY",
+      "probability_winner": 0.045022,
+      "raw_probability_winner": 0.151946,
+      "probability_top3": 0.321515,
+      "probability_top5": 0.491742,
+      "ensemble_score": 0.300871,
+      "model_disagreement": 0.138721,
+      "data_completeness": 1.0,
+      "predicted_rank": 9
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 1,
+      "horse_name": "TOSCANA SOUTHWIND",
+      "probability_winner": 0.037323,
+      "raw_probability_winner": 0.125961,
+      "probability_top3": 0.303255,
+      "probability_top5": 0.475964,
+      "ensemble_score": 0.280675,
+      "model_disagreement": 0.142892,
+      "data_completeness": 1.0,
+      "predicted_rank": 10
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 13,
+      "horse_name": "JOIE DE LA COTE",
+      "probability_winner": 0.034413,
+      "raw_probability_winner": 0.116141,
+      "probability_top3": 0.291429,
+      "probability_top5": 0.466693,
+      "ensemble_score": 0.269956,
+      "model_disagreement": 0.143112,
+      "data_completeness": 1.0,
+      "predicted_rank": 11
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 2,
+      "horse_name": "JESTA BUISSONAY",
+      "probability_winner": 0.011417,
+      "raw_probability_winner": 0.038532,
+      "probability_top3": 0.166893,
+      "probability_top5": 0.311941,
+      "ensemble_score": 0.154312,
+      "model_disagreement": 0.111688,
+      "data_completeness": 1.0,
+      "predicted_rank": 12
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 10,
+      "horse_name": "NILLA LANE",
+      "probability_winner": 0.008975,
+      "raw_probability_winner": 0.030289,
+      "probability_top3": 0.148035,
+      "probability_top5": 0.287384,
+      "ensemble_score": 0.137673,
+      "model_disagreement": 0.105082,
+      "data_completeness": 1.0,
+      "predicted_rank": 13
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 15,
+      "horse_name": "IDOLE DE MEAT",
+      "probability_winner": 0.002685,
+      "raw_probability_winner": 0.009063,
+      "probability_top3": 0.076154,
+      "probability_top5": 0.172679,
+      "ensemble_score": 0.073439,
+      "model_disagreement": 0.067155,
+      "data_completeness": 1.0,
+      "predicted_rank": 14
+    },
+    {
+      "race_key": "2026-12-31|PARIS-VINCENNES|6",
+      "horse_number": 7,
+      "horse_name": "CORAL COGER",
+      "probability_winner": 0.002649,
+      "raw_probability_winner": 0.008939,
+      "probability_top3": 0.07561,
+      "probability_top5": 0.172727,
+      "ensemble_score": 0.073134,
+      "model_disagreement": 0.06725,
+      "data_completeness": 1.0,
+      "predicted_rank": 15
+    }
+  ],
+  "race_opportunity": {
+    "tier": "B",
+    "model_quality_score": 68.03,
+    "market_edge_available": false,
+    "market_evidence_source": null,
+    "market_evidence_captured_at": null,
+    "value_candidates": [],
+    "top_candidate_margin": 0.057779,
+    "top5_mean_top3_probability": 0.545356,
+    "top5_mean_top5_probability": 0.701239,
+    "top5_mean_model_agreement": 0.901686,
+    "top5_mean_data_completeness": 1.0,
+    "reasons": [
+      "clear_top_candidate",
+      "complete_pre_race_data"
+    ],
+    "policy": {
+      "race_quality_is_not_profitability": true,
+      "market_prices_must_be_observed": true,
+      "probabilities_are_not_prices": true,
+      "winner_probabilities_are_race_normalized": true,
+      "normalization_does_not_prove_calibration": true,
+      "market_edge_does_not_authorize_betting": true
+    }
+  },
+  "selection_filter": {
+    "decision": "NO_BET",
+    "gate_reasons": [
+      "top_win_prob_low:0.173<0.18"
+    ],
+    "recommended_numbers": [],
+    "research_numbers": [
+      6,
+      4,
+      8
+    ],
+    "top_win_probability": 0.173178,
+    "edge_vs_uniform": 0.106511,
+    "score_separation": 0.308209,
+    "coverage": {
+      "history_coverage": 0.8,
+      "jockey_coverage": 1.0,
+      "trainer_coverage": 0.9333,
+      "mean_history_starts": 6.1333
+    },
+    "baseline_win_prob": 0.066667,
+    "history_requirement_relaxed": true,
+    "effective_min_mean_history_starts": 0.8
+  },
+  "selection_policy": "independent_evidence_ensemble_with_disagreement_penalty_plus_race_opportunity_and_strict_selection_filters",
+  "autopilot_guard": {
+    "health": "stable_observation",
+    "decision": "PASS",
+    "gate_reasons": [
+      "economic_validation_unavailable"
+    ],
+    "recent_verified_predictions": 50,
+    "recent_winner_hit_rate": 0.12,
+    "recent_winner_in_top3_rate": 0.26,
+    "recent_order_engine_winner_hit_rate": 0.0,
+    "recent_exact_top3_order_rate": 0.0,
+    "recent_exact_top5_order_rate": 0.0,
+    "recent_recommended_hit_average": 0.0,
+    "engine_attribution": {
+      "strength": {
+        "winner_hit_rate": 0.12,
+        "winner_in_top3_rate": 0.26,
+        "winner_in_top5_rate": 0.4,
+        "avg_actual_top3_covered_by_top3": 0.7,
+        "avg_actual_top3_covered_by_top5": 1.04,
+        "avg_actual_top5_covered_by_top5": 1.04,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.18
+      },
+      "order": {
+        "winner_hit_rate": 0.0,
+        "winner_in_top3_rate": 0.0,
+        "winner_in_top5_rate": 0.0,
+        "avg_actual_top3_covered_by_top3": 0.0,
+        "avg_actual_top3_covered_by_top5": 0.0,
+        "avg_actual_top5_covered_by_top5": 0.0,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.0
+      },
+      "fused": {
+        "winner_hit_rate": 0.12,
+        "winner_in_top3_rate": 0.26,
+        "winner_in_top5_rate": 0.4,
+        "avg_actual_top3_covered_by_top3": 0.7,
+        "avg_actual_top3_covered_by_top5": 1.04,
+        "avg_actual_top5_covered_by_top5": 1.04,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.18
+      }
+    },
+    "order_walk_forward_pairwise_accuracy": 0.6013,
+    "feature_drift_severity": "unrated",
+    "economic_validation_status": "awaiting_market_odds",
+    "economic_validation_roi": null,
+    "prediction_confidence": "medium",
+    "confidence_reasons": [],
+    "difficulty": {},
+    "gate_policy": {
+      "PASS_means_insufficient_or_unstable_evidence": true,
+      "PLAY_CANDIDATE_is_not_a_guarantee_of_outcome_or_profit": true,
+      "insufficient_verified_history_blocks": true,
+      "severe_feature_drift_blocks": true,
+      "low_confidence_blocks": true,
+      "engine_disagreement_blocks": false,
+      "high_difficulty_blocks": true,
+      "degraded_recent_winner_accuracy_blocks": true,
+      "order_engine_below_random_baseline_blocks": true,
+      "missing_or_negative_economic_validation_blocks": true
+    }
+  },
+  "research_numbers": [
+    6,
+    4,
+    8
+  ],
+  "live_decision": "NO_BET",
+  "mode_detail": "research_only",
+  "no_bet_reason": [
+    "economic_validation_unavailable",
+    "top_win_prob_low:0.173<0.18"
+  ]
 }
