@@ -9688,5 +9688,136 @@
       "duplicate_numbers": [],
       "program_source": "program_JH_PMUB_DU_27-12-2026_625cf2d701_3694ad8781.json"
     }
+  },
+  {
+    "race_key": "2026-12-28|PAU|5",
+    "prediction_id": "2026-12-28|PAU|5|2026-12-27T14:43:34.494935+00:00",
+    "model_version": "v4-evidence-no-press",
+    "mode": "v5_market_opportunity_layer",
+    "predicted_at": "2026-12-27T14:43:34.494945+00:00",
+    "verified_at": "2026-12-29T02:37:59.057059+00:00",
+    "result": {
+      "race_key": "2026-12-28|PAU|5",
+      "date": "2026-12-28",
+      "track": "PAU",
+      "race_number": 5,
+      "arrival": [
+        13,
+        8,
+        17
+      ],
+      "winner": 13,
+      "second": 8,
+      "third": 17,
+      "truth_validation": {
+        "accepted_for_learning": true,
+        "reason": "validated_against_program_roster",
+        "race_key": "2026-12-28|PAU|5",
+        "arrival_positions_available": 3,
+        "declared_runner_count": 18,
+        "unknown_numbers": [],
+        "duplicate_numbers": [],
+        "program_source": "program_JH_PMUB_DU_28-12-2026_3ef1a16004_557ff304c2.json"
+      }
+    },
+    "prediction": {
+      "recommended_numbers": [],
+      "model_candidates": [
+        2,
+        16,
+        7,
+        3,
+        4
+      ],
+      "top3_numbers": [
+        2,
+        16,
+        7
+      ],
+      "ranked_top5": [
+        2,
+        16,
+        7,
+        3,
+        4
+      ],
+      "predicted_finish_order_top5": [
+        2,
+        16,
+        7,
+        3,
+        4
+      ],
+      "order_engine_top5": [],
+      "confidence": "low",
+      "model_agreement": "low",
+      "monitoring": {},
+      "difficulty": {},
+      "live_decision": "NO_BET",
+      "gate_reasons": [
+        "economic_validation_unavailable"
+      ]
+    },
+    "metrics": {
+      "winner_hit": false,
+      "winner_in_top3": false,
+      "winner_in_top5": false,
+      "order_engine_winner_hit": false,
+      "strength_engine_winner_hit": false,
+      "fused_engine_winner_hit": false,
+      "actual_top3_covered_by_predicted_top3": 0,
+      "actual_top3_covered_by_predicted_top5": 0,
+      "recommended_hit_count": 0,
+      "model_candidate_hit_count": 0,
+      "exact_top3_order": false,
+      "exact_top5_order": false,
+      "top5_position_hits": 0,
+      "engine_attribution": {
+        "strength": {
+          "winner_hit": false,
+          "winner_in_top3": false,
+          "winner_in_top5": false,
+          "actual_top3_covered_by_top3": 0,
+          "actual_top3_covered_by_top5": 0,
+          "actual_top5_covered_by_top5": 0,
+          "exact_top3_order": false,
+          "exact_top5_order": false,
+          "top5_position_hits": 0
+        },
+        "order": {
+          "winner_hit": false,
+          "winner_in_top3": false,
+          "winner_in_top5": false,
+          "actual_top3_covered_by_top3": 0,
+          "actual_top3_covered_by_top5": 0,
+          "actual_top5_covered_by_top5": 0,
+          "exact_top3_order": false,
+          "exact_top5_order": false,
+          "top5_position_hits": 0
+        },
+        "fused": {
+          "winner_hit": false,
+          "winner_in_top3": false,
+          "winner_in_top5": false,
+          "actual_top3_covered_by_top3": 0,
+          "actual_top3_covered_by_top5": 0,
+          "actual_top5_covered_by_top5": 0,
+          "exact_top3_order": false,
+          "exact_top5_order": false,
+          "top5_position_hits": 0
+        }
+      }
+    },
+    "status": "result_verified",
+    "result_validation": {
+      "accepted_for_learning": true,
+      "reason": "validated_against_program_roster",
+      "race_key": "2026-12-28|PAU|5",
+      "arrival_positions_available": 3,
+      "declared_runner_count": 18,
+      "unknown_numbers": [],
+      "duplicate_numbers": [],
+      "program_source": "program_JH_PMUB_DU_28-12-2026_3ef1a16004_557ff304c2.json"
+    }
   }
 ]
