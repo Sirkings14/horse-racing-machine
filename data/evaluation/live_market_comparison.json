@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T00:25:34.468626+00:00",
+  "generated_at": "2026-12-30T00:58:19.463164+00:00",
   "status": "research_only_ready",
   "verified_market_snapshot_count": 67,
   "comparisons_available": 67,
   "comparisons_updated_this_run": 56,
-  "settled_comparisons_available": 53,
-  "settlement_comparisons_updated_this_run": 53,
+  "settled_comparisons_available": 55,
+  "settlement_comparisons_updated_this_run": 55,
   "comparisons": [
     {
       "comparison_id": "2026-10-12|MARSEILLE-BORELY|4|2026-10-12T02:07:28.679461+00:00",
@@ -16506,7 +16506,29 @@
       "research_only": true,
       "real_money_authorized": false,
       "decision_policy_preserved": true,
-      "roi_claim_permitted": false
+      "roi_claim_permitted": false,
+      "settlement_metrics": {
+        "result_verified": true,
+        "accepted_for_learning": true,
+        "verified_at": "2026-12-30T00:58:19.412693+00:00",
+        "winner_number": 5,
+        "model_winner_probability": 0.022008608524515888,
+        "normalized_market_share_for_winner": 0.471117774133532,
+        "model_rank_of_winner": 9,
+        "market_rank_among_priced_runners": 1,
+        "market_rank_of_winner": null,
+        "winner_in_model_top3": false,
+        "winner_in_model_top5": false,
+        "winner_in_market_top3": null,
+        "winner_in_market_top5": null,
+        "full_field_probability_metrics_available": false,
+        "model_multiclass_brier_score": null,
+        "market_multiclass_brier_score": null,
+        "interpretation": "Single-race research diagnostics only. Brier scores are included only when the full field is priced and both probability distributions are valid. This is not ROI.",
+        "research_only": true,
+        "real_money_authorized": false,
+        "roi_claim_permitted": false
+      }
     },
     {
       "comparison_id": "2026-12-29|PARIS-VINCENNES|1|2026-12-29T10:45:53.199802+00:00",
@@ -16691,7 +16713,29 @@
       "research_only": true,
       "real_money_authorized": false,
       "decision_policy_preserved": true,
-      "roi_claim_permitted": false
+      "roi_claim_permitted": false,
+      "settlement_metrics": {
+        "result_verified": true,
+        "accepted_for_learning": true,
+        "verified_at": "2026-12-30T00:58:19.412693+00:00",
+        "winner_number": 5,
+        "model_winner_probability": 0.022008608524515888,
+        "normalized_market_share_for_winner": 0.4607071206505442,
+        "model_rank_of_winner": 9,
+        "market_rank_among_priced_runners": 1,
+        "market_rank_of_winner": null,
+        "winner_in_model_top3": false,
+        "winner_in_model_top5": false,
+        "winner_in_market_top3": null,
+        "winner_in_market_top5": null,
+        "full_field_probability_metrics_available": false,
+        "model_multiclass_brier_score": null,
+        "market_multiclass_brier_score": null,
+        "interpretation": "Single-race research diagnostics only. Brier scores are included only when the full field is priced and both probability distributions are valid. This is not ROI.",
+        "research_only": true,
+        "real_money_authorized": false,
+        "roi_claim_permitted": false
+      }
     }
   ],
   "policy": {

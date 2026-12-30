@@ -1,0 +1,303 @@
+{
+    "document_type": "program",
+    "source_file": "program_JH_PMUB_DU_31-12-2026_a01a7bc2a4_3da7e7a6c4.txt",
+    "parsed_at": "2026-12-30T00:56:26.745181Z",
+    "date": "2026-12-31",
+    "race": {
+        "race_name": "PRIX DE SALVANHAC",
+        "track": "PARIS-VINCENNES",
+        "race_number": 6,
+        "race_type": "ATTELE",
+        "runners_count": 15,
+        "distance": 2700,
+        "prize_euros": 68000
+    },
+    "horses": [
+        {
+            "number": 1,
+            "horse": "TOSCANA SOUTHWIND",
+            "description": "",
+            "performance": "D.D.6.3.7",
+            "gains": 151121,
+            "trainer": "H.E. BONDO",
+            "jockey": "P.Y. VERVA",
+            "driver": "P.Y. VERVA",
+            "owner": "Jorgen j. TRAVSPORT HB",
+            "listed_chrono": "1.10.80"
+        },
+        {
+            "number": 2,
+            "horse": "JESTA BUISSONAY",
+            "description": "",
+            "performance": "8.0.0.0.0",
+            "gains": 186110,
+            "trainer": "S. ROGER",
+            "jockey": "G. GELORMINI",
+            "driver": "G. GELORMINI",
+            "owner": "N. LOLIC",
+            "listed_chrono": "1.12.40"
+        },
+        {
+            "number": 3,
+            "horse": "DADA DEL RONCO",
+            "description": "",
+            "performance": "7.4.5.7.3",
+            "gains": 201648,
+            "trainer": "H.E. BONDO",
+            "jockey": "F. NIVARD",
+            "driver": "F. NIVARD",
+            "owner": "Scu. MUNACONE",
+            "listed_chrono": "1.10.20"
+        },
+        {
+            "number": 4,
+            "horse": "KASSYA",
+            "description": "",
+            "performance": "6.2.3.5.1",
+            "gains": 211770,
+            "trainer": "D. LOCQUENEUX",
+            "jockey": "M. MOTTIER",
+            "driver": "M. MOTTIER",
+            "owner": "EC. des CHARMES",
+            "listed_chrono": "1.11.00"
+        },
+        {
+            "number": 5,
+            "horse": "KEY LADY",
+            "description": "",
+            "performance": "2.0.5.3.2",
+            "gains": 222630,
+            "trainer": "L. BAUDRON",
+            "jockey": "A. ABRIVARD",
+            "driver": "A. ABRIVARD",
+            "owner": "EC. Louis BAUDRON",
+            "listed_chrono": "1.11.70"
+        },
+        {
+            "number": 6,
+            "horse": "JAFLOSA GIRL",
+            "description": "",
+            "performance": "1.4.0.4.0",
+            "gains": 234065,
+            "trainer": "Y. DREUX",
+            "jockey": "E. RAFFIN",
+            "driver": "E. RAFFIN",
+            "owner": "Y. DREUX",
+            "listed_chrono": "1.11.80"
+        },
+        {
+            "number": 7,
+            "horse": "CORAL COGER",
+            "description": "",
+            "performance": "7.6.3.4.5",
+            "gains": 234374,
+            "trainer": "M. NORBERG",
+            "jockey": "M. NORBERG",
+            "driver": "M. NORBERG",
+            "owner": "Ola ASEBO",
+            "listed_chrono": "1.11.30"
+        },
+        {
+            "number": 8,
+            "horse": "KOUFRA IRIS'EYES",
+            "description": "",
+            "performance": "7.6.5.3.2",
+            "gains": 234445,
+            "trainer": "J.M. CHAINEUX",
+            "jockey": "A. COLLETTE",
+            "driver": "A. COLLETTE",
+            "owner": "D. FLAMME",
+            "listed_chrono": "1.11.10"
+        },
+        {
+            "number": 9,
+            "horse": "JUST A LADY",
+            "description": "",
+            "performance": "1.2.D.3.0",
+            "gains": 236875,
+            "trainer": "TH. DUVALDESTIN",
+            "jockey": "CL. DUVALDESTIN",
+            "driver": "CL. DUVALDESTIN",
+            "owner": "Rikard AANONSEN",
+            "listed_chrono": "1.10.60"
+        },
+        {
+            "number": 10,
+            "horse": "NILLA LANE",
+            "description": "",
+            "performance": "1.1.1.1.6",
+            "gains": 238036,
+            "trainer": "J. UNTERSTEINER",
+            "jockey": "J. UNTERSTEINER",
+            "driver": "J. UNTERSTEINER",
+            "owner": "Stall HBK - EASY",
+            "listed_chrono": "0.00.00"
+        },
+        {
+            "number": 11,
+            "horse": "IENA D'ORGERES",
+            "description": "",
+            "performance": "0.D.0.5.4",
+            "gains": 241065,
+            "trainer": "F. TERRY",
+            "jockey": "CEDRIC TERRY",
+            "driver": "CEDRIC TERRY",
+            "owner": "David ARNAUD",
+            "listed_chrono": "1.10.50"
+        },
+        {
+            "number": 12,
+            "horse": "ESPERIA FONT",
+            "description": "",
+            "performance": "1.3.4.5.6",
+            "gains": 244283,
+            "trainer": "A. GOCCIADORO",
+            "jockey": "M. ABRIVARD",
+            "driver": "M. ABRIVARD",
+            "owner": "L. CECCHI",
+            "listed_chrono": "1.13.50"
+        },
+        {
+            "number": 13,
+            "horse": "JOIE DE LA COTE",
+            "description": "",
+            "performance": "9.4.0.4.5",
+            "gains": 253950,
+            "trainer": "S. GUARATO",
+            "jockey": "F. LAGADEUC",
+            "driver": "F. LAGADEUC",
+            "owner": "J. FERTE",
+            "listed_chrono": "1.11.60"
+        },
+        {
+            "number": 14,
+            "horse": "KOUREAS D'ELA",
+            "description": "",
+            "performance": "3.4.7.1.1",
+            "gains": 254755,
+            "trainer": "M. SASSIER",
+            "jockey": "B. ROCHARD",
+            "driver": "B. ROCHARD",
+            "owner": "E. PIERRE",
+            "listed_chrono": "1.10.50"
+        },
+        {
+            "number": 15,
+            "horse": "IDOLE DE MEAT",
+            "description": "",
+            "performance": "0.8.8.0.6",
+            "gains": 254890,
+            "trainer": "F. GUINHUT",
+            "jockey": "F. GUINHUT",
+            "driver": "F. GUINHUT",
+            "owner": "F. GUINHUT",
+            "listed_chrono": "1.12.30"
+        }
+    ],
+    "program_table_mapping_status": "mapped",
+    "rankings": {
+        "favorites": [
+            9,
+            10,
+            12,
+            14,
+            3,
+            5,
+            4
+        ],
+        "form": [
+            10,
+            12,
+            14,
+            3,
+            4
+        ],
+        "class": [
+            5,
+            9,
+            6,
+            8,
+            7
+        ],
+        "progress": [
+            3,
+            14,
+            8,
+            4,
+            13
+        ],
+        "regularity": [
+            4,
+            10,
+            5,
+            12,
+            14
+        ]
+    },
+    "press_odds": {
+        "tierce_magazine": {
+            "1": {
+                "fractional": "69/1",
+                "decimal": 70.0
+            },
+            "2": {
+                "fractional": "57/1",
+                "decimal": 58.0
+            },
+            "3": {
+                "fractional": "18/1",
+                "decimal": 19.0
+            },
+            "4": {
+                "fractional": "17/1",
+                "decimal": 18.0
+            },
+            "5": {
+                "fractional": "13/1",
+                "decimal": 14.0
+            },
+            "6": {
+                "fractional": "5/1",
+                "decimal": 6.0
+            },
+            "7": {
+                "fractional": "8/1",
+                "decimal": 9.0
+            },
+            "8": {
+                "fractional": "62/1",
+                "decimal": 63.0
+            },
+            "9": {
+                "fractional": "10/1",
+                "decimal": 11.0
+            },
+            "10": {
+                "fractional": "33/1",
+                "decimal": 34.0
+            },
+            "11": {
+                "fractional": "9/1",
+                "decimal": 10.0
+            },
+            "12": {
+                "fractional": "28/1",
+                "decimal": 29.0
+            },
+            "13": {
+                "fractional": "20/1",
+                "decimal": 21.0
+            },
+            "14": {
+                "fractional": "29/1",
+                "decimal": 30.0
+            },
+            "15": {
+                "fractional": "22/1",
+                "decimal": 23.0
+            }
+        }
+    },
+    "press_odds_status": "observed_in_program",
+    "published_arrival": []
+}
