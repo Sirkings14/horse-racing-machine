@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T15:32:19.404090+00:00",
+  "updated_at": "2026-12-31T17:08:42.877197+00:00",
   "races": [
     {
       "race_key": "2026-09-13|PARISLONGCHAMP|3",
@@ -2223,10 +2223,30 @@
       "structured_file": "structured/2026-12-31_PARIS-VINCENNES_6.json",
       "status": "validated",
       "prediction_status": "pending",
-      "discovered_at": "2026-12-31T15:32:19.403552+00:00",
+      "discovered_at": "2026-12-31T17:08:42.876692+00:00",
       "result_status": "pending",
       "created_at": "2026-12-29T20:15:39.387179+00:00",
-      "updated_at": "2026-12-31T15:32:19.404063+00:00"
+      "updated_at": "2026-12-31T17:08:42.877177+00:00"
+    },
+    {
+      "race_key": "2027-01-02|PARIS-VINCENNES|4",
+      "date": "2027-01-02",
+      "track": "PARIS-VINCENNES",
+      "race_number": 4,
+      "race_name": "PRIX DE NOZAY",
+      "race_type": "ATTELE",
+      "distance": 2700,
+      "runners_count": 18,
+      "horse_count": 18,
+      "source_url": "https://lonab.bf/sites/default/files/2026-12/JH_PMUB_DU_02-01-2026.pdf",
+      "source_file": "live_program_JH_PMUB_DU_02-01-2026_b6363f3f9f.pdf",
+      "structured_file": "structured/2027-01-02_PARIS-VINCENNES_4.json",
+      "status": "validated",
+      "prediction_status": "pending",
+      "discovered_at": "2026-12-31T17:08:42.755040+00:00",
+      "result_status": "pending",
+      "created_at": "2026-12-31T17:08:38.525832+00:00",
+      "updated_at": "2026-12-31T17:08:42.755498+00:00"
     }
   ]
 }
