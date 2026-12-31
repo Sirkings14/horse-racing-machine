@@ -100,6 +100,35 @@ def paired_comparisons(reports: dict[str, dict]) -> dict:
     return comparisons
 
 
+def temporal_stability(reports: dict[str, dict], block_count: int = 4) -> dict:
+    """Compare each ablation with the full model inside chronological time blocks."""
+    baseline = reports["full"]
+    base_rows = {row["race_key"]: row for row in baseline["race_results"]}
+    keys = sorted(base_rows)
+    if not keys or block_count < 1:
+        return {"status": "insufficient_data", "blocks": []}
+    blocks = []
+    count = min(block_count, len(keys))
+    for index in range(count):
+        lo = (len(keys) * index) // count
+        hi = (len(keys) * (index + 1)) // count
+        block_keys = keys[lo:hi]
+        block = {"block": index + 1, "races": len(block_keys),
+                 "first_race_key": block_keys[0], "last_race_key": block_keys[-1],
+                 "variants": {}}
+        for name, report in reports.items():
+            rows = {row["race_key"]: row for row in report["race_results"]}
+            if set(rows) != set(base_rows):
+                raise ValueError(f"Unmatched evaluation races for temporal stability: {name}")
+            block["variants"][name] = {
+                "winner_hit_rate_at_1": round(sum(float(rows[k]["winner_hit_at_1"]) for k in block_keys) / len(block_keys), 4),
+                "winner_hit_rate_at_3": round(sum(float(rows[k]["winner_hit_at_3"]) for k in block_keys) / len(block_keys), 4),
+                "top3_coverage_by_top3": round(sum(float(rows[k]["top3_coverage_by_top3"]) for k in block_keys) / len(block_keys), 4),
+            }
+        blocks.append(block)
+    return {"status": "scored", "method": "contiguous_chronological_blocks_on_identical_race_keys",
+            "block_count": len(blocks), "blocks": blocks}
+
 def main() -> None:
     rows = json.loads(DATASET.read_text(encoding="utf-8"))
     if not isinstance(rows, list) or not rows:
@@ -153,6 +182,7 @@ def main() -> None:
         "production_artifacts_modified": False,
         "variants": summary,
         "paired_comparisons": comparisons,
+        "temporal_stability": temporal_stability(reports, block_count=4),
         "interpretation_policy": (
             "Feature-group value is assessed by paired out-of-sample deltas on identical "
             "race keys. A confidence interval crossing zero is inconclusive. This is "
