@@ -9950,5 +9950,136 @@
       "duplicate_numbers": [],
       "program_source": "program_JH_PMUB_DU_29-12-2026_cdea0a46e9_94edd63497.json"
     }
+  },
+  {
+    "race_key": "2026-12-31|PARIS-VINCENNES|6",
+    "prediction_id": "2026-12-31|PARIS-VINCENNES|6|2026-12-29T20:15:46.485053+00:00",
+    "model_version": "v4-evidence-no-press",
+    "mode": "v5_market_opportunity_layer",
+    "predicted_at": "2026-12-29T20:15:46.485063+00:00",
+    "verified_at": "2027-01-01T00:56:40.199558+00:00",
+    "result": {
+      "race_key": "2026-12-31|PARIS VINCENNES|6",
+      "date": "2026-12-31",
+      "track": "PARIS VINCENNES",
+      "race_number": 6,
+      "arrival": [
+        14,
+        12,
+        9
+      ],
+      "winner": 14,
+      "second": 12,
+      "third": 9,
+      "truth_validation": {
+        "accepted_for_learning": true,
+        "reason": "validated_against_program_roster",
+        "race_key": "2026-12-31|PARIS VINCENNES|6",
+        "arrival_positions_available": 3,
+        "declared_runner_count": 15,
+        "unknown_numbers": [],
+        "duplicate_numbers": [],
+        "program_source": "program_JH_PMUB_DU_31-12-2026_23309178cc_8b05fd5d5d.json"
+      }
+    },
+    "prediction": {
+      "recommended_numbers": [],
+      "model_candidates": [
+        6,
+        4,
+        8,
+        5,
+        3
+      ],
+      "top3_numbers": [
+        6,
+        4,
+        8
+      ],
+      "ranked_top5": [
+        6,
+        4,
+        8,
+        5,
+        3
+      ],
+      "predicted_finish_order_top5": [
+        6,
+        4,
+        8,
+        5,
+        3
+      ],
+      "order_engine_top5": [],
+      "confidence": "medium",
+      "model_agreement": "medium",
+      "monitoring": {},
+      "difficulty": {},
+      "live_decision": "NO_BET",
+      "gate_reasons": [
+        "economic_validation_unavailable"
+      ]
+    },
+    "metrics": {
+      "winner_hit": false,
+      "winner_in_top3": false,
+      "winner_in_top5": false,
+      "order_engine_winner_hit": false,
+      "strength_engine_winner_hit": false,
+      "fused_engine_winner_hit": false,
+      "actual_top3_covered_by_predicted_top3": 0,
+      "actual_top3_covered_by_predicted_top5": 0,
+      "recommended_hit_count": 0,
+      "model_candidate_hit_count": 0,
+      "exact_top3_order": false,
+      "exact_top5_order": false,
+      "top5_position_hits": 0,
+      "engine_attribution": {
+        "strength": {
+          "winner_hit": false,
+          "winner_in_top3": false,
+          "winner_in_top5": false,
+          "actual_top3_covered_by_top3": 0,
+          "actual_top3_covered_by_top5": 0,
+          "actual_top5_covered_by_top5": 0,
+          "exact_top3_order": false,
+          "exact_top5_order": false,
+          "top5_position_hits": 0
+        },
+        "order": {
+          "winner_hit": false,
+          "winner_in_top3": false,
+          "winner_in_top5": false,
+          "actual_top3_covered_by_top3": 0,
+          "actual_top3_covered_by_top5": 0,
+          "actual_top5_covered_by_top5": 0,
+          "exact_top3_order": false,
+          "exact_top5_order": false,
+          "top5_position_hits": 0
+        },
+        "fused": {
+          "winner_hit": false,
+          "winner_in_top3": false,
+          "winner_in_top5": false,
+          "actual_top3_covered_by_top3": 0,
+          "actual_top3_covered_by_top5": 0,
+          "actual_top5_covered_by_top5": 0,
+          "exact_top3_order": false,
+          "exact_top5_order": false,
+          "top5_position_hits": 0
+        }
+      }
+    },
+    "status": "result_verified",
+    "result_validation": {
+      "accepted_for_learning": true,
+      "reason": "validated_against_program_roster",
+      "race_key": "2026-12-31|PARIS VINCENNES|6",
+      "arrival_positions_available": 3,
+      "declared_runner_count": 15,
+      "unknown_numbers": [],
+      "duplicate_numbers": [],
+      "program_source": "program_JH_PMUB_DU_31-12-2026_23309178cc_8b05fd5d5d.json"
+    }
   }
 ]

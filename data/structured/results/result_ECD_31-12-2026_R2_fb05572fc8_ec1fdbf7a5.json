@@ -1,0 +1,74 @@
+{
+    "document_type": "result",
+    "source_file": "result_ECD_31-12-2026_R2_fb05572fc8_ec1fdbf7a5.txt",
+    "parsed_at": "2027-01-01T00:53:43.611361Z",
+    "date": "2026-12-31",
+    "meeting": 2,
+    "track": "CAGNES-SUR-MER",
+    "races": [
+        {
+            "race_number": 1,
+            "arrival": [
+                2,
+                3
+            ],
+            "winner": 2,
+            "second": 3,
+            "third": null
+        },
+        {
+            "race_number": 2,
+            "arrival": [
+                4,
+                2,
+                13
+            ],
+            "winner": 4,
+            "second": 2,
+            "third": 13
+        },
+        {
+            "race_number": 3,
+            "arrival": [
+                1,
+                4
+            ],
+            "winner": 1,
+            "second": 4,
+            "third": null
+        },
+        {
+            "race_number": 4,
+            "arrival": [
+                1,
+                7,
+                3
+            ],
+            "winner": 1,
+            "second": 7,
+            "third": 3
+        },
+        {
+            "race_number": 5,
+            "arrival": [
+                4,
+                2,
+                3
+            ],
+            "winner": 4,
+            "second": 2,
+            "third": 3
+        },
+        {
+            "race_number": 6,
+            "arrival": [
+                1,
+                6,
+                9
+            ],
+            "winner": 1,
+            "second": 6,
+            "third": 9
+        }
+    ]
+}
