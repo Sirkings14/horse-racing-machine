@@ -1,0 +1,351 @@
+{
+    "document_type": "program",
+    "source_file": "program_JH_PMUB_DU_03-01-2027_29b9c558ab_5b36daf684.txt",
+    "parsed_at": "2027-01-02T00:53:46.873481Z",
+    "date": "2027-01-03",
+    "race": {
+        "race_name": "ATTELE",
+        "track": "PARIS-VINCENNES - PRIX DE BOURGOGNE-AMERIQUE RACES Q5",
+        "race_number": 4,
+        "race_type": "ATTELE",
+        "runners_count": 18,
+        "distance": 2100,
+        "prize_euros": 120000
+    },
+    "horses": [
+        {
+            "number": 1,
+            "horse": "IDAO DE TILLARD",
+            "description": "",
+            "performance": "1.2.1.1.1",
+            "gains": 3406985,
+            "trainer": "TH. DUVALDESTIN",
+            "jockey": "CL. DUVALDESTIN",
+            "driver": "CL. DUVALDESTIN",
+            "owner": "C. SEVESTRE",
+            "listed_chrono": "1.08.00"
+        },
+        {
+            "number": 2,
+            "horse": "GO ON BOY",
+            "description": "",
+            "performance": "0.2.1.D.2",
+            "gains": 3201697,
+            "trainer": "R. DERIEUX",
+            "jockey": "R. DERIEUX",
+            "driver": "R. DERIEUX",
+            "owner": "C. LOGIER",
+            "listed_chrono": "1.07.30"
+        },
+        {
+            "number": 3,
+            "horse": "INMAROSA",
+            "description": "",
+            "performance": "1.1.5.6.4",
+            "gains": 1291277,
+            "trainer": "L.CL. ABRIVARD",
+            "jockey": "LEO ABRIVARD",
+            "driver": "LEO ABRIVARD",
+            "owner": "J. COTTEL",
+            "listed_chrono": "1.08.40"
+        },
+        {
+            "number": 4,
+            "horse": "HOOKER BERRY",
+            "description": "",
+            "performance": "8.8.3.3.6",
+            "gains": 1991499,
+            "trainer": "Antoine LHERETE",
+            "jockey": "A. LHERETE",
+            "driver": "A. LHERETE",
+            "owner": "M. ALADENISE",
+            "listed_chrono": "1.08.60"
+        },
+        {
+            "number": 5,
+            "horse": "IGUSKI SAUTONNE",
+            "description": "",
+            "performance": "D.5.D.1.5",
+            "gains": 1138280,
+            "trainer": "M. ABRIVARD",
+            "jockey": "M. ABRIVARD",
+            "driver": "M. ABRIVARD",
+            "owner": "EC. LD-M. ABRIVARD",
+            "listed_chrono": "1.08.60"
+        },
+        {
+            "number": 6,
+            "horse": "KOCTEL DU DAIN",
+            "description": "",
+            "performance": "0.1.D.D.3",
+            "gains": 1357930,
+            "trainer": "PH. ALLAIRE",
+            "jockey": "D. THOMAIN",
+            "driver": "D. THOMAIN",
+            "owner": "PH. ALLAIRE",
+            "listed_chrono": "1.09.70"
+        },
+        {
+            "number": 7,
+            "horse": "JUSHUA TREE",
+            "description": "",
+            "performance": "6.2.1.2.1",
+            "gains": 1154990,
+            "trainer": "N. BAZIRE",
+            "jockey": "J.M. BAZIRE",
+            "driver": "J.M. BAZIRE",
+            "owner": "EC. OLMENHOF",
+            "listed_chrono": "1.09.80"
+        },
+        {
+            "number": 8,
+            "horse": "HOKKAIDO JIEL",
+            "description": "",
+            "performance": "0.D.2.7.D",
+            "gains": 1507720,
+            "trainer": "J.L. DERSOIR",
+            "jockey": "F. NIVARD",
+            "driver": "F. NIVARD",
+            "owner": "EC. LUCK",
+            "listed_chrono": "1.09.10"
+        },
+        {
+            "number": 9,
+            "horse": "JOSH POWER",
+            "description": "",
+            "performance": "0.4.D.9.D",
+            "gains": 1151850,
+            "trainer": "S. ERNAULT",
+            "jockey": "S. ERNAULT",
+            "driver": "S. ERNAULT",
+            "owner": "EC. BG TROT",
+            "listed_chrono": "1.09.90"
+        },
+        {
+            "number": 10,
+            "horse": "IDEAL LIGNERIES",
+            "description": "",
+            "performance": "9.7.0.4.2",
+            "gains": 866491,
+            "trainer": "J.PH. MONCLIN",
+            "jockey": "A. BARRIER",
+            "driver": "A. BARRIER",
+            "owner": "Roger WITT. SPORTMA.E.K.",
+            "listed_chrono": "1.08.90"
+        },
+        {
+            "number": 11,
+            "horse": "JET EXPRESS",
+            "description": "",
+            "performance": "5.D.2.2.2",
+            "gains": 420050,
+            "trainer": "PH. DAUGEARD",
+            "jockey": "PH. DAUGEARD",
+            "driver": "PH. DAUGEARD",
+            "owner": "R. DE HANNUNA",
+            "listed_chrono": "1.10.80"
+        },
+        {
+            "number": 12,
+            "horse": "CLARISSA",
+            "description": "",
+            "performance": "4.D.2.2.5",
+            "gains": 791233,
+            "trainer": "A. GOCCIADORO",
+            "jockey": "A. GUZZINATI",
+            "driver": "A. GUZZINATI",
+            "owner": "SCUD. NATALINO 96 SAS DI",
+            "listed_chrono": "1.10.30"
+        },
+        {
+            "number": 13,
+            "horse": "LIONHEART",
+            "description": "",
+            "performance": "3.5.0.0.4",
+            "gains": 814700,
+            "trainer": "N. BAZIRE",
+            "jockey": "N. BAZIRE",
+            "driver": "N. BAZIRE",
+            "owner": "EC. de LORADOUR",
+            "listed_chrono": "1.10.00"
+        },
+        {
+            "number": 14,
+            "horse": "EPIC KRONOS",
+            "description": "",
+            "performance": "1.1.1.2.2",
+            "gains": 1093102,
+            "trainer": "Daniel REDEN",
+            "jockey": "P.PH. PLOQUIN",
+            "driver": "P.PH. PLOQUIN",
+            "owner": "Stall ZET AB",
+            "listed_chrono": "1.09.80"
+        },
+        {
+            "number": 15,
+            "horse": "DIVA EK",
+            "description": "",
+            "performance": "1.0.2.1.2",
+            "gains": 986789,
+            "trainer": "A. GOCCIADORO",
+            "jockey": "A. GOCCIADORO",
+            "driver": "A. GOCCIADORO",
+            "owner": "Antonio NUCERA",
+            "listed_chrono": "1.12.30"
+        },
+        {
+            "number": 16,
+            "horse": "KAMEHAMEHA",
+            "description": "",
+            "performance": "3.9.0.7.D",
+            "gains": 375080,
+            "trainer": "Antoine LHERETE",
+            "jockey": "A. COLLETTE",
+            "driver": "A. COLLETTE",
+            "owner": "Ec. ELEVAGE JC",
+            "listed_chrono": "1.11.00"
+        },
+        {
+            "number": 17,
+            "horse": "LA YUCA",
+            "description": "",
+            "performance": "7.5.1.2.1",
+            "gains": 834728,
+            "trainer": "Daniel REDEN",
+            "jockey": "B. GOOP",
+            "driver": "B. GOOP",
+            "owner": "EAGLES RISING AB",
+            "listed_chrono": "1.10.10"
+        },
+        {
+            "number": 18,
+            "horse": "HARLEY GEMA",
+            "description": "",
+            "performance": "4.D.2.D.6",
+            "gains": 742727,
+            "trainer": "M. SASSIER",
+            "jockey": "E. RAFFIN",
+            "driver": "E. RAFFIN",
+            "owner": "EC. Marc SASSIER",
+            "listed_chrono": "1.08.90"
+        }
+    ],
+    "program_table_mapping_status": "mapped",
+    "rankings": {
+        "favorites": [
+            5,
+            2,
+            3,
+            7,
+            9,
+            8,
+            1
+        ],
+        "form": [
+            2,
+            1,
+            7,
+            3,
+            9
+        ],
+        "class": [
+            5,
+            10,
+            8,
+            11,
+            7
+        ],
+        "progress": [
+            8,
+            4,
+            9,
+            17,
+            10
+        ],
+        "regularity": [
+            1,
+            3,
+            14,
+            11,
+            17
+        ]
+    },
+    "press_odds": {
+        "tierce_magazine": {
+            "1": {
+                "fractional": "9/1",
+                "decimal": 10.0
+            },
+            "2": {
+                "fractional": "7/1",
+                "decimal": 8.0
+            },
+            "3": {
+                "fractional": "12/1",
+                "decimal": 13.0
+            },
+            "4": {
+                "fractional": "40/1",
+                "decimal": 41.0
+            },
+            "5": {
+                "fractional": "6/1",
+                "decimal": 7.0
+            },
+            "6": {
+                "fractional": "15/1",
+                "decimal": 16.0
+            },
+            "7": {
+                "fractional": "26/1",
+                "decimal": 27.0
+            },
+            "8": {
+                "fractional": "28/1",
+                "decimal": 29.0
+            },
+            "9": {
+                "fractional": "57/1",
+                "decimal": 58.0
+            },
+            "10": {
+                "fractional": "147/1",
+                "decimal": 148.0
+            },
+            "11": {
+                "fractional": "20/1",
+                "decimal": 21.0
+            },
+            "12": {
+                "fractional": "52/1",
+                "decimal": 53.0
+            },
+            "13": {
+                "fractional": "128/1",
+                "decimal": 129.0
+            },
+            "14": {
+                "fractional": "38/1",
+                "decimal": 39.0
+            },
+            "15": {
+                "fractional": "14/1",
+                "decimal": 15.0
+            },
+            "16": {
+                "fractional": "17/1",
+                "decimal": 18.0
+            },
+            "17": {
+                "fractional": "32/1",
+                "decimal": 33.0
+            },
+            "18": {
+                "fractional": "72/1",
+                "decimal": 73.0
+            }
+        }
+    },
+    "press_odds_status": "observed_in_program",
+    "published_arrival": []
+}
