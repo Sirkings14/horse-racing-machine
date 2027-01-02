@@ -1,9 +1,422 @@
 {
-  "prediction_id": null,
-  "generated_at": "2027-01-02T16:13:07.416104+00:00",
-  "model_version": null,
-  "mode": "v3_unavailable",
-  "reason": "no_unfinished_current_or_future_race",
+  "prediction_id": "2027-01-04|PARIS-VINCENNES|1|2027-01-02T18:38:59.972963+00:00",
+  "generated_at": "2027-01-02T18:38:59.972976+00:00",
+  "model_version": "v4-evidence-no-press",
+  "model_fingerprint": "3f6fb62d6d9b4df067a2009d55a75c2702769740f1eab4164dae01eb94f7115b",
+  "source_program_fingerprint": "5690850453644e81eff3d7e574428c32a87c09131d24c80685c94d9d89964793",
+  "mode": "v5_market_opportunity_layer",
+  "race_key": "2027-01-04|PARIS-VINCENNES|1",
+  "race": {
+    "date": "2027-01-04",
+    "track": "PARIS-VINCENNES",
+    "race_number": 1,
+    "race_name": "PRIX DE SAINTE-MARIE-DU-MONT",
+    "race_type": "ATTELE",
+    "distance": 2850,
+    "runners_count": 16
+  },
+  "truth_gate": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "press_independent": true,
+    "post_race_data_excluded": true
+  },
+  "press_dependency": false,
+  "post_race_feature_policy": "hard_exclusion",
+  "feature_health": {
+    "runners": 16,
+    "history_coverage": 0.688,
+    "course_coverage": 0.438,
+    "distance_coverage": 0.438,
+    "complete_rows": 1.0,
+    "identity_sources": {
+      "normalized_name": 16
+    },
+    "history_starts_sorted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      6
+    ],
+    "distance_starts_sorted": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      6
+    ]
+  },
+  "confidence": "low",
+  "model_agreement": "low",
   "recommended_numbers": [],
-  "ranked_horses": []
+  "final_five": [
+    2,
+    1,
+    7,
+    11,
+    16
+  ],
+  "ranked_horses": [
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 2,
+      "horse_name": "NICKEL OCCAGNES",
+      "probability_winner": 0.147982,
+      "raw_probability_winner": 0.449451,
+      "probability_top3": 0.524717,
+      "probability_top5": 0.663242,
+      "ensemble_score": 0.52725,
+      "model_disagreement": 0.088545,
+      "data_completeness": 1.0,
+      "predicted_rank": 1
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 1,
+      "horse_name": "LIGHT IN",
+      "probability_winner": 0.103608,
+      "raw_probability_winner": 0.314677,
+      "probability_top3": 0.451152,
+      "probability_top5": 0.612686,
+      "ensemble_score": 0.439146,
+      "model_disagreement": 0.121805,
+      "data_completeness": 1.0,
+      "predicted_rank": 2
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 7,
+      "horse_name": "KASSIOPEIA",
+      "probability_winner": 0.104331,
+      "raw_probability_winner": 0.316874,
+      "probability_top3": 0.447005,
+      "probability_top5": 0.61061,
+      "ensemble_score": 0.437347,
+      "model_disagreement": 0.120176,
+      "data_completeness": 1.0,
+      "predicted_rank": 3
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 11,
+      "horse_name": "KISS ME",
+      "probability_winner": 0.095688,
+      "raw_probability_winner": 0.290622,
+      "probability_top3": 0.441343,
+      "probability_top5": 0.602562,
+      "ensemble_score": 0.424862,
+      "model_disagreement": 0.127373,
+      "data_completeness": 1.0,
+      "predicted_rank": 4
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 16,
+      "horse_name": "ELEONORA GRIF",
+      "probability_winner": 0.087403,
+      "raw_probability_winner": 0.265459,
+      "probability_top3": 0.42223,
+      "probability_top5": 0.585941,
+      "ensemble_score": 0.404338,
+      "model_disagreement": 0.130846,
+      "data_completeness": 1.0,
+      "predicted_rank": 5
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 8,
+      "horse_name": "PURE STEEL",
+      "probability_winner": 0.076037,
+      "raw_probability_winner": 0.230939,
+      "probability_top3": 0.398428,
+      "probability_top5": 0.563915,
+      "ensemble_score": 0.377537,
+      "model_disagreement": 0.135938,
+      "data_completeness": 1.0,
+      "predicted_rank": 6
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 4,
+      "horse_name": "JUBII VANG",
+      "probability_winner": 0.067804,
+      "raw_probability_winner": 0.205934,
+      "probability_top3": 0.369648,
+      "probability_top5": 0.540911,
+      "ensemble_score": 0.35102,
+      "model_disagreement": 0.136765,
+      "data_completeness": 1.0,
+      "predicted_rank": 7
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 6,
+      "horse_name": "KING GEORGES",
+      "probability_winner": 0.066104,
+      "raw_probability_winner": 0.20077,
+      "probability_top3": 0.367343,
+      "probability_top5": 0.535498,
+      "ensemble_score": 0.347241,
+      "model_disagreement": 0.136653,
+      "data_completeness": 1.0,
+      "predicted_rank": 8
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 15,
+      "horse_name": "COSMEA",
+      "probability_winner": 0.050762,
+      "raw_probability_winner": 0.154173,
+      "probability_top3": 0.329344,
+      "probability_top5": 0.505159,
+      "ensemble_score": 0.308012,
+      "model_disagreement": 0.143289,
+      "data_completeness": 1.0,
+      "predicted_rank": 9
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 10,
+      "horse_name": "KANSAS QUESNOT",
+      "probability_winner": 0.043432,
+      "raw_probability_winner": 0.13191,
+      "probability_top3": 0.310725,
+      "probability_top5": 0.485261,
+      "ensemble_score": 0.288017,
+      "model_disagreement": 0.144258,
+      "data_completeness": 1.0,
+      "predicted_rank": 10
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 3,
+      "horse_name": "EK DEL RONCO",
+      "probability_winner": 0.040716,
+      "raw_probability_winner": 0.123664,
+      "probability_top3": 0.303228,
+      "probability_top5": 0.480153,
+      "ensemble_score": 0.280737,
+      "model_disagreement": 0.145537,
+      "data_completeness": 1.0,
+      "predicted_rank": 11
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 14,
+      "horse_name": "KELMEC",
+      "probability_winner": 0.029452,
+      "raw_probability_winner": 0.089453,
+      "probability_top3": 0.255032,
+      "probability_top5": 0.42765,
+      "ensemble_score": 0.23608,
+      "model_disagreement": 0.138079,
+      "data_completeness": 1.0,
+      "predicted_rank": 12
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 9,
+      "horse_name": "KOQUERY DU BUISSON",
+      "probability_winner": 0.030717,
+      "raw_probability_winner": 0.093293,
+      "probability_top3": 0.255358,
+      "probability_top5": 0.414651,
+      "ensemble_score": 0.234986,
+      "model_disagreement": 0.131196,
+      "data_completeness": 1.0,
+      "predicted_rank": 13
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 12,
+      "horse_name": "KOSY D'ERONVILLE",
+      "probability_winner": 0.021258,
+      "raw_probability_winner": 0.064564,
+      "probability_top3": 0.214895,
+      "probability_top5": 0.371987,
+      "ensemble_score": 0.197758,
+      "model_disagreement": 0.125515,
+      "data_completeness": 1.0,
+      "predicted_rank": 14
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 13,
+      "horse_name": "KALINE DE COSSE",
+      "probability_winner": 0.019287,
+      "raw_probability_winner": 0.058578,
+      "probability_top3": 0.207503,
+      "probability_top5": 0.366929,
+      "ensemble_score": 0.191242,
+      "model_disagreement": 0.125908,
+      "data_completeness": 1.0,
+      "predicted_rank": 15
+    },
+    {
+      "race_key": "2027-01-04|PARIS-VINCENNES|1",
+      "horse_number": 5,
+      "horse_name": "NELSON DAYTONA",
+      "probability_winner": 0.015422,
+      "raw_probability_winner": 0.046841,
+      "probability_top3": 0.18662,
+      "probability_top5": 0.342488,
+      "ensemble_score": 0.172529,
+      "model_disagreement": 0.120757,
+      "data_completeness": 1.0,
+      "predicted_rank": 16
+    }
+  ],
+  "race_opportunity": {
+    "tier": "B",
+    "model_quality_score": 67.04,
+    "market_edge_available": false,
+    "market_evidence_source": null,
+    "market_evidence_captured_at": null,
+    "value_candidates": [],
+    "top_candidate_margin": 0.088104,
+    "top5_mean_top3_probability": 0.457289,
+    "top5_mean_top5_probability": 0.615008,
+    "top5_mean_model_agreement": 0.882251,
+    "top5_mean_data_completeness": 1.0,
+    "reasons": [
+      "clear_top_candidate",
+      "complete_pre_race_data"
+    ],
+    "policy": {
+      "race_quality_is_not_profitability": true,
+      "market_prices_must_be_observed": true,
+      "probabilities_are_not_prices": true,
+      "winner_probabilities_are_race_normalized": true,
+      "normalization_does_not_prove_calibration": true,
+      "market_edge_does_not_authorize_betting": true
+    }
+  },
+  "selection_filter": {
+    "decision": "NO_BET",
+    "gate_reasons": [
+      "top_win_prob_low:0.148<0.18"
+    ],
+    "recommended_numbers": [],
+    "research_numbers": [
+      2,
+      1,
+      7
+    ],
+    "top_win_probability": 0.147982,
+    "edge_vs_uniform": 0.085482,
+    "score_separation": 0.219238,
+    "coverage": {
+      "history_coverage": 0.6875,
+      "jockey_coverage": 1.0,
+      "trainer_coverage": 1.0,
+      "mean_history_starts": 2.1875
+    },
+    "baseline_win_prob": 0.0625,
+    "history_requirement_relaxed": true,
+    "effective_min_mean_history_starts": 0.8
+  },
+  "selection_policy": "independent_evidence_ensemble_with_disagreement_penalty_plus_race_opportunity_and_strict_selection_filters",
+  "autopilot_guard": {
+    "health": "stable_observation",
+    "decision": "PASS",
+    "gate_reasons": [
+      "economic_validation_unavailable"
+    ],
+    "recent_verified_predictions": 50,
+    "recent_winner_hit_rate": 0.12,
+    "recent_winner_in_top3_rate": 0.26,
+    "recent_order_engine_winner_hit_rate": 0.0,
+    "recent_exact_top3_order_rate": 0.0,
+    "recent_exact_top5_order_rate": 0.0,
+    "recent_recommended_hit_average": 0.0,
+    "engine_attribution": {
+      "strength": {
+        "winner_hit_rate": 0.12,
+        "winner_in_top3_rate": 0.26,
+        "winner_in_top5_rate": 0.38,
+        "avg_actual_top3_covered_by_top3": 0.7,
+        "avg_actual_top3_covered_by_top5": 1.0,
+        "avg_actual_top5_covered_by_top5": 1.0,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.18
+      },
+      "order": {
+        "winner_hit_rate": 0.0,
+        "winner_in_top3_rate": 0.0,
+        "winner_in_top5_rate": 0.0,
+        "avg_actual_top3_covered_by_top3": 0.0,
+        "avg_actual_top3_covered_by_top5": 0.0,
+        "avg_actual_top5_covered_by_top5": 0.0,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.0
+      },
+      "fused": {
+        "winner_hit_rate": 0.12,
+        "winner_in_top3_rate": 0.26,
+        "winner_in_top5_rate": 0.38,
+        "avg_actual_top3_covered_by_top3": 0.7,
+        "avg_actual_top3_covered_by_top5": 1.0,
+        "avg_actual_top5_covered_by_top5": 1.0,
+        "exact_top3_order_rate": 0.0,
+        "exact_top5_order_rate": 0.0,
+        "avg_top5_position_hits": 0.18
+      }
+    },
+    "order_walk_forward_pairwise_accuracy": 0.6013,
+    "feature_drift_severity": "unrated",
+    "economic_validation_status": "awaiting_market_odds",
+    "economic_validation_roi": null,
+    "prediction_confidence": "medium",
+    "confidence_reasons": [],
+    "difficulty": {},
+    "gate_policy": {
+      "PASS_means_insufficient_or_unstable_evidence": true,
+      "PLAY_CANDIDATE_is_not_a_guarantee_of_outcome_or_profit": true,
+      "insufficient_verified_history_blocks": true,
+      "severe_feature_drift_blocks": true,
+      "low_confidence_blocks": true,
+      "engine_disagreement_blocks": false,
+      "high_difficulty_blocks": true,
+      "degraded_recent_winner_accuracy_blocks": true,
+      "order_engine_below_random_baseline_blocks": true,
+      "missing_or_negative_economic_validation_blocks": true
+    }
+  },
+  "research_numbers": [
+    2,
+    1,
+    7
+  ],
+  "live_decision": "NO_BET",
+  "mode_detail": "research_only",
+  "no_bet_reason": [
+    "economic_validation_unavailable",
+    "top_win_prob_low:0.148<0.18"
+  ]
 }

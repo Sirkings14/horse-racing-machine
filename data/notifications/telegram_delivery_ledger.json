@@ -1603,6 +1603,25 @@
       "prediction_id": "2027-01-03|PARIS-VINCENNES - PRIX DE BOURGOGNE-AMERIQUE RACES Q5|4|2027-01-01T17:19:43.708524+00:00",
       "model_version": "v4-evidence-no-press",
       "telegram_message_id": 315
+    },
+    "2027-01-04|PARIS-VINCENNES|1": {
+      "signature": {
+        "decision": "NO_BET",
+        "candidates_in_order": [
+          2,
+          1,
+          7,
+          11,
+          16
+        ],
+        "gate_reasons": [
+          "economic_validation_unavailable"
+        ]
+      },
+      "sent_at": "2027-01-02T18:39:00.484811+00:00",
+      "prediction_id": "2027-01-04|PARIS-VINCENNES|1|2027-01-02T18:38:59.972963+00:00",
+      "model_version": "v4-evidence-no-press",
+      "telegram_message_id": 316
     }
   }
 }
